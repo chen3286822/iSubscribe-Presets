@@ -4,6 +4,11 @@ companies:
     en: Baota Panel
     zh_sort: baota
     en_sort: baota
+  fit2cloud:
+    zh: 飞致云
+    en: FIT2CLOUD
+    zh_sort: feizhiyun
+    en_sort: fit2cloud
 presets:
 - key: baota_professional
   name: 宝塔面板专业版
@@ -31,7 +36,7 @@ presets:
     display_name: 宝塔面板专业版 年卡
 - key: 1panel_pro
   name: 1Panel 专业版
-  company: baota
+  company: fit2cloud
   category: tools
   icon: code
   color: '#007DFA'

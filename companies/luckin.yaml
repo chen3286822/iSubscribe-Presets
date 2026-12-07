@@ -4,6 +4,11 @@ companies:
     en: Luckin Coffee
     zh_sort: ruixingkafei
     en_sort: luckin
+  cotti:
+    zh: 库迪咖啡
+    en: Cotti Coffee
+    zh_sort: kudi
+    en_sort: cotti
 presets:
 - key: luckin_coffee
   name: 瑞幸咖啡 自由卡
@@ -24,7 +29,7 @@ presets:
   - 生椰
 - key: cotti_coffee_pass
   name: 库迪咖啡畅饮卡
-  company: luckin
+  company: cotti
   category: dining
   icon: dining
   color: '#00355F'

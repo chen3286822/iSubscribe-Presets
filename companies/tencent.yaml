@@ -155,7 +155,7 @@ presets:
 - key: tencent_cvm
   name: 腾讯云服务器 CVM
   company: tencent
-  category: network
+  category: cloud
   icon: server
   color: '#0052D9'
   url: https://cloud.tencent.com
@@ -473,7 +473,7 @@ presets:
   - SVIP
   plans:
   - label: 连续包月
-    price: 15.0
+    price: 20.0
     unit: month
     display_name: QQ超级会员 连续包月
   - label: 年卡
@@ -497,37 +497,13 @@ presets:
   - 黄钻豪华版
   plans:
   - label: 连续包月
-    price: 10.0
+    price: 15.0
     unit: month
     display_name: QQ 黄钻豪华版 连续包月
   - label: 年卡
     price: 120.0
     unit: year
     display_name: QQ 黄钻豪华版 年卡
-- key: qq_green_diamond
-  name: QQ 绿钻豪华版
-  company: tencent
-  category: music-reading
-  icon: music
-  color: '#2ECC71'
-  url: https://y.qq.com/
-  currency: CNY
-  unit: month
-  count: 1
-  price: 15.0
-  supports_stacked_tiers: false
-  aliases:
-  - QQ绿钻
-  - 绿钻豪华版
-  plans:
-  - label: 连续包月
-    price: 12.0
-    unit: month
-    display_name: QQ 绿钻豪华版 连续包月
-  - label: 年卡
-    price: 138.0
-    unit: year
-    display_name: QQ 绿钻豪华版 年卡
 - key: tencent_docs
   name: 腾讯文档会员
   company: tencent

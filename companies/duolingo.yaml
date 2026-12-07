@@ -8,7 +8,7 @@ presets:
 - key: duolingo_super_cn
   name: 多邻国 Super
   company: duolingo
-  category: ai
+  category: music-reading
   icon: brain
   color: '#58CC02'
   url: https://www.duolingo.com

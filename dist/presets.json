@@ -95,6 +95,12 @@
       "zh_sort": "biubiu",
       "en_sort": "biubiu"
     },
+    "bubei": {
+      "zh": "不背单词",
+      "en": "Bubei",
+      "zh_sort": "bubei",
+      "en_sort": "bubei"
+    },
     "burger_king": {
       "zh": "汉堡王",
       "en": "Burger King",
@@ -173,6 +179,12 @@
       "zh_sort": "costco",
       "en_sort": "costco"
     },
+    "cotti": {
+      "zh": "库迪咖啡",
+      "en": "Cotti Coffee",
+      "zh_sort": "kudi",
+      "en_sort": "cotti"
+    },
     "cubox": {
       "zh": "Cubox",
       "en": "Cubox",
@@ -215,12 +227,6 @@
       "zh_sort": "didaqingdan",
       "en_sort": "ticktick"
     },
-    "didi": {
-      "zh": "滴滴出行",
-      "en": "DiDi",
-      "zh_sort": "didichuxing",
-      "en_sort": "didi"
-    },
     "dingdong": {
       "zh": "叮咚买菜",
       "en": "Dingdong Maicai",
@@ -258,8 +264,8 @@
       "en_sort": "duolingo"
     },
     "eudic": {
-      "zh": "欧路词典专业版",
-      "en": "欧路词典专业版",
+      "zh": "欧路词典",
+      "en": "Eudic",
       "zh_sort": "eudic",
       "en_sort": "eudic"
     },
@@ -268,6 +274,12 @@
       "en": "Fanshu",
       "zh_sort": "fanshu",
       "en_sort": "fanshu"
+    },
+    "fit2cloud": {
+      "zh": "飞致云",
+      "en": "FIT2CLOUD",
+      "zh_sort": "feizhiyun",
+      "en_sort": "fit2cloud"
     },
     "flomo": {
       "zh": "浮墨笔记",
@@ -431,6 +443,12 @@
       "zh_sort": "kuaishou",
       "en_sort": "kuaishou"
     },
+    "kuro": {
+      "zh": "库洛游戏",
+      "en": "Kuro Games",
+      "zh_sort": "kuluo",
+      "en_sort": "kuro"
+    },
     "lanhu": {
       "zh": "蓝湖",
       "en": "Lanhu",
@@ -474,8 +492,8 @@
       "en_sort": "letv"
     },
     "liulishuo": {
-      "zh": "流利说英语会员",
-      "en": "流利说英语会员",
+      "zh": "流利说",
+      "en": "Liulishuo",
       "zh_sort": "liulishuo",
       "en_sort": "liulishuo"
     },
@@ -580,6 +598,12 @@
       "en": "Moonshot AI",
       "zh_sort": "yuezhianmian",
       "en_sort": "moonshot"
+    },
+    "mubu": {
+      "zh": "幕布",
+      "en": "Mubu",
+      "zh_sort": "mubu",
+      "en_sort": "mubu"
     },
     "mxbc": {
       "zh": "蜜雪冰城",
@@ -737,6 +761,12 @@
       "zh_sort": "setapp",
       "en_sort": "setapp"
     },
+    "shanbay": {
+      "zh": "扇贝",
+      "en": "Shanbay",
+      "zh_sort": "shanbei",
+      "en_sort": "shanbay"
+    },
     "shimo": {
       "zh": "石墨",
       "en": "Shimo",
@@ -815,12 +845,6 @@
       "zh_sort": "tengxun",
       "en_sort": "tencent"
     },
-    "todo_todo": {
-      "zh": "极简待办",
-      "en": "Todo",
-      "zh_sort": "jijiandaiban",
-      "en_sort": "todo"
-    },
     "tongcheng": {
       "zh": "同程旅行",
       "en": "Tongcheng Travel",
@@ -844,12 +868,6 @@
       "en": "Upyun",
       "zh_sort": "youpaiyun",
       "en_sort": "upyun"
-    },
-    "video_editor_plugins_cn": {
-      "zh": "Premiere / 达芬奇中国区插件",
-      "en": "Premiere / 达芬奇中国区插件",
-      "zh_sort": "video_editor_plugins_cn",
-      "en_sort": "video_editor_plugins_cn"
     },
     "vip": {
       "zh": "唯品会",
@@ -876,8 +894,8 @@
       "en_sort": "wolai"
     },
     "wondershare_filmora_cn": {
-      "zh": "万兴喵影会员",
-      "en": "万兴喵影会员",
+      "zh": "万兴科技",
+      "en": "Wondershare",
       "zh_sort": "wondershare_filmora_cn",
       "en_sort": "wondershare_filmora_cn"
     },
@@ -1261,7 +1279,7 @@
       "key": "aliyun_ecs",
       "name": "阿里云轻量服务器",
       "company": "alibaba",
-      "category": "network",
+      "category": "cloud",
       "icon": "server",
       "color": "#FF6A00",
       "url": "https://www.aliyun.com",
@@ -1696,7 +1714,7 @@
     {
       "key": "bubei_words",
       "name": "不背单词会员",
-      "company": "baicizhan",
+      "company": "bubei",
       "category": "music-reading",
       "icon": "book",
       "color": "#2ECC71",
@@ -1928,7 +1946,7 @@
     {
       "key": "1panel_pro",
       "name": "1Panel 专业版",
-      "company": "baota",
+      "company": "fit2cloud",
       "category": "tools",
       "icon": "code",
       "color": "#007DFA",
@@ -2464,7 +2482,7 @@
     {
       "key": "mubu",
       "name": "幕布高级版",
-      "company": "bytedance",
+      "company": "mubu",
       "category": "tools",
       "icon": "doc",
       "color": "#4A90E2",
@@ -2532,7 +2550,7 @@
       "category": "entertainment",
       "icon": "film",
       "color": "#000000",
-      "url": "https://lv.ulikecam.com/",
+      "url": "https://www.jianying.com",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -3303,33 +3321,6 @@
       ]
     },
     {
-      "key": "qingju_bike_monthly",
-      "name": "滴滴青桔骑行月卡",
-      "company": "didi",
-      "category": "tools",
-      "icon": "phone",
-      "color": "#FF6B00",
-      "url": "https://www.didiglobal.com",
-      "currency": "CNY",
-      "unit": "month",
-      "count": 1,
-      "price": 25.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "青桔骑行月卡",
-        "滴滴青桔月卡",
-        "青桔单车月卡"
-      ],
-      "plans": [
-        {
-          "label": "骑行月卡",
-          "price": 25.0,
-          "unit": "month",
-          "display_name": "滴滴青桔骑行月卡"
-        }
-      ]
-    },
-    {
       "key": "dingdong_green_card",
       "name": "叮咚买菜绿卡会员",
       "company": "dingdong",
@@ -3451,38 +3442,6 @@
       ]
     },
     {
-      "key": "douban_member",
-      "name": "豆瓣时间/豆瓣会员",
-      "company": "douban",
-      "category": "music-reading",
-      "icon": "book",
-      "color": "#007722",
-      "url": "https://www.douban.com",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 128.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "豆瓣会员",
-        "豆瓣时间年卡"
-      ],
-      "plans": [
-        {
-          "label": "连续包月",
-          "price": 18.0,
-          "unit": "month",
-          "display_name": "豆瓣会员 连续包月"
-        },
-        {
-          "label": "年卡",
-          "price": 128.0,
-          "unit": "year",
-          "display_name": "豆瓣会员 年卡"
-        }
-      ]
-    },
-    {
       "key": "dropbox",
       "name": "Dropbox",
       "company": "dropbox",
@@ -3515,7 +3474,7 @@
       "key": "duolingo_super_cn",
       "name": "多邻国 Super",
       "company": "duolingo",
-      "category": "ai",
+      "category": "music-reading",
       "icon": "brain",
       "color": "#58CC02",
       "url": "https://www.duolingo.com",
@@ -3605,7 +3564,7 @@
     {
       "key": "shanbay_words",
       "name": "扇贝单词会员",
-      "company": "fanshu",
+      "company": "shanbay",
       "category": "music-reading",
       "icon": "book",
       "color": "#FF6B6B",
@@ -4150,7 +4109,7 @@
       ]
     },
     {
-      "key": "huawei_cloud__l",
+      "key": "huawei_cloud_l",
       "name": "华为云耀云服务器 L 实例",
       "company": "huawei",
       "category": "cloud",
@@ -4932,7 +4891,7 @@
     {
       "key": "cotti_coffee_pass",
       "name": "库迪咖啡畅饮卡",
-      "company": "luckin",
+      "company": "cotti",
       "category": "dining",
       "icon": "dining",
       "color": "#00355F",
@@ -5321,7 +5280,6 @@
       "aliases": [
         "原神",
         "ys",
-        "月卡",
         "空月",
         "mihoyo"
       ]
@@ -5368,7 +5326,7 @@
     {
       "key": "wuthering_waves_lunars_observer",
       "name": "鸣潮 月相观测卡",
-      "company": "mihoyo",
+      "company": "kuro",
       "category": "gaming",
       "icon": "game",
       "color": "#333333",
@@ -6282,32 +6240,6 @@
       ]
     },
     {
-      "key": "qingju_card",
-      "name": "青桔骑行卡",
-      "company": "qingju",
-      "category": "tools",
-      "icon": "bolt",
-      "color": "#20B2AA",
-      "url": "https://www.didiglobal.com",
-      "currency": "CNY",
-      "unit": "month",
-      "count": 1,
-      "price": 25.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "滴滴打车青桔骑行月卡",
-        "青桔骑行卡"
-      ],
-      "plans": [
-        {
-          "label": "骑行月卡",
-          "price": 25.0,
-          "unit": "month",
-          "display_name": "青桔骑行卡 月卡"
-        }
-      ]
-    },
-    {
       "key": "qingting_fm",
       "name": "蜻蜓 FM 会员",
       "company": "qingting",
@@ -6524,7 +6456,7 @@
       "plans": [
         {
           "label": "连续包月",
-          "price": 9.9,
+          "price": 18.0,
           "unit": "month",
           "display_name": "石墨文档高级版 连续包月"
         },
@@ -7080,7 +7012,7 @@
       "key": "tencent_cvm",
       "name": "腾讯云服务器 CVM",
       "company": "tencent",
-      "category": "network",
+      "category": "cloud",
       "icon": "server",
       "color": "#0052D9",
       "url": "https://cloud.tencent.com",
@@ -7498,7 +7430,7 @@
       "plans": [
         {
           "label": "连续包月",
-          "price": 15.0,
+          "price": 20.0,
           "unit": "month",
           "display_name": "QQ超级会员 连续包月"
         },
@@ -7530,7 +7462,7 @@
       "plans": [
         {
           "label": "连续包月",
-          "price": 10.0,
+          "price": 15.0,
           "unit": "month",
           "display_name": "QQ 黄钻豪华版 连续包月"
         },
@@ -7539,38 +7471,6 @@
           "price": 120.0,
           "unit": "year",
           "display_name": "QQ 黄钻豪华版 年卡"
-        }
-      ]
-    },
-    {
-      "key": "qq_green_diamond",
-      "name": "QQ 绿钻豪华版",
-      "company": "tencent",
-      "category": "music-reading",
-      "icon": "music",
-      "color": "#2ECC71",
-      "url": "https://y.qq.com/",
-      "currency": "CNY",
-      "unit": "month",
-      "count": 1,
-      "price": 15.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "QQ绿钻",
-        "绿钻豪华版"
-      ],
-      "plans": [
-        {
-          "label": "连续包月",
-          "price": 12.0,
-          "unit": "month",
-          "display_name": "QQ 绿钻豪华版 连续包月"
-        },
-        {
-          "label": "年卡",
-          "price": 138.0,
-          "unit": "year",
-          "display_name": "QQ 绿钻豪华版 年卡"
         }
       ]
     },
@@ -7609,32 +7509,6 @@
           "price": 128.0,
           "unit": "year",
           "display_name": "腾讯文档会员 年卡"
-        }
-      ]
-    },
-    {
-      "key": "jijiandaiban_vip",
-      "name": "极简待办会员",
-      "company": "todo_todo",
-      "category": "tools",
-      "icon": "doc",
-      "color": "#000000",
-      "url": "https://www.dida365.com",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 68.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "极简待办",
-        "Todo清单"
-      ],
-      "plans": [
-        {
-          "label": "年卡",
-          "price": 68.0,
-          "unit": "year",
-          "display_name": "极简待办会员 年卡"
         }
       ]
     },
@@ -7758,40 +7632,6 @@
           "price": 9000.0,
           "unit": "year",
           "display_name": "又拍云 CDN 流量包 10TB"
-        }
-      ]
-    },
-    {
-      "key": "video_editor_plugins_cn",
-      "name": "Premiere / 达芬奇中国区插件",
-      "company": "video_editor_plugins_cn",
-      "category": "tools",
-      "icon": "code",
-      "color": "#333333",
-      "url": "https://www.ejiayin.net/",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 199.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "PR插件",
-        "达芬奇插件",
-        "新CG儿",
-        "eeid"
-      ],
-      "plans": [
-        {
-          "label": "年度订阅",
-          "price": 199.0,
-          "unit": "year",
-          "display_name": "Premiere / 达芬奇中国区插件 年度订阅"
-        },
-        {
-          "label": "终身买断",
-          "price": 499.0,
-          "unit": "once",
-          "display_name": "Premiere / 达芬奇中国区插件 终身买断"
         }
       ]
     },
@@ -7997,38 +7837,6 @@
         {
           "label": "年卡",
           "price": 128.0,
-          "unit": "year",
-          "display_name": "小红书会员 年卡"
-        }
-      ]
-    },
-    {
-      "key": "xiaohongshu_member",
-      "name": "小红书会员",
-      "company": "xiaohongshu",
-      "category": "social",
-      "icon": "social",
-      "color": "#FF2442",
-      "url": "https://www.xiaohongshu.com",
-      "currency": "CNY",
-      "unit": "month",
-      "count": 1,
-      "price": 19.8,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "小红书薯队长",
-        "小红书会员"
-      ],
-      "plans": [
-        {
-          "label": "连续包月",
-          "price": 19.8,
-          "unit": "month",
-          "display_name": "小红书会员 连续包月"
-        },
-        {
-          "label": "年卡",
-          "price": 198.0,
           "unit": "year",
           "display_name": "小红书会员 年卡"
         }

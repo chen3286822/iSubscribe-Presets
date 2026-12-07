@@ -45,3 +45,11 @@ jobs:
             git commit -m "chore(presets): rebuild dist artifacts [skip ci]"
             git push
           fi
+
+      - name: Purge jsDelivr CDN cache
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        run: |
+          for f in dist/presets.yaml dist/presets.json dist/manifest.json index.yaml; do
+            curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
+          done

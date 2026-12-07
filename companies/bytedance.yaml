@@ -4,6 +4,11 @@ companies:
     en: ByteDance
     zh_sort: zijietiaodong
     en_sort: bytedance
+  mubu:
+    zh: 幕布
+    en: Mubu
+    zh_sort: mubu
+    en_sort: mubu
 presets:
 - key: doubao
   name: 豆包 AI
@@ -255,7 +260,7 @@ presets:
     display_name: 番茄小说会员 年卡
 - key: mubu
   name: 幕布高级版
-  company: bytedance
+  company: mubu
   category: tools
   icon: doc
   color: '#4A90E2'
@@ -307,7 +312,7 @@ presets:
   category: entertainment
   icon: film
   color: '#000000'
-  url: https://lv.ulikecam.com/
+  url: https://www.jianying.com
   currency: CNY
   unit: month
   count: 1

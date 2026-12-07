@@ -32,7 +32,7 @@ presets:
     price: 68.0
     unit: month
     display_name: 华为云空间 2048GB包月
-- key: huawei_cloud__l
+- key: huawei_cloud_l
   name: 华为云耀云服务器 L 实例
   company: huawei
   category: cloud

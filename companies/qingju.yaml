@@ -25,23 +25,3 @@ presets:
     price: 25.0
     unit: month
     display_name: 青桔单车月卡 30天卡
-- key: qingju_card
-  name: 青桔骑行卡
-  company: qingju
-  category: tools
-  icon: bolt
-  color: '#20B2AA'
-  url: https://www.didiglobal.com
-  currency: CNY
-  unit: month
-  count: 1
-  price: 25.0
-  supports_stacked_tiers: false
-  aliases:
-  - 滴滴打车青桔骑行月卡
-  - 青桔骑行卡
-  plans:
-  - label: 骑行月卡
-    price: 25.0
-    unit: month
-    display_name: 青桔骑行卡 月卡

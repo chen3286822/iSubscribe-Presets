@@ -4,6 +4,11 @@ companies:
     en: Fanshu
     zh_sort: fanshu
     en_sort: fanshu
+  shanbay:
+    zh: 扇贝
+    en: Shanbay
+    zh_sort: shanbei
+    en_sort: shanbay
 presets:
 - key: fanshu_member
   name: 帆书（樊登读书）会员
@@ -28,7 +33,7 @@ presets:
     display_name: 帆书 樊登读书会员 年卡
 - key: shanbay_words
   name: 扇贝单词会员
-  company: fanshu
+  company: shanbay
   category: music-reading
   icon: book
   color: '#FF6B6B'
