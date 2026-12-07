@@ -28,6 +28,7 @@ presets:
   - label: 连续包季
     price: 58.0
     unit: month
+    count: 3
     display_name: 风行视频会员 连续包季
   - label: 年卡
     price: 198.0

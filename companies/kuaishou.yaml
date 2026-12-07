@@ -29,3 +29,27 @@ presets:
     price: 258.0
     unit: year
     display_name: 快手短剧会员 年卡
+- key: kling_ai
+  name: 可灵 AI
+  company: kuaishou
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://klingai.kuaishou.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 66.0
+  supports_stacked_tiers: false
+  aliases:
+  - Kling AI
+  - 可灵AI
+  plans:
+  - label: 黄金会员连续包月
+    price: 66.0
+    unit: month
+    display_name: 可灵 AI 黄金会员连续包月
+  - label: 黄金会员年卡
+    price: 699.0
+    unit: year
+    display_name: 可灵 AI 黄金会员年卡

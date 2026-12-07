@@ -1,0 +1,31 @@
+companies:
+  baimiao:
+    zh: 白描
+    en: Baimiao
+    zh_sort: baimiao
+    en_sort: baimiao
+presets:
+- key: baimiao
+  name: 白描会员
+  company: baimiao
+  category: tools
+  icon: doc
+  color: '#4A90E2'
+  url: https://baimiao.app
+  currency: CNY
+  unit: year
+  count: 1
+  price: 45.0
+  supports_stacked_tiers: false
+  aliases:
+  - 白描
+  - 白描OCR
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: 白描会员 连续包月
+  - label: 年卡
+    price: 45.0
+    unit: year
+    display_name: 白描会员 年卡

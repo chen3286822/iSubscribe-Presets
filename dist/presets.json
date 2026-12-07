@@ -53,6 +53,12 @@
       "zh_sort": "baidu",
       "en_sort": "baidu"
     },
+    "baimiao": {
+      "zh": "白描",
+      "en": "Baimiao",
+      "zh_sort": "baimiao",
+      "en_sort": "baimiao"
+    },
     "bilibili": {
       "zh": "哔哩哔哩 (B站)",
       "en": "Bilibili",
@@ -148,12 +154,6 @@
       "en": "Dropbox",
       "zh_sort": "dropbox",
       "en_sort": "dropbox"
-    },
-    "duokan": {
-      "zh": "多看阅读",
-      "en": "Duokan",
-      "zh_sort": "duokan",
-      "en_sort": "duokan"
     },
     "fanshu": {
       "zh": "帆书",
@@ -444,8 +444,8 @@
       "en_sort": "perplexity"
     },
     "pikpak": {
-      "zh": "PikPak 会员",
-      "en": "PikPak 会员",
+      "zh": "PikPak",
+      "en": "PikPak",
       "zh_sort": "pikpak",
       "en_sort": "pikpak"
     },
@@ -1353,6 +1353,38 @@
       ]
     },
     {
+      "key": "baimiao",
+      "name": "白描会员",
+      "company": "baimiao",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#4A90E2",
+      "url": "https://baimiao.app",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 45.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "白描",
+        "白描OCR"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 15.0,
+          "unit": "month",
+          "display_name": "白描会员 连续包月"
+        },
+        {
+          "label": "年卡",
+          "price": 45.0,
+          "unit": "year",
+          "display_name": "白描会员 年卡"
+        }
+      ]
+    },
+    {
       "key": "bilibili",
       "name": "哔哩哔哩",
       "company": "bilibili",
@@ -1605,38 +1637,6 @@
       ]
     },
     {
-      "key": "kling_ai",
-      "name": "可灵 AI",
-      "company": "bytedance",
-      "category": "ai",
-      "icon": "sparkles",
-      "color": "#6366F1",
-      "url": "https://klingai.kuaishou.com",
-      "currency": "CNY",
-      "unit": "month",
-      "count": 1,
-      "price": 66.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "Kling AI",
-        "可灵AI"
-      ],
-      "plans": [
-        {
-          "label": "黄金会员连续包月",
-          "price": 66.0,
-          "unit": "month",
-          "display_name": "可灵 AI 黄金会员连续包月"
-        },
-        {
-          "label": "黄金会员年卡",
-          "price": 699.0,
-          "unit": "year",
-          "display_name": "可灵 AI 黄金会员年卡"
-        }
-      ]
-    },
-    {
       "key": "coze_cn",
       "name": "扣子专业版",
       "company": "bytedance",
@@ -1652,7 +1652,8 @@
       "aliases": [
         "Coze CN",
         "扣子",
-        "Coze专业版"
+        "Coze专业版",
+        "扣子 Coze 专业版"
       ],
       "plans": [
         {
@@ -1710,7 +1711,8 @@
       "supports_stacked_tiers": false,
       "aliases": [
         "豆包MarsCode",
-        "MarsCode编程助手"
+        "MarsCode编程助手",
+        "字节豆包 MarsCode"
       ],
       "plans": [
         {
@@ -2394,39 +2396,13 @@
       ]
     },
     {
-      "key": "duokan_member",
-      "name": "多看阅读会员",
-      "company": "duokan",
-      "category": "music-reading",
-      "icon": "book",
-      "color": "#FF6600",
-      "url": "https://www.duokan.com/",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 149.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "多看阅读",
-        "多看会员"
-      ],
-      "plans": [
-        {
-          "label": "年卡",
-          "price": 149.0,
-          "unit": "year",
-          "display_name": "多看阅读会员 年卡"
-        }
-      ]
-    },
-    {
       "key": "fanshu_member",
       "name": "帆书（樊登读书）会员",
       "company": "fanshu",
       "category": "music-reading",
       "icon": "book",
       "color": "#E63F33",
-      "url": "https://www.dandeng.com/",
+      "url": "https://www.fanshu.cn/",
       "currency": "CNY",
       "unit": "year",
       "count": 1,
@@ -2506,6 +2482,7 @@
           "label": "连续包季",
           "price": 58.0,
           "unit": "month",
+          "count": 3,
           "display_name": "风行视频会员 连续包季"
         },
         {
@@ -2902,38 +2879,6 @@
       ]
     },
     {
-      "key": "baimiao",
-      "name": "白描会员",
-      "company": "intsig",
-      "category": "tools",
-      "icon": "doc",
-      "color": "#4A90E2",
-      "url": "https://baimiao.app",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 45.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "白描",
-        "白描OCR"
-      ],
-      "plans": [
-        {
-          "label": "连续包月",
-          "price": 15.0,
-          "unit": "month",
-          "display_name": "白描会员 连续包月"
-        },
-        {
-          "label": "年卡",
-          "price": 45.0,
-          "unit": "year",
-          "display_name": "白描会员 年卡"
-        }
-      ]
-    },
-    {
       "key": "iqiyi",
       "name": "爱奇艺",
       "company": "iqiyi",
@@ -3251,6 +3196,38 @@
       ]
     },
     {
+      "key": "kling_ai",
+      "name": "可灵 AI",
+      "company": "kuaishou",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#6366F1",
+      "url": "https://klingai.kuaishou.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 66.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Kling AI",
+        "可灵AI"
+      ],
+      "plans": [
+        {
+          "label": "黄金会员连续包月",
+          "price": 66.0,
+          "unit": "month",
+          "display_name": "可灵 AI 黄金会员连续包月"
+        },
+        {
+          "label": "黄金会员年卡",
+          "price": 699.0,
+          "unit": "year",
+          "display_name": "可灵 AI 黄金会员年卡"
+        }
+      ]
+    },
+    {
       "key": "lanhu",
       "name": "蓝湖设计会员",
       "company": "lanhu",
@@ -3408,6 +3385,7 @@
           "label": "季卡",
           "price": 58.0,
           "unit": "month",
+          "count": 3,
           "display_name": "乐视视频会员 季卡"
         },
         {
@@ -5181,6 +5159,32 @@
           "price": 49.0,
           "unit": "month",
           "display_name": "小米云服务钻石VIP 连续包月"
+        }
+      ]
+    },
+    {
+      "key": "duokan_member",
+      "name": "多看阅读会员",
+      "company": "xiaomi",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#FF6600",
+      "url": "https://www.duokan.com/",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 149.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "多看阅读",
+        "多看会员"
+      ],
+      "plans": [
+        {
+          "label": "年卡",
+          "price": 149.0,
+          "unit": "year",
+          "display_name": "多看阅读会员 年卡"
         }
       ]
     },

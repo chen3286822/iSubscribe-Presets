@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 import re
 import socket
 import sys
@@ -22,13 +23,37 @@ from build_registry import (
     ANNUAL_HINT_RE,
     BARE_DISPLAY_NAMES,
     MONTHLY_HINT_RE,
+    QUARTERLY_HINT_RE,
+    SEMIANNUAL_HINT_RE,
     dump_yaml,
     load_and_validate_registry,
     validate_preset_item,
 )
 from check_updates import USER_AGENT, fetch_url_text
 
-QUARTERLY_HINT_RE = re.compile(r"(季卡|包季|\bquarterly\b)", re.IGNORECASE)
+GENERIC_SEGMENT_TOKENS = {
+    "会员",
+    "vip",
+    "svip",
+    "月卡",
+    "季卡",
+    "年卡",
+    "半年卡",
+    "短剧",
+    "黑钻",
+    "专业版",
+    "高级版",
+    "个人版",
+    "青春版",
+    "免费版",
+    "标准版",
+    "极速",
+    "短剧会员",
+    "白金会员",
+    "钻石会员",
+    "黄金会员",
+    "超级会员",
+}
 
 
 REGISTRY_DIR = Path(__file__).resolve().parents[1]
@@ -131,24 +156,67 @@ def collect_specs(
     return specs
 
 
+def _is_meaningful_token(norm: str) -> bool:
+    return len(norm) >= 3 or (
+        len(norm) >= 2 and any("\u4e00" <= ch <= "\u9fff" for ch in norm)
+    )
+
+
+def _strip_membership_suffix(s: str) -> str:
+    return re.sub(
+        r"(?:豪华|白金|钻石|付费|免费|超级|普通|黄金)?(?:svip|vip|会员|专业版|高级版|个人版)\s*$",
+        "",
+        s.strip(),
+        flags=re.IGNORECASE,
+    ).strip()
+
+
+def _expand_name_tokens(raw_name: str, *, require_meaningful: bool = True) -> set[str]:
+    out: set[str] = set()
+    clean = str(raw_name or "").strip()
+    if not clean:
+        return out
+
+    def _add(candidate: str, force: bool = False) -> None:
+        norm = _normalize_token(candidate)
+        if not norm or norm in GENERIC_SEGMENT_TOKENS:
+            return
+        if force or not require_meaningful or _is_meaningful_token(norm):
+            out.add(norm)
+
+    _add(clean, force=not require_meaningful)
+    stripped = _strip_membership_suffix(clean)
+    if stripped and stripped != clean:
+        _add(stripped)
+
+    if "/" in clean:
+        for seg in clean.split("/"):
+            seg_clean = seg.strip()
+            if not seg_clean:
+                continue
+            _add(seg_clean)
+            seg_stripped = _strip_membership_suffix(seg_clean)
+            if seg_stripped and seg_stripped != seg_clean:
+                _add(seg_stripped)
+
+    return out
+
+
 def build_existing_lookup(existing_presets: list[dict[str, Any]]) -> set[str]:
     tokens: set[str] = set()
     for p in existing_presets:
         for field in (p.get("key"), p.get("name")):
             if field:
-                norm = _normalize_token(str(field))
-                if norm:
-                    tokens.add(norm)
+                tokens.update(_expand_name_tokens(str(field), require_meaningful=False))
         for alias in p.get("aliases") or []:
-            norm = _normalize_token(str(alias))
-            if norm and len(norm) >= 3:
-                tokens.add(norm)
+            tokens.update(_expand_name_tokens(str(alias), require_meaningful=True))
     return tokens
 
 
 def lookup_app_store_id(name: str, country: str) -> str | None:
+    cleaned = _strip_membership_suffix(name.split("/", 1)[0]) or name.strip()
     query = urllib.parse.urlencode(
-        {"term": name, "country": country, "entity": "software", "limit": 1}
+        {"term": cleaned, "country": country, "entity": "software", "limit": 5}
     )
     url = f"https://itunes.apple.com/search?{query}"
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -156,8 +224,18 @@ def lookup_app_store_id(name: str, country: str) -> str | None:
         with urllib.request.urlopen(req, timeout=8) as resp:
             data = json.loads(resp.read().decode("utf-8"))
         results = data.get("results") or []
-        if results and results[0].get("trackId"):
-            return str(results[0]["trackId"])
+        norm_clean = _normalize_token(cleaned)
+        for res in results:
+            track_id = res.get("trackId")
+            track_name = _normalize_token(str(res.get("trackName", "")))
+            if not track_id or not track_name:
+                continue
+            if norm_clean and (
+                norm_clean in track_name
+                or track_name in norm_clean
+                or (len(norm_clean) >= 4 and norm_clean[:2] == track_name[:2])
+            ):
+                return str(track_id)
     except Exception:
         return None
     return None
@@ -260,16 +338,16 @@ def call_llm_batch(
             detail = exc.read().decode("utf-8", errors="replace")[:350]
             last_exc = RuntimeError(f"HTTP {exc.code}: {detail}")
             if exc.code in {429, 503} and attempt < 3:
-                wait_s = backoff_delays[attempt]
-                print(f"  Retrying batch after HTTP {exc.code} in {wait_s}s...")
+                wait_s = backoff_delays[attempt] + random.uniform(0.5, 2.5)
+                print(f"  Retrying batch after HTTP {exc.code} in {wait_s:.1f}s...")
                 time.sleep(wait_s)
                 continue
             raise last_exc from exc
         except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
             last_exc = exc
             if attempt < 3:
-                wait_s = backoff_delays[attempt]
-                print(f"  Retrying batch after {type(exc).__name__} in {wait_s}s...")
+                wait_s = backoff_delays[attempt] + random.uniform(0.5, 2.5)
+                print(f"  Retrying batch after {type(exc).__name__} in {wait_s:.1f}s...")
                 time.sleep(wait_s)
                 continue
             raise
@@ -387,15 +465,18 @@ def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
 
         raw_dn = str(pl.get("display_name") or pl.get("displayName") or "").strip()
         hint_text = f"{label} {raw_dn}"
-        if pl.get("unit") in {"day", "week", "month", "year", "once"}:
-            p_out["unit"] = pl["unit"]
-        elif ANNUAL_HINT_RE.search(hint_text):
-            p_out["unit"] = "year"
+        if SEMIANNUAL_HINT_RE.search(hint_text):
+            p_out["unit"] = "month"
+            p_out["count"] = 6
         elif QUARTERLY_HINT_RE.search(hint_text):
             p_out["unit"] = "month"
             p_out["count"] = 3
+        elif ANNUAL_HINT_RE.search(hint_text):
+            p_out["unit"] = "year"
         elif MONTHLY_HINT_RE.search(hint_text):
             p_out["unit"] = "month"
+        elif pl.get("unit") in {"day", "week", "month", "year", "once"}:
+            p_out["unit"] = pl["unit"]
         else:
             p_out["unit"] = out["unit"]
 
@@ -508,12 +589,14 @@ def main() -> int:
     pending: list[dict[str, str]] = []
     skipped_existing = 0
     for spec in all_specs:
-        norm = _normalize_token(spec["name"])
-        if norm in existing_tokens:
+        spec_tokens = _expand_name_tokens(spec["name"], require_meaningful=False)
+        if spec_tokens & existing_tokens:
             skipped_existing += 1
             continue
         pending.append(spec)
-        existing_tokens.add(norm)
+        existing_tokens.update(
+            _expand_name_tokens(spec["name"], require_meaningful=True)
+        )
 
     if args.limit > 0:
         pending = pending[: args.limit]

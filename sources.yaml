@@ -205,8 +205,6 @@ sources:
   region_note: CN CNY standard plans
 - key: 115_vip
   pricing_url: https://115.com/
-  app_store_id: '1503466530'
-  country: cn
   region_note: CN CNY standard plans
 - key: tianyi_cloud_vip
   pricing_url: https://cloud.189.cn/
@@ -218,8 +216,6 @@ sources:
   region_note: CN CNY standard plans
 - key: coze_cn
   pricing_url: https://www.coze.cn
-  app_store_id: '6756881608'
-  country: cn
   region_note: CN CNY standard plans
 - key: trae_cn
   pricing_url: https://www.trae.com.cn
@@ -228,13 +224,9 @@ sources:
   region_note: CN CNY standard plans
 - key: tongyi_lingma
   pricing_url: https://lingma.aliyun.com
-  app_store_id: '6466733523'
-  country: cn
   region_note: CN CNY standard plans
 - key: marscode
   pricing_url: https://www.marscode.cn
-  app_store_id: '1215644262'
-  country: cn
   region_note: CN CNY standard plans
 - key: baidu_wenku
   pricing_url: https://wenku.baidu.com
@@ -243,8 +235,6 @@ sources:
   region_note: CN CNY standard plans
 - key: quark_scanner
   pricing_url: https://pan.quark.cn
-  app_store_id: '1197339497'
-  country: cn
   region_note: CN CNY standard plans
 - key: baimiao
   pricing_url: https://baimiao.app
@@ -253,13 +243,9 @@ sources:
   region_note: CN CNY standard plans
 - key: hongguo_danjutu
   pricing_url: https://hongguo.com
-  app_store_id: '6464457748'
-  country: cn
   region_note: CN CNY standard plans
 - key: kuaishou_duanju
   pricing_url: https://www.kuaishou.com
-  app_store_id: '6463710883'
-  country: cn
   region_note: CN CNY standard plans
 - key: xigua_video
   pricing_url: https://www.ixigua.com
@@ -273,8 +259,6 @@ sources:
   region_note: CN CNY standard plans
 - key: huanxi_streaming
   pricing_url: https://www.huanxi.com
-  app_store_id: '768602275'
-  country: cn
   region_note: CN CNY standard plans
 - key: maiduidui
   pricing_url: https://www.maiduidui.tv
@@ -286,17 +270,13 @@ sources:
   region_note: CN CNY standard plans
 - key: letv_vip
   pricing_url: https://www.le.com/
-  app_store_id: '6463710883'
-  country: cn
   region_note: CN CNY standard plans
 - key: fanqie_novel
   pricing_url: https://fanqienovel.com
-  app_store_id: '1387717110'
-  country: cn
   region_note: CN CNY standard plans
 - key: qimao_novel
   pricing_url: https://www.qimao.com
-  app_store_id: '1030674556'
+  app_store_id: '1387717110'
   country: cn
   region_note: CN CNY standard plans
 - key: jinjiang_vip
@@ -304,11 +284,9 @@ sources:
   region_note: CN CNY standard plans
 - key: dedao_member
   pricing_url: https://www.dedao.cn/
-  app_store_id: '1190199403'
-  country: cn
   region_note: CN CNY standard plans
 - key: fanshu_member
-  pricing_url: https://www.dandeng.com/
+  pricing_url: https://www.fanshu.cn/
   app_store_id: '963152777'
   country: cn
   region_note: CN CNY standard plans
@@ -317,8 +295,6 @@ sources:
   region_note: CN CNY standard plans
 - key: duokan_member
   pricing_url: https://www.duokan.com/
-  app_store_id: '1197339497'
-  country: cn
   region_note: CN CNY standard plans
 - key: ireader_member
   pricing_url: https://www.ireader.com/
@@ -327,8 +303,6 @@ sources:
   region_note: CN CNY standard plans
 - key: china_mobile_cloud_disk
   pricing_url: https://yun.cmpassport.com
-  app_store_id: '1421595143'
-  country: cn
   region_note: CN CNY standard plans
 - key: china_unicom_cloud_disk
   pricing_url: https://pan.wo.cn
@@ -343,8 +317,6 @@ sources:
   region_note: CN USD standard plans
 - key: uc_cloud_disk
   pricing_url: https://uc.cn
-  app_store_id: '629774477'
-  country: cn
   region_note: CN CNY standard plans
 - key: lenovo_personal_cloud
   pricing_url: https://www.lenovo.com.cn
@@ -361,8 +333,6 @@ sources:
   region_note: CN CNY standard plans
 - key: xiaomi_cloud
   pricing_url: https://i.mi.com
-  app_store_id: '1125256785'
-  country: cn
   region_note: CN CNY standard plans
 - key: huawei_cloud_space
   pricing_url: https://cloud.huawei.com
@@ -374,21 +344,15 @@ sources:
   region_note: CN CNY standard plans
 - key: vivo_cloud
   pricing_url: https://www.vivo.com
-  app_store_id: '980231513'
-  country: cn
   region_note: CN CNY standard plans
 - key: honor_cloud_space
   pricing_url: https://www.hihonor.com/
-  app_store_id: '472208016'
-  country: cn
   region_note: CN CNY standard plans
 - key: synology_c2_storage
   pricing_url: https://c2.synology.com/
   region_note: CN USD standard plans
 - key: yinxiang_biji_professional
   pricing_url: https://www.yinxiang.com
-  app_store_id: '1476268065'
-  country: cn
   region_note: CN CNY standard plans
 - key: youdao_note
   pricing_url: https://note.youdao.com/
@@ -412,13 +376,9 @@ sources:
   region_note: CN CNY standard plans
 - key: modao
   pricing_url: https://modao.cc/
-  app_store_id: '393670998'
-  country: cn
   region_note: CN CNY standard plans
 - key: lanhu
   pricing_url: https://lanhuapp.com/
-  app_store_id: '920341011'
-  country: cn
   region_note: CN CNY standard plans
 - key: js_design
   pricing_url: https://js.design/

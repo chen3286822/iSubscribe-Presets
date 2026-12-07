@@ -33,3 +33,23 @@ presets:
     price: 49.0
     unit: month
     display_name: 小米云服务钻石VIP 连续包月
+- key: duokan_member
+  name: 多看阅读会员
+  company: xiaomi
+  category: music-reading
+  icon: book
+  color: '#FF6600'
+  url: https://www.duokan.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - 多看阅读
+  - 多看会员
+  plans:
+  - label: 年卡
+    price: 149.0
+    unit: year
+    display_name: 多看阅读会员 年卡

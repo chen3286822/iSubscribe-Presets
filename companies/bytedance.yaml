@@ -109,30 +109,6 @@ presets:
     price: 168.0
     unit: year
     display_name: 抖音短剧 VIP 连续包年
-- key: kling_ai
-  name: 可灵 AI
-  company: bytedance
-  category: ai
-  icon: sparkles
-  color: '#6366F1'
-  url: https://klingai.kuaishou.com
-  currency: CNY
-  unit: month
-  count: 1
-  price: 66.0
-  supports_stacked_tiers: false
-  aliases:
-  - Kling AI
-  - 可灵AI
-  plans:
-  - label: 黄金会员连续包月
-    price: 66.0
-    unit: month
-    display_name: 可灵 AI 黄金会员连续包月
-  - label: 黄金会员年卡
-    price: 699.0
-    unit: year
-    display_name: 可灵 AI 黄金会员年卡
 - key: coze_cn
   name: 扣子专业版
   company: bytedance
@@ -149,6 +125,7 @@ presets:
   - Coze CN
   - 扣子
   - Coze专业版
+  - 扣子 Coze 专业版
   plans:
   - label: 专业版连续包月
     price: 99.0
@@ -193,6 +170,7 @@ presets:
   aliases:
   - 豆包MarsCode
   - MarsCode编程助手
+  - 字节豆包 MarsCode
   plans:
   - label: 个人免费版
     price: 0.0

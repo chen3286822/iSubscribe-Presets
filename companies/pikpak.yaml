@@ -1,7 +1,7 @@
 companies:
   pikpak:
-    zh: PikPak 会员
-    en: PikPak 会员
+    zh: PikPak
+    en: PikPak
     zh_sort: pikpak
     en_sort: pikpak
 presets:

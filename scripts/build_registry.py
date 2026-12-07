@@ -25,7 +25,13 @@ DIST_MANIFEST = DIST_DIR / "manifest.json"
 VALID_UNITS = {"day", "week", "month", "year", "once"}
 HEX_COLOR_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 CURRENCY_RE = re.compile(r"^[A-Z]{3}$")
-ANNUAL_HINT_RE = re.compile(r"(年卡|包年|年付|\bannual\b|\byearly\b)", re.IGNORECASE)
+ANNUAL_HINT_RE = re.compile(
+    r"((?<!半)年卡|(?<!半)包年|(?<!半)年付|\bannual\b|\byearly\b)", re.IGNORECASE
+)
+SEMIANNUAL_HINT_RE = re.compile(
+    r"(半年卡|包半年|半年付|\bsemi-?annual\b)", re.IGNORECASE
+)
+QUARTERLY_HINT_RE = re.compile(r"(季卡|包季|\bquarterly\b)", re.IGNORECASE)
 MONTHLY_HINT_RE = re.compile(r"(月卡|包月|月付|\bmonthly\b)", re.IGNORECASE)
 BARE_DISPLAY_NAMES = {
     "连续包月",
@@ -167,9 +173,23 @@ def validate_preset_item(
                 )
 
             eff_unit = str(plan.get("unit") or unit).strip()
+            try:
+                eff_count = int(plan.get("count") if plan.get("count") is not None else count)
+            except (TypeError, ValueError):
+                eff_count = 1
             dn = str(plan.get("display_name") or plan.get("displayName") or "").strip()
             hint_text = f"{label} {dn}"
-            if ANNUAL_HINT_RE.search(hint_text) and eff_unit != "year":
+            if SEMIANNUAL_HINT_RE.search(hint_text):
+                if eff_unit != "month" or eff_count != 6:
+                    errors.append(
+                        f"{source_label} ({key}): plans[{idx}] '{label}' indicates semi-annual billing but effective cycle is '{eff_count} {eff_unit}'"
+                    )
+            elif QUARTERLY_HINT_RE.search(hint_text):
+                if eff_unit != "month" or eff_count != 3:
+                    errors.append(
+                        f"{source_label} ({key}): plans[{idx}] '{label}' indicates quarterly billing but effective cycle is '{eff_count} {eff_unit}'"
+                    )
+            elif ANNUAL_HINT_RE.search(hint_text) and eff_unit != "year":
                 errors.append(
                     f"{source_label} ({key}): plans[{idx}] '{label}' indicates annual billing but effective unit is '{eff_unit}'"
                 )

@@ -12,6 +12,7 @@ includes:
 - companies/anthropic.yaml
 - companies/apple.yaml
 - companies/baidu.yaml
+- companies/baimiao.yaml
 - companies/bilibili.yaml
 - companies/bitwarden.yaml
 - companies/burger_king.yaml
@@ -28,7 +29,6 @@ includes:
 - companies/disney.yaml
 - companies/douban.yaml
 - companies/dropbox.yaml
-- companies/duokan.yaml
 - companies/fanshu.yaml
 - companies/flowus.yaml
 - companies/funshion.yaml

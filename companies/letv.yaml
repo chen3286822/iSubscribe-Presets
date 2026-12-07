@@ -28,6 +28,7 @@ presets:
   - label: 季卡
     price: 58.0
     unit: month
+    count: 3
     display_name: 乐视视频会员 季卡
   - label: 年卡
     price: 198.0
