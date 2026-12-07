@@ -8,7 +8,9 @@ import html
 import json
 import os
 import re
+import socket
 import sys
+import time
 import urllib.error
 import urllib.request
 from html.parser import HTMLParser
@@ -126,29 +128,55 @@ def call_llm(
     )
 
     endpoint = base_url.rstrip("/") + "/chat/completions"
-    payload = json.dumps(
-        {
-            "model": model,
-            "temperature": 0.1,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-        }
-    ).encode("utf-8")
+    body_obj: dict[str, Any] = {
+        "model": model,
+        "temperature": 0.1,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+    }
+    effort = os.environ.get("LLM_REASONING_EFFORT", "").strip()
+    if not effort and "generativelanguage.googleapis.com" in base_url:
+        effort = "low"
+    if effort:
+        body_obj["reasoning_effort"] = effort
 
-    req = urllib.request.Request(
-        endpoint,
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        body = json.loads(resp.read().decode("utf-8"))
+    payload = json.dumps(body_obj).encode("utf-8")
+
+    last_exc: Exception | None = None
+    body: dict[str, Any] | None = None
+    for attempt in range(2):
+        req = urllib.request.Request(
+            endpoint,
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            err_detail = exc.read().decode("utf-8", errors="replace")[:400]
+            if exc.code in {429, 503} and attempt == 0:
+                time.sleep(5)
+                last_exc = RuntimeError(f"HTTP {exc.code}: {err_detail}")
+                continue
+            raise RuntimeError(f"HTTP {exc.code}: {err_detail}") from exc
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            last_exc = exc
+            if attempt == 0:
+                time.sleep(5)
+                continue
+            raise
+
+    if body is None:
+        raise last_exc or RuntimeError("Empty LLM response")
 
     content = body["choices"][0]["message"]["content"].strip()
     if content.startswith("```"):
@@ -195,6 +223,12 @@ def main() -> int:
         default=0.85,
         help="Minimum LLM confidence required to apply an update (default: 0.85)",
     )
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=2.0,
+        help="Seconds to sleep between consecutive LLM checks (default: 2.0)",
+    )
     args = parser.parse_args()
 
     api_key = os.environ.get("LLM_API_KEY", "").strip()
@@ -213,8 +247,10 @@ def main() -> int:
     preset_index = load_preset_index()
     changes: list[dict[str, Any]] = []
     dirty_files: dict[Path, dict[str, Any]] = {}
+    checked_ok = 0
+    failed = 0
 
-    for src in sources:
+    for idx_src, src in enumerate(sources):
         key = str(src.get("key", "")).strip()
         if key not in preset_index:
             print(f"WARN: '{key}' in sources.yaml not found in companies/*.yaml, skipping.")
@@ -225,9 +261,13 @@ def main() -> int:
         region_note = str(src.get("region_note") or "")
         print(f"Checking {key}...")
         source_url, page_text = fetch_source_snapshot(src)
+        print(f"  Fetched {len(page_text)} chars from {source_url or 'N/A'}")
         if not page_text.strip():
             print(f"  Skipped {key}: empty fetch output.")
             continue
+
+        if idx_src > 0 and args.delay > 0:
+            time.sleep(args.delay)
 
         try:
             verdict = call_llm(
@@ -238,9 +278,12 @@ def main() -> int:
                 region_note=region_note,
                 page_text=page_text,
             )
-        except (urllib.error.URLError, json.JSONDecodeError, KeyError, TimeoutError) as exc:
+        except Exception as exc:
             print(f"  WARN: LLM check failed for {key}: {exc}")
+            failed += 1
             continue
+
+        checked_ok += 1
 
         changed = bool(verdict.get("changed"))
         confidence = float(verdict.get("confidence", 0.0))
@@ -298,6 +341,10 @@ def main() -> int:
         else:
             lines.append("本次巡检未发现高置信度的常规价格或档位变化。")
         Path(args.report).write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    if checked_ok == 0 and failed > 0:
+        print("ERROR: All LLM checks failed.", file=sys.stderr)
+        return 1
 
     return 0
 

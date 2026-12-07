@@ -98,17 +98,22 @@ def discover_via_llm(
         user_prompt += f"\nFetched Pricing Page:\n{page_text}\n"
 
     endpoint = base_url.rstrip("/") + "/chat/completions"
-    payload = json.dumps(
-        {
-            "model": model,
-            "temperature": 0.1,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-        }
-    ).encode("utf-8")
+    body_obj: dict[str, Any] = {
+        "model": model,
+        "temperature": 0.1,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+    }
+    effort = os.environ.get("LLM_REASONING_EFFORT", "").strip()
+    if not effort and "generativelanguage.googleapis.com" in base_url:
+        effort = "low"
+    if effort:
+        body_obj["reasoning_effort"] = effort
+
+    payload = json.dumps(body_obj).encode("utf-8")
 
     req = urllib.request.Request(
         endpoint,
@@ -119,7 +124,7 @@ def discover_via_llm(
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=45) as resp:
+    with urllib.request.urlopen(req, timeout=120) as resp:
         body = json.loads(resp.read().decode("utf-8"))
 
     content = body["choices"][0]["message"]["content"].strip()
