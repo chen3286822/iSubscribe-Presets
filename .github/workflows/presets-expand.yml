@@ -1,0 +1,89 @@
+name: Presets Batch Expand
+
+on:
+  workflow_dispatch:
+    inputs:
+      catalog:
+        description: 'Seed catalog to expand (china_top_200, global_top_500, or all)'
+        type: choice
+        required: true
+        default: 'china_top_200'
+        options:
+          - china_top_200
+          - global_top_500
+          - all
+      limit:
+        description: 'Max new services to generate in this run (0 = all remaining)'
+        required: true
+        default: '50'
+      batch_size:
+        description: 'Services per LLM request (default 8)'
+        required: true
+        default: '8'
+      enrich_appstore:
+        description: 'Lookup Apple App Store IDs and register into sources.yaml'
+        type: boolean
+        required: true
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  batch-expand:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check LLM secret availability
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "ERROR: LLM_API_KEY secret is required in Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run batch preset discovery
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || 'https://api.deepseek.com/v1' }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || 'deepseek-chat' }}
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.enrich_appstore }}" = "true" ]; then
+            EXTRA_FLAGS="--enrich-appstore"
+          fi
+          python -u scripts/batch_discover.py \
+            --catalog "${{ github.event.inputs.catalog }}" \
+            --limit "${{ github.event.inputs.limit }}" \
+            --batch-size "${{ github.event.inputs.batch_size }}" \
+            $EXTRA_FLAGS \
+            --report expand_report.md
+
+      - name: Rebuild registry index.yaml & dist/
+        run: |
+          python scripts/build_registry.py
+          python scripts/build_registry.py --check
+
+      - name: Create Pull Request with new presets
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'feat(presets): batch expand subscription catalog (${{ github.event.inputs.catalog }})'
+          title: 'feat(presets): 批量扩充订阅模板 (${{ github.event.inputs.catalog }})'
+          body-path: expand_report.md
+          branch: bot/presets-batch-expand
+          delete-branch: true
+          labels: |
+            presets
+            automated

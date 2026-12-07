@@ -1,0 +1,534 @@
+# Global Top 500 Subscription Services Seed Catalog (Resumable Batch Discovery)
+
+# --- AI & Machine Learning ---
+ChatGPT | https://openai.com/chatgpt/pricing/
+Claude | https://www.anthropic.com/pricing
+Google AI | https://one.google.com/about/plans
+Cursor | https://cursor.com/pricing
+GitHub Copilot | https://github.com/features/copilot/plans
+Midjourney | https://docs.midjourney.com/docs/plans
+Perplexity | https://www.perplexity.ai/pro
+Grok (xAI) | https://x.ai
+Poe | https://poe.com
+Character.AI+
+Runway | https://runwayml.com/pricing
+ElevenLabs | https://elevenlabs.io/pricing
+Suno | https://suno.com/pricing
+Udio | https://www.udio.com/pricing
+Kling AI Global
+Luma Dream Machine | https://lumalabs.ai
+HeyGen | https://www.heygen.com/pricing
+Synthesia | https://www.synthesia.io/pricing
+Descript | https://www.descript.com/pricing
+Jasper AI | https://www.jasper.ai/pricing
+Copy.ai | https://www.copy.ai/pricing
+Grammarly | https://www.grammarly.com/plans
+QuillBot | https://quillbot.com/premium
+DeepL Pro | https://www.deepl.com/pro
+Otter.ai | https://otter.ai/pricing
+Fireflies.ai | https://fireflies.ai/pricing
+Granola AI
+Gamma App | https://gamma.app/pricing
+Beautiful.ai | https://www.beautiful.ai/pricing
+Leonardo.ai | https://leonardo.ai/pricing
+Ideogram | https://ideogram.ai/pricing
+Magnific AI
+Photoroom Pro
+Remove.bg | https://www.remove.bg/pricing
+Topaz Labs
+Windsurf (Codeium) | https://windsurf.com/pricing
+Tabnine | https://www.tabnine.com/pricing
+Replit Core | https://replit.com/pricing
+v0 by Vercel | https://v0.dev/pricing
+Lovable | https://lovable.dev/pricing
+Bolt.new | https://bolt.new
+Devin | https://cognition.ai
+OpenRouter
+Hugging Face PRO | https://huggingface.co/pricing
+Google Colab Pro | https://colab.research.google.com/signup
+Weights & Biases
+Raycast Pro | https://www.raycast.com
+Superhuman | https://superhuman.com
+Pika Labs
+Krea AI
+Civitai Membership
+Replicate
+Together AI
+GroqCloud
+Mistral AI
+
+# --- Productivity, Notes & Office ---
+Notion | https://www.notion.com/pricing
+Microsoft 365 | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+Google Workspace | https://workspace.google.com/pricing
+Evernote | https://evernote.com/compare-plans
+Obsidian Sync | https://obsidian.md/pricing
+Obsidian Publish
+Roam Research | https://roamresearch.com
+Craft Docs | https://www.craft.do/pricing
+Bear Notes Pro | https://bear.app
+Ulysses | https://ulysses.app
+iA Writer
+Day One Journal
+Readwise | https://readwise.io/pricing
+Pocket Premium
+Instapaper Premium
+Matter Reader
+Raindrop.io Pro | https://raindrop.io/pro
+Todoist Pro | https://todoist.com/pricing
+TickTick Premium | https://ticktick.com/upgrade
+Things Cloud
+OmniFocus
+Fantastical | https://flexibits.com/pricing
+Morgen Calendar
+Reclaim.ai | https://reclaim.ai/pricing
+Motion | https://www.usemotion.com/pricing
+Sunsama | https://www.sunsama.com/pricing
+Akiflow | https://akiflow.com
+Linear | https://linear.app/pricing
+Asana | https://asana.com/pricing
+Monday.com | https://monday.com/pricing
+Trello | https://trello.com/pricing
+Jira | https://www.atlassian.com/software/jira/pricing
+Confluence | https://www.atlassian.com/software/confluence/pricing
+ClickUp | https://clickup.com/pricing
+Airtable | https://airtable.com/pricing
+Smartsheet | https://www.smartsheet.com/pricing
+Coda | https://coda.io/pricing
+Basecamp | https://basecamp.com/pricing
+Miro | https://miro.com/pricing
+Whimsical | https://whimsical.com/pricing
+Lucidchart | https://lucid.co/pricing
+Xmind Pro | https://xmind.app/pricing
+MindNode
+Slack | https://slack.com/pricing
+Zoom | https://zoom.us/pricing
+Loom | https://www.loom.com/pricing
+Calendly | https://calendly.com/pricing
+DocuSign | https://www.docusign.com/products-and-pricing
+PandaDoc | https://www.pandadoc.com/pricing
+Smallpdf Pro | https://smallpdf.com/pricing
+PDF Expert | https://pdfexpert.com
+Goodnotes
+Notability
+
+# --- Creative, Design, Photo & Video Tools ---
+Adobe Creative Cloud | https://www.adobe.com/creativecloud/plans.html
+Adobe Photoshop
+Adobe Lightroom
+Adobe Acrobat Pro
+Adobe Express
+Figma | https://www.figma.com/pricing/
+Framer | https://www.framer.com/pricing/
+Webflow | https://webflow.com/pricing
+Canva Pro | https://www.canva.com/pricing/
+Sketch | https://www.sketch.com/pricing/
+Spline | https://spline.design/pricing
+Rive | https://rive.app/pricing
+Procreate Dreams
+Capture One | https://www.captureone.com/en/pricing
+VSCO Membership
+Darkroom+
+Halide Mark II
+Photomator
+Luminar Neo | https://skylum.com/luminar
+CapCut Pro | https://www.capcut.com
+DaVinci Resolve Studio
+Epidemic Sound | https://www.epidemicsound.com/pricing/
+Artlist | https://artlist.io/pricing
+Envato Elements | https://elements.envato.com/pricing
+Shutterstock | https://www.shutterstock.com/pricing
+Adobe Stock | https://stock.adobe.com/plans
+Freepik Premium | https://www.freepik.com/pricing
+Flaticon Premium
+Iconscout
+LottieFiles | https://lottiefiles.com/pricing
+Dribbble Pro | https://dribbble.com/pro
+Behance Pro
+Blender Studio | https://studio.blender.org
+Maxon One (Cinema 4D)
+Autodesk Fusion
+Setapp | https://setapp.com
+CleanMyMac | https://macpaw.com/cleanmymac
+Bartender
+BetterTouchTool
+1Blocker
+Alfred Powerpack
+Hazel
+Keyboard Maestro
+TextExpander | https://textexpander.com/pricing
+PopClip
+CleanShot X | https://cleanshot.com/pricing
+Screen Studio | https://www.screen.studio/pricing
+Streamlabs Ultra
+Restream | https://restream.io/pricing
+
+# --- Cloud Storage, Backup & Sync ---
+iCloud+ | https://support.apple.com/en-us/108047
+Google One | https://one.google.com/about/plans
+Dropbox | https://www.dropbox.com/plans
+Box | https://www.box.com/pricing
+pCloud | https://www.pcloud.com/cloud-storage-pricing-plans.html
+Sync.com | https://www.sync.com/pricing/
+MEGA | https://mega.io/pricing
+Proton Drive | https://proton.me/drive/pricing
+Tresorit | https://tresorit.com/pricing
+Internxt | https://internxt.com/pricing
+Backblaze | https://www.backblaze.com/cloud-backup/pricing
+Carbonite | https://www.carbonite.com
+IDrive | https://www.idrive.com/pricing
+Acronis Cyber Protect
+Arq Backup
+Wasabi Cloud Storage | https://wasabi.com/pricing
+Backblaze B2
+Koofr | https://koofr.eu/pricing/
+Filen | https://filen.io/pricing
+Synology C2 Backup
+
+# --- Developer, Hosting, Domains & DevOps ---
+GitHub Pro | https://github.com/pricing
+GitLab | https://about.gitlab.com/pricing/
+Bitbucket
+Vercel | https://vercel.com/pricing
+Netlify | https://www.netlify.com/pricing/
+Cloudflare Pro | https://www.cloudflare.com/plans/
+Cloudflare Domains | https://www.cloudflare.com/products/registrar/
+Render | https://render.com/pricing
+Railway | https://railway.com/pricing
+Fly.io | https://fly.io/pricing
+Heroku | https://www.heroku.com/pricing
+DigitalOcean | https://www.digitalocean.com/pricing
+Linode (Akamai)
+Vultr | https://www.vultr.com/pricing/
+Hetzner Cloud | https://www.hetzner.com/cloud
+AWS Lightsail
+OVHcloud
+Porkbun Domains | https://porkbun.com
+Namecheap | https://www.namecheap.com
+GoDaddy | https://www.godaddy.com
+Hover Domains
+Supabase | https://supabase.com/pricing
+PlanetScale | https://planetscale.com/pricing
+Neon Postgres | https://neon.tech/pricing
+Turso | https://turso.tech/pricing
+MongoDB Atlas | https://www.mongodb.com/pricing
+Upstash | https://upstash.com/pricing
+Sentry | https://sentry.io/pricing/
+Datadog | https://www.datadoghq.com/pricing/
+PostHog | https://posthog.com/pricing
+Plausible Analytics | https://plausible.io/#pricing
+Fathom Analytics | https://usefathom.com/pricing
+Mixpanel | https://mixpanel.com/pricing/
+Amplitude | https://amplitude.com/pricing
+Postman | https://www.postman.com/pricing/
+Insomnia
+JetBrains All Products | https://www.jetbrains.com/store/
+JetBrains IntelliJ IDEA
+JetBrains WebStorm
+JetBrains PyCharm
+JetBrains Rider
+JetBrains GoLand
+Sublime Text
+Docker Pro | https://www.docker.com/pricing/
+OrbStack Pro
+ngrok | https://ngrok.com/pricing
+Tailscale | https://tailscale.com/pricing
+ZeroTier
+CodeRabbit | https://www.coderabbit.ai/pricing
+Snyk | https://snyk.io/plans/
+SonarCloud
+CircleCI | https://circleci.com/pricing/
+BrowserStack | https://www.browserstack.com/pricing
+Bubble.io | https://bubble.io/pricing
+FlutterFlow | https://flutterflow.io/pricing
+Retool | https://retool.com/pricing
+Zapier | https://zapier.com/pricing
+Make (Integromat) | https://www.make.com/en/pricing
+n8n Cloud | https://n8n.io/pricing/
+IFTTT Pro | https://ifttt.com/plans
+
+# --- Email, Marketing, Creator & E-Commerce SaaS ---
+Fastmail | https://www.fastmail.com/pricing/
+Hey Email | https://www.hey.com/pricing/
+Tuta (Tutanota) | https://tuta.com/pricing
+Mailbox.org | https://mailbox.org/en/pricing
+Posteo | https://posteo.de/en
+StartMail
+Resend | https://resend.com/pricing
+Postmark | https://postmarkapp.com/pricing
+SendGrid | https://sendgrid.com/en-us/pricing
+Mailgun | https://www.mailgun.com/pricing/
+Mailchimp | https://mailchimp.com/pricing/
+Kit (ConvertKit) | https://kit.com/pricing
+Beehiiv | https://www.beehiiv.com/pricing
+Substack | https://substack.com
+Ghost(Pro) | https://ghost.org/pricing/
+Squarespace | https://www.squarespace.com/pricing
+Wix | https://www.wix.com/plans
+Shopify | https://www.shopify.com/pricing
+WordPress.com | https://wordpress.com/pricing/
+Carrd Pro | https://carrd.co
+HubSpot Starter | https://www.hubspot.com/pricing
+Intercom | https://www.intercom.com/pricing
+Zendesk | https://www.zendesk.com/pricing/
+Typeform | https://www.typeform.com/pricing/
+Tally Pro | https://tally.so/pricing
+QuickBooks Online | https://quickbooks.intuit.com/pricing/
+Xero | https://www.xero.com/pricing-plans/
+FreshBooks | https://www.freshbooks.com/pricing
+Wave Accounting
+Gumroad
+Lemon Squeezy
+Patreon
+Buy Me a Coffee
+Ko-fi Gold
+
+# --- Security, Privacy & VPN ---
+1Password | https://1password.com/pricing
+Bitwarden | https://bitwarden.com/pricing/
+Dashlane | https://www.dashlane.com/pricing
+Keeper Security | https://www.keepersecurity.com/pricing/personal-and-family.html
+NordPass | https://nordpass.com/plans/
+Proton | https://proton.me/mail/pricing
+Proton VPN | https://protonvpn.com/pricing
+Proton Pass | https://proton.me/pass/pricing
+Mullvad VPN | https://mullvad.net/en/pricing
+NordVPN | https://nordvpn.com/pricing/
+ExpressVPN | https://www.expressvpn.com/order
+Surfshark | https://surfshark.com/pricing
+CyberGhost VPN
+Private Internet Access
+Windscribe Pro | https://windscribe.com/upgrade
+IVPN | https://www.ivpn.net/pricing/
+AdGuard | https://adguard.com/en/license.html
+NextDNS | https://nextdns.io/pricing
+Control D | https://controld.com/plans
+SimpleLogin | https://simplelogin.io/pricing/
+Addy.io (AnonAddy)
+Incogni | https://incogni.com
+DeleteMe
+Malwarebytes | https://www.malwarebytes.com/pricing
+Little Snitch
+Norton 360
+Kagi Search | https://kagi.com/pricing
+
+# --- Video Streaming, Sports & TV ---
+Netflix | https://help.netflix.com/en/node/24926
+YouTube Premium | https://www.youtube.com/premium
+Disney+ | https://www.disneyplus.com
+Apple TV+ | https://www.apple.com/apple-tv-plus/
+Apple One | https://www.apple.com/apple-one/
+Amazon Prime Video
+Max (HBO) | https://www.max.com
+Hulu | https://www.hulu.com
+Paramount+ | https://www.paramountplus.com
+Peacock | https://www.peacocktv.com
+Crunchyroll | https://www.crunchyroll.com/premium
+MUBI | https://mubi.com
+Criterion Channel | https://www.criterionchannel.com
+CuriosityStream | https://curiositystream.com
+Nebula | https://nebula.tv
+Twitch Turbo | https://www.twitch.tv/turbo
+Vimeo | https://vimeo.com/upgrade
+Plex Pass | https://www.plex.tv/plex-pass/
+Emby Premiere
+Infuse Pro | https://firecore.com/infuse
+YouTube TV
+FuboTV
+Sling TV
+ESPN+
+DAZN
+NBA League Pass
+F1 TV Pro
+UFC Fight Pass
+Discovery+
+Shudder
+DMM Premium
+U-NEXT
+AbemaTV
+
+# --- Music, Audio, Podcasts & Reading ---
+Spotify | https://www.spotify.com/us/premium/
+Apple Music | https://www.apple.com/apple-music/
+YouTube Music
+Tidal | https://tidal.com/pricing
+Qobuz | https://www.qobuz.com/us-en/music/streaming/offers
+Amazon Music Unlimited
+Deezer | https://www.deezer.com/us/offers
+Pandora
+SoundCloud Go+ | https://checkout.soundcloud.com/go
+Bandcamp Pro
+Audible | https://www.audible.com/ep/memberbenefits
+Kindle Unlimited
+Everand (Scribd) | https://www.everand.com
+Kobo Plus
+Apple News+
+Blinkist | https://www.blinkist.com
+Headway
+Shortform
+Medium Membership | https://medium.com/membership
+The New York Times | https://www.nytimes.com/subscription
+The Economist | https://subscribenow.economist.com
+Financial Times | https://www.ft.com/products
+The Wall Street Journal
+Bloomberg
+The Atlantic
+The New Yorker
+Wired
+Stratechery | https://stratechery.com/membership/
+The Information
+Pocket Casts Plus | https://pocketcasts.com/plus/
+Overcast Premium
+Castro Plus
+Snipd Premium
+Pixiv Premium
+
+# --- Education & Learning ---
+MasterClass | https://www.masterclass.com
+Skillshare | https://www.skillshare.com/en/membership
+Coursera Plus | https://www.coursera.org/courseraplus
+Udemy Personal Plan
+edX
+DataCamp | https://www.datacamp.com/pricing
+Codecademy | https://www.codecademy.com/pricing
+Frontend Masters | https://frontendmasters.com
+Egghead.io
+Brilliant.org | https://brilliant.org/premium/
+Duolingo Super | https://www.duolingo.com/super
+Babbel
+Busuu
+Memrise Pro
+Chess.com | https://www.chess.com/membership
+Quizlet Plus
+Chegg Study
+Perlego
+
+# --- Gaming ---
+PlayStation Plus | https://www.playstation.com/en-us/ps-plus/
+Xbox Game Pass | https://www.xbox.com/en-US/xbox-game-pass
+Nintendo Switch Online | https://www.nintendo.com/us/switch/online/
+Apple Arcade | https://www.apple.com/apple-arcade/
+EA Play | https://www.ea.com/ea-play
+Ubisoft+ | https://store.ubisoft.com/ubisoftplus
+GeForce NOW | https://www.nvidia.com/en-us/geforce-now/memberships/
+Boosteroid
+Shadow PC | https://shadow.tech
+Discord Nitro | https://discord.com/nitro
+Roblox Premium
+Fortnite Crew
+Minecraft Realms Plus
+World of Warcraft
+Final Fantasy XIV
+RuneScape Membership
+EVE Online Omega
+iRacing
+Humble Choice | https://www.humblebundle.com/membership
+Nexus Mods Premium
+ExitLag | https://www.exitlag.com/pricing
+GearUP Booster
+
+# --- Shopping, Delivery, Mobility & Telecom ---
+Amazon Prime | https://www.amazon.com/amazonprime
+Walmart+ | https://www.walmart.com/plus
+Costco Membership | https://www.costco.com/join-costco.html
+Sam's Club Membership | https://www.samsclub.com/join
+Target Circle 360
+Uber One | https://www.uber.com/us/en/u/uber-one/
+DashPass (DoorDash) | https://www.doordash.com/dashpass
+Grubhub+
+Instacart+ | https://www.instacart.com/instacart-plus
+Lyft Pink | https://www.lyft.com/memberships/lyft-pink
+Deliveroo Plus
+Glovo Prime
+GrabUnlimited
+Shipt
+HelloFresh
+Blue Apron
+Starlink | https://www.starlink.com
+Google Fi | https://fi.google.com/about/plans
+Mint Mobile | https://www.mintmobile.com/plans/
+Visible Wireless
+Airalo eSIM
+Holafly eSIM
+Tesla Premium Connectivity
+Clear Plus
+AAA Membership
+Priority Pass
+
+# --- Smart Home, Hardware & Cloud Camera ---
+Ring Protect | https://ring.com/protect-plans
+Google Nest Aware | https://store.google.com/product/nest_aware
+Arlo Secure | https://www.arlo.com/en-us/arlosecure.html
+SimpliSafe Monitoring
+iRobot Select
+Garmin inReach
+
+# --- Finance, Investing & Travel ---
+Revolut Metal
+Wise
+Monzo Plus
+YNAB | https://www.ynab.com/pricing
+Monarch Money | https://www.monarchmoney.com/pricing
+Copilot Money | https://copilot.money
+Rocket Money
+PocketSmith | https://www.pocketsmith.com/pricing/
+TradingView | https://www.tradingview.com/pricing/
+Seeking Alpha Premium
+Yahoo Finance Plus
+Morningstar Investor
+Credit Karma / Experian
+Flighty Pro | https://flighty.com
+TripIt Pro
+AllTrails+
+Flightradar24 Gold | https://www.flightradar24.com/premium
+Windy.com Premium
+Carrot Weather
+
+# --- Health, Fitness, Wellness & Social ---
+Apple Fitness+ | https://www.apple.com/apple-fitness-plus/
+Peloton All-Access | https://www.onepeloton.com/membership
+Strava | https://www.strava.com/subscribe
+Zwift | https://www.zwift.com/pricing
+TrainerRoad
+WHOOP | https://www.whoop.com/us/en/membership/
+Oura Membership | https://ouraring.com/membership
+Eight Sleep Autopilot
+MyFitnessPal Premium | https://www.myfitnesspal.com/premium
+Cronometer Gold
+Lose It! Premium
+Noom
+Headspace | https://www.headspace.com/subscriptions
+Calm | https://www.calm.com
+Waking Up
+Ten Percent Happier
+Sleep Cycle Premium
+AutoSleep / Rise Science
+Flo Premium
+Clue Plus
+BetterHelp
+Talkspace
+Equinox+
+ClassPass | https://classpass.com/pricing
+Sweat App
+Centr by Chris Hemsworth
+Strong App Pro
+Hevy Pro
+JEFIT Elite
+Freeletics
+Runna
+Komoot Premium
+Gaia GPS
+OnX Hunt / Offroad
+Garmin Connect+
+Fitbit Premium
+X Premium | https://x.com/i/premium_sign_up
+Snapchat+
+Telegram Premium | https://telegram.org/faq_premium
+Reddit Premium
+LinkedIn Premium | https://premium.linkedin.com
+Tinder Gold
+Bumble Premium
+HingeX
+Match
+Flickr Pro | https://www.flickr.com/account/upgrade/pro
+500px Awesome

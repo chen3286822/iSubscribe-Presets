@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate v2 company/preset YAML entries for new services using an OpenAI-compatible LLM."""
+"""Batch-generate v2 company/preset YAML entries from catalogs or lists via LLM."""
 
 from __future__ import annotations
 
@@ -7,7 +7,11 @@ import argparse
 import json
 import os
 import re
+import socket
 import sys
+import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -15,11 +19,13 @@ from typing import Any
 import yaml
 
 from build_registry import dump_yaml, load_and_validate_registry, validate_preset_item
-from check_updates import fetch_url_text
+from check_updates import USER_AGENT, fetch_url_text
 
 
 REGISTRY_DIR = Path(__file__).resolve().parents[1]
 COMPANIES_DIR = REGISTRY_DIR / "companies"
+CATALOG_DIR = REGISTRY_DIR / "catalog"
+SOURCES_YAML = REGISTRY_DIR / "sources.yaml"
 
 VALID_CATEGORIES = [
     "ai",
@@ -37,65 +43,173 @@ VALID_CATEGORIES = [
     "social",
 ]
 
+VALID_ICONS = [
+    "sparkles",
+    "brain",
+    "code",
+    "palette",
+    "search",
+    "doc",
+    "bolt",
+    "apps",
+    "lock",
+    "globe",
+    "cloud",
+    "film",
+    "play",
+    "tv",
+    "music",
+    "book",
+    "bag",
+    "game",
+    "server",
+    "phone",
+    "wifi",
+    "dining",
+    "fitness",
+    "social",
+    "credit_card",
+]
 
-def parse_service_specs(raw_services: str, input_file: str) -> list[tuple[str, str]]:
-    specs: list[tuple[str, str]] = []
-    if raw_services.strip():
-        for part in raw_services.split(","):
-            item = part.strip()
-            if item:
-                specs.append((item, ""))
-    if input_file.strip():
-        for line in Path(input_file).read_text(encoding="utf-8").splitlines():
-            clean = line.strip()
-            if not clean or clean.startswith("#"):
-                continue
-            if "|" in clean:
-                name, url = clean.split("|", 1)
-                specs.append((name.strip(), url.strip()))
-            else:
-                specs.append((clean, ""))
+
+def _normalize_token(s: str) -> str:
+    return re.sub(r"[\s_\-:：/()（）.·+]+", "", s.strip().lower())
+
+
+def _parse_lines(lines: list[str], region_hint: str) -> list[dict[str, str]]:
+    specs: list[dict[str, str]] = []
+    for line in lines:
+        clean = line.strip()
+        if not clean or clean.startswith("#"):
+            continue
+        if "|" in clean:
+            name, url = clean.split("|", 1)
+            specs.append(
+                {
+                    "name": name.strip(),
+                    "url": url.strip(),
+                    "region": region_hint,
+                }
+            )
+        else:
+            specs.append({"name": clean, "url": "", "region": region_hint})
     return specs
 
 
-def discover_via_llm(
+def collect_specs(
+    catalog_choice: str,
+    raw_services: str,
+    input_file: str,
+) -> list[dict[str, str]]:
+    specs: list[dict[str, str]] = []
+    if catalog_choice in {"china_top_200", "all"}:
+        cn_file = CATALOG_DIR / "china_top_200.txt"
+        if cn_file.exists():
+            specs.extend(_parse_lines(cn_file.read_text(encoding="utf-8").splitlines(), "cn"))
+    if catalog_choice in {"global_top_500", "all"}:
+        gl_file = CATALOG_DIR / "global_top_500.txt"
+        if gl_file.exists():
+            specs.extend(_parse_lines(gl_file.read_text(encoding="utf-8").splitlines(), "global"))
+    if raw_services.strip():
+        specs.extend(_parse_lines(raw_services.split(","), "auto"))
+    if input_file.strip():
+        specs.extend(
+            _parse_lines(
+                Path(input_file).read_text(encoding="utf-8").splitlines(),
+                "auto",
+            )
+        )
+    return specs
+
+
+def build_existing_lookup(existing_presets: list[dict[str, Any]]) -> set[str]:
+    tokens: set[str] = set()
+    for p in existing_presets:
+        for field in (p.get("key"), p.get("name")):
+            if field:
+                norm = _normalize_token(str(field))
+                if norm:
+                    tokens.add(norm)
+        for alias in p.get("aliases") or []:
+            norm = _normalize_token(str(alias))
+            if norm and len(norm) >= 3:
+                tokens.add(norm)
+    return tokens
+
+
+def lookup_app_store_id(name: str, country: str) -> str | None:
+    query = urllib.parse.urlencode(
+        {"term": name, "country": country, "entity": "software", "limit": 1}
+    )
+    url = f"https://itunes.apple.com/search?{query}"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        results = data.get("results") or []
+        if results and results[0].get("trackId"):
+            return str(results[0]["trackId"])
+    except Exception:
+        return None
+    return None
+
+
+def call_llm_batch(
     *,
     api_key: str,
     base_url: str,
     model: str,
-    service_name: str,
-    pricing_url: str,
-    page_text: str,
-) -> dict[str, Any]:
+    batch_items: list[dict[str, str]],
+    existing_company_keys: list[str],
+) -> list[dict[str, Any]]:
     system_prompt = (
-        "Generate an iSubscribe v2 preset entry in strict JSON.\n"
+        "You are a subscription pricing catalog builder for iSubscribe.\n"
+        "Generate accurate v2 preset entries in STRICT JSON for EVERY item in the input batch.\n"
         f"Allowed categories: {', '.join(VALID_CATEGORIES)}.\n"
+        f"Allowed icons: {', '.join(VALID_ICONS)}.\n"
         "Allowed units: day, week, month, year, once.\n"
-        "Return strict JSON with keys:\n"
-        '{\n'
-        '  "company_key": "lowercase_snake_id",\n'
-        '  "company_info": {"zh": "...", "en": "...", "zh_sort": "pinyin_or_en", "en_sort": "en"},\n'
-        '  "preset": {\n'
-        '    "key": "lowercase_snake_id",\n'
-        '    "name": "Display Name",\n'
-        '    "company": "same_as_company_key",\n'
-        '    "category": "one_of_allowed_categories",\n'
-        '    "icon": "sparkles|cloud|doc|bag|film|music|game|lock|server|phone|dining|fitness|social",\n'
-        '    "color": "#RRGGBB",\n'
-        '    "url": "https://...",\n'
-        '    "currency": "USD|CNY|HKD|EUR|JPY",\n'
-        '    "unit": "month|year|...",\n'
-        '    "count": 1,\n'
-        '    "price": 10.0,\n'
-        '    "supports_stacked_tiers": false,\n'
-        '    "aliases": ["alias1", "alias2"],\n'
-        '    "plans": [{"label": "Pro", "price": 10.0, "display_name": "..."}]\n'
+        "Rules:\n"
+        "1. Reuse an existing company_key from existing_companies whenever the service belongs to that company.\n"
+        "2. For region='cn', prefer CNY and Mainland China official pricing; for region='global', prefer USD/HKD/EUR standard list pricing.\n"
+        "3. Include realistic current plans[] (up to 4 common consumer tiers) whenever the service has multiple tiers.\n"
+        "4. Return STRICT JSON ONLY matching:\n"
+        '{"items": [\n'
+        "  {\n"
+        '    "company_key": "lowercase_snake_id",\n'
+        '    "company_info": {"zh": "...", "en": "...", "zh_sort": "pinyin_or_en", "en_sort": "en"},\n'
+        '    "preset": {\n'
+        '      "key": "lowercase_snake_id",\n'
+        '      "name": "Display Name",\n'
+        '      "company": "same_as_company_key",\n'
+        '      "category": "one_of_allowed_categories",\n'
+        '      "icon": "one_of_allowed_icons",\n'
+        '      "color": "#RRGGBB",\n'
+        '      "url": "https://...",\n'
+        '      "currency": "CNY|USD|HKD|EUR|JPY",\n'
+        '      "unit": "month|year|day|week|once",\n'
+        '      "count": 1,\n'
+        '      "price": 10.0,\n'
+        '      "supports_stacked_tiers": false,\n'
+        '      "aliases": ["alias1", "alias2"],\n'
+        '      "plans": [{"label": "Pro", "price": 10.0, "display_name": "..."}]\n'
+        "    }\n"
         "  }\n"
-        "}"
+        "]}"
     )
-    user_prompt = f"Service: {service_name}\nPricing URL: {pricing_url or 'N/A'}\n"
-    if page_text:
-        user_prompt += f"\nFetched Pricing Page:\n{page_text}\n"
+
+    items_desc = []
+    for it in batch_items:
+        line = f"- name: {it['name']} | region: {it['region']}"
+        if it["url"]:
+            line += f" | url: {it['url']}"
+        if it.get("excerpt"):
+            line += f"\n  page_excerpt: {it['excerpt']}"
+        items_desc.append(line)
+
+    user_prompt = (
+        f"existing_companies: {', '.join(existing_company_keys[:120])}\n\n"
+        "Services to generate:\n" + "\n".join(items_desc)
+    )
 
     endpoint = base_url.rstrip("/") + "/chat/completions"
     body_obj: dict[str, Any] = {
@@ -114,27 +228,135 @@ def discover_via_llm(
         body_obj["reasoning_effort"] = effort
 
     payload = json.dumps(body_obj).encode("utf-8")
+    last_exc: Exception | None = None
+    body: dict[str, Any] | None = None
+    for attempt in range(3):
+        req = urllib.request.Request(
+            endpoint,
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")[:350]
+            last_exc = RuntimeError(f"HTTP {exc.code}: {detail}")
+            if exc.code in {429, 503} and attempt < 2:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise last_exc from exc
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            last_exc = exc
+            if attempt < 2:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise
 
-    req = urllib.request.Request(
-        endpoint,
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        body = json.loads(resp.read().decode("utf-8"))
+    if body is None:
+        raise last_exc or RuntimeError("Empty LLM response")
 
     content = body["choices"][0]["message"]["content"].strip()
     if content.startswith("```"):
         content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.DOTALL)
-    return json.loads(content)
+    parsed = json.loads(content)
+    if isinstance(parsed, dict) and isinstance(parsed.get("items"), list):
+        return [x for x in parsed["items"] if isinstance(x, dict)]
+    if isinstance(parsed, dict) and "preset" in parsed:
+        return [parsed]
+    return []
+
+
+def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
+    out = dict(preset)
+    out["key"] = re.sub(r"[^a-z0-9_]+", "_", str(out.get("key", "")).strip().lower()).strip("_")
+    out["company"] = company_key
+    cat = str(out.get("category", "tools")).strip()
+    if cat not in VALID_CATEGORIES:
+        out["category"] = "tools"
+    icon = str(out.get("icon", "credit_card")).strip()
+    if icon not in VALID_ICONS:
+        out["icon"] = "credit_card"
+    color = str(out.get("color", "#007AFF")).strip()
+    if not color.startswith("#"):
+        color = f"#{color}"
+    if not re.match(r"^#[0-9A-Fa-f]{6}$", color):
+        color = "#007AFF"
+    out["color"] = color.upper()
+    out["currency"] = str(out.get("currency", "USD")).strip().upper()[:3] or "USD"
+    unit = str(out.get("unit", "month")).strip().lower()
+    out["unit"] = unit if unit in {"day", "week", "month", "year", "once"} else "month"
+    try:
+        out["count"] = max(1, int(out.get("count", 1)))
+    except (TypeError, ValueError):
+        out["count"] = 1
+    try:
+        out["price"] = max(0.0, float(out.get("price", 0.0)))
+    except (TypeError, ValueError):
+        out["price"] = 0.0
+
+    clean_plans = []
+    for pl in out.get("plans") or []:
+        if not isinstance(pl, dict):
+            continue
+        label = str(pl.get("label", "")).strip()
+        if not label:
+            continue
+        try:
+            p_price = max(0.0, float(pl.get("price", out["price"])))
+        except (TypeError, ValueError):
+            continue
+        p_out: dict[str, Any] = {"label": label, "price": p_price}
+        if pl.get("currency"):
+            p_out["currency"] = str(pl["currency"]).strip().upper()[:3]
+        if pl.get("unit") in {"day", "week", "month", "year", "once"}:
+            p_out["unit"] = pl["unit"]
+        if pl.get("count") is not None:
+            try:
+                p_out["count"] = max(1, int(pl["count"]))
+            except (TypeError, ValueError):
+                pass
+        dn = pl.get("display_name") or pl.get("displayName")
+        if dn:
+            p_out["display_name"] = str(dn).strip()
+        clean_plans.append(p_out)
+    if clean_plans:
+        out["plans"] = clean_plans
+    else:
+        out.pop("plans", None)
+    return out
+
+
+def append_to_sources_yaml(new_sources: list[dict[str, Any]]) -> int:
+    if not new_sources or not SOURCES_YAML.exists():
+        return 0
+    doc = yaml.safe_load(SOURCES_YAML.read_text(encoding="utf-8")) or {}
+    sources: list[dict[str, Any]] = doc.setdefault("sources", [])
+    existing_keys = {str(s.get("key", "")) for s in sources}
+    added = 0
+    for s in new_sources:
+        if s["key"] not in existing_keys:
+            sources.append(s)
+            existing_keys.add(s["key"])
+            added += 1
+    if added > 0:
+        SOURCES_YAML.write_text(dump_yaml(doc), encoding="utf-8")
+    return added
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--catalog",
+        choices=["none", "china_top_200", "global_top_500", "all"],
+        default="none",
+        help="Built-in seed catalog to expand from (default: none)",
+    )
     parser.add_argument(
         "--services",
         default="",
@@ -146,15 +368,43 @@ def main() -> int:
         help="Path to text file with one 'ServiceName' or 'ServiceName | https://...' per line",
     )
     parser.add_argument(
+        "--limit",
+        type=int,
+        default=50,
+        help="Max new services to add in this run (0 = all remaining; default: 50)",
+    )
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=8,
+        help="Services generated per LLM request (default: 8)",
+    )
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=3.0,
+        help="Seconds to wait between LLM batch calls (default: 3.0)",
+    )
+    parser.add_argument(
+        "--enrich-appstore",
+        action="store_true",
+        help="Lookup Apple App Store IDs and register new entries in sources.yaml",
+    )
+    parser.add_argument(
+        "--report",
+        default="",
+        help="Optional Markdown file path for batch summary report",
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
         help="Print generated YAML without writing to companies/",
     )
     args = parser.parse_args()
 
-    specs = parse_service_specs(args.services, args.input)
-    if not specs:
-        print("Provide --services or --input.", file=sys.stderr)
+    all_specs = collect_specs(args.catalog, args.services, args.input)
+    if not all_specs:
+        print("Provide --catalog, --services, or --input.", file=sys.stderr)
         return 1
 
     api_key = os.environ.get("LLM_API_KEY", "").strip()
@@ -166,62 +416,181 @@ def main() -> int:
 
     _, existing_companies, existing_presets, _ = load_and_validate_registry()
     seen_keys = {str(p["key"]) for p in existing_presets}
-    existing_names = {str(p["name"]).strip().lower() for p in existing_presets}
+    existing_tokens = build_existing_lookup(existing_presets)
 
-    added = 0
-    for svc_name, pricing_url in specs:
-        if svc_name.lower() in existing_names:
-            print(f"Skipping '{svc_name}': already present in registry.")
+    pending: list[dict[str, str]] = []
+    skipped_existing = 0
+    for spec in all_specs:
+        norm = _normalize_token(spec["name"])
+        if norm in existing_tokens:
+            skipped_existing += 1
+            continue
+        pending.append(spec)
+        existing_tokens.add(norm)
+
+    if args.limit > 0:
+        pending = pending[: args.limit]
+
+    print(
+        f"Catalog total={len(all_specs)}, already_present={skipped_existing}, "
+        f"queued_this_run={len(pending)}"
+    )
+
+    added_records: list[dict[str, Any]] = []
+    new_sources: list[dict[str, Any]] = []
+    failed_count = 0
+
+    batch_size = max(1, min(args.batch_size, 15))
+    for start in range(0, len(pending), batch_size):
+        chunk = pending[start : start + batch_size]
+        for item in chunk:
+            if item["url"]:
+                try:
+                    item["excerpt"] = fetch_url_text(item["url"], timeout=10, max_chars=2500)
+                except Exception:
+                    item["excerpt"] = ""
+
+        if start > 0 and args.delay > 0:
+            time.sleep(args.delay)
+
+        print(
+            f"Generating batch {start // batch_size + 1} "
+            f"({len(chunk)} items: {', '.join(x['name'] for x in chunk)})..."
+        )
+        try:
+            generated_items = call_llm_batch(
+                api_key=api_key,
+                base_url=base_url,
+                model=model,
+                batch_items=chunk,
+                existing_company_keys=sorted(existing_companies.keys()),
+            )
+        except Exception as exc:
+            print(f"  WARN: Batch LLM call failed: {exc}")
+            failed_count += len(chunk)
             continue
 
-        page_text = ""
-        if pricing_url:
+        batch_by_company: dict[Path, dict[str, Any]] = {}
+        for idx_g, g in enumerate(generated_items):
             try:
-                page_text = fetch_url_text(pricing_url)
+                c_key = re.sub(
+                    r"[^a-z0-9_]+",
+                    "_",
+                    str(g.get("company_key", "")).strip().lower(),
+                ).strip("_")
+                raw_preset = g.get("preset")
+                if not c_key or not isinstance(raw_preset, dict):
+                    failed_count += 1
+                    continue
+
+                c_info = g.get("company_info")
+                if not isinstance(c_info, dict):
+                    c_info = {"zh": c_key, "en": c_key}
+                c_info_clean = {
+                    "zh": str(c_info.get("zh") or c_info.get("en") or c_key).strip(),
+                    "en": str(c_info.get("en") or c_info.get("zh") or c_key).strip(),
+                    "zh_sort": str(c_info.get("zh_sort") or c_key).strip().lower(),
+                    "en_sort": str(c_info.get("en_sort") or c_key).strip().lower(),
+                }
+                preset = sanitize_preset(raw_preset, c_key)
+                if not preset["key"]:
+                    failed_count += 1
+                    continue
+
+                temp_companies = {**existing_companies, c_key: c_info_clean}
+                errors = validate_preset_item(
+                    preset, temp_companies, set(seen_keys), f"batch:{preset['key']}"
+                )
+                if errors:
+                    print(f"  WARN invalid item {preset.get('key')}: {errors}")
+                    failed_count += 1
+                    continue
+
+                seen_keys.add(preset["key"])
+                if c_key not in existing_companies:
+                    existing_companies[c_key] = c_info_clean
+
+                target_file = COMPANIES_DIR / f"{c_key}.yaml"
+                if target_file in batch_by_company:
+                    doc = batch_by_company[target_file]
+                elif target_file.exists():
+                    doc = yaml.safe_load(target_file.read_text(encoding="utf-8")) or {}
+                else:
+                    doc = {"companies": {c_key: existing_companies[c_key]}, "presets": []}
+
+                doc.setdefault("companies", {}).setdefault(c_key, existing_companies[c_key])
+                doc.setdefault("presets", []).append(preset)
+                batch_by_company[target_file] = doc
+
+                added_records.append(
+                    {
+                        "key": preset["key"],
+                        "name": preset["name"],
+                        "company": c_key,
+                        "price": f"{preset['price']} {preset['currency']}/{preset['unit']}",
+                        "plans_count": len(preset.get("plans") or []),
+                    }
+                )
+
+                if args.enrich_appstore and not args.dry_run:
+                    region = chunk[idx_g]["region"] if idx_g < len(chunk) else "global"
+                    country = "cn" if region == "cn" else "us"
+                    pricing_url = str(preset.get("url") or "").strip()
+                    app_id = lookup_app_store_id(preset["name"], country)
+                    if pricing_url or app_id:
+                        src_entry: dict[str, Any] = {"key": preset["key"]}
+                        if pricing_url:
+                            src_entry["pricing_url"] = pricing_url
+                        if app_id:
+                            src_entry["app_store_id"] = app_id
+                            src_entry["country"] = country
+                        src_entry["region_note"] = f"{country.upper()} {preset['currency']} standard plans"
+                        new_sources.append(src_entry)
             except Exception as exc:
-                print(f"WARN: could not fetch {pricing_url}: {exc}")
-
-        generated = discover_via_llm(
-            api_key=api_key,
-            base_url=base_url,
-            model=model,
-            service_name=svc_name,
-            pricing_url=pricing_url,
-            page_text=page_text,
-        )
-        c_key = str(generated["company_key"]).strip()
-        c_info = generated["company_info"]
-        preset = generated["preset"]
-        preset["company"] = c_key
-
-        temp_companies = {**existing_companies, c_key: c_info}
-        errors = validate_preset_item(
-            preset, temp_companies, set(seen_keys), f"discover:{svc_name}"
-        )
-        if errors:
-            print(f"ERROR for '{svc_name}': {errors}")
-            continue
-
-        seen_keys.add(str(preset["key"]))
-        existing_companies[c_key] = c_info
-
-        target_file = COMPANIES_DIR / f"{c_key}.yaml"
-        if target_file.exists():
-            doc = yaml.safe_load(target_file.read_text(encoding="utf-8")) or {}
-        else:
-            doc = {"companies": {c_key: c_info}, "presets": []}
-        doc.setdefault("companies", {})[c_key] = c_info
-        doc.setdefault("presets", []).append(preset)
+                print(f"  WARN: Failed processing generated item: {exc}")
+                failed_count += 1
 
         if args.dry_run:
-            print(f"--- DRY RUN ({target_file.name}) ---")
-            print(dump_yaml(doc))
+            for path, doc in batch_by_company.items():
+                print(f"--- DRY RUN ({path.name}) ---")
+                print(dump_yaml(doc))
         else:
-            target_file.write_text(dump_yaml(doc), encoding="utf-8")
-            print(f"Added '{preset['key']}' into {target_file.name}")
-        added += 1
+            for path, doc in batch_by_company.items():
+                path.write_text(dump_yaml(doc), encoding="utf-8")
 
-    print(f"Done. Processed {len(specs)} item(s), added {added}.")
+    sources_added = 0
+    if not args.dry_run and args.enrich_appstore:
+        sources_added = append_to_sources_yaml(new_sources)
+
+    print(
+        f"Done. Added={len(added_records)}, failed={failed_count}, "
+        f"new_sources={sources_added}."
+    )
+
+    if args.report:
+        lines = [
+            "## 批量扩充订阅模板报告",
+            "",
+            f"- 目标目录：`{args.catalog}`（种子总数 `{len(all_specs)}`，已收录跳过 `{skipped_existing}`）",
+            f"- 本次新增模板：**{len(added_records)}** 个（失败/跳过 `{failed_count}` 个，新增巡检源 `{sources_added}` 个）",
+            f"- 当前模板库累计：**{len(seen_keys)}** 个模板",
+            "",
+        ]
+        if added_records:
+            lines.extend(
+                [
+                    "| Key | 名称 | 公司 | 默认价格 | 档位数 |",
+                    "| :--- | :--- | :--- | :--- | :--- |",
+                ]
+            )
+            for r in added_records:
+                lines.append(
+                    f"| `{r['key']}` | {r['name']} | `{r['company']}` | {r['price']} | {r['plans_count']} |"
+                )
+        Path(args.report).write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    if len(pending) > 0 and len(added_records) == 0 and failed_count > 0:
+        return 1
     return 0
 
 

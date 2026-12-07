@@ -21,6 +21,9 @@
 
 ```text
 iSubscribe-Presets/
+├── catalog/            # 国内 Top 200 & 国际 Top 500 种子清单（支持断点续跑）
+│   ├── china_top_200.txt
+│   └── global_top_500.txt
 ├── companies/          # 源文件：每个公司一个 YAML（人工维护 / 社区 PR / 机器人更新这里）
 ├── dist/               # 自动编译产物（供客户端单文件高速拉取）
 │   ├── presets.yaml    # 完整 v2 YAML
@@ -39,9 +42,10 @@ iSubscribe-Presets/
 
 ## 三、GitHub Actions 自动巡检配置（2 步开启）
 
-本仓库已内置两条工作流：
+本仓库已内置三条工作流：
 1. `.github/workflows/presets-ci.yml`：PR 时自动校验 `companies/*.yaml` 格式；合入 `main` 后自动重新编译 `index.yaml` 与 `dist/` 并提交。
-2. `.github/workflows/presets-auto-update.yml`：每周一北京时间 10:00 自动巡检 `sources.yaml`，检测到价格或档位变化时自动提交 Pull Request。
+2. `.github/workflows/presets-auto-update.yml`：每周一北京时间 10:00 自动巡检 `sources.yaml`（手动触发时 `keys` 留空即为全量巡检）。
+3. `.github/workflows/presets-expand.yml`：**一键扩充国内 Top 200 与国际 Top 500**（支持断点续跑、自动跳过已收录服务、自动生成 PR）。
 
 开启方式：
 1. 在 GitHub 仓库 **Settings → Secrets and variables → Actions → New repository secret** 添加：

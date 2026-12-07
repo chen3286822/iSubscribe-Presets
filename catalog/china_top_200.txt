@@ -1,0 +1,235 @@
+# 国内 Top 200 消费级与生产力订阅清单（支持断点续跑与分批生成）
+
+# --- AI 服务与智能助手 ---
+DeepSeek | https://www.deepseek.com
+Kimi 智能助手 | https://kimi.moonshot.cn
+豆包 AI | https://www.doubao.com
+通义千问 | https://tongyi.aliyun.com
+文心一言会员 | https://yiyan.baidu.com
+智谱清言 | https://chatglm.cn
+讯飞星火 | https://xinghuo.xfyun.cn
+腾讯元宝 | https://yuanbao.tencent.com
+海螺 AI | https://hailuoai.com
+秘塔 AI 搜索 | https://metaso.cn
+即梦 AI | https://jimeng.jianying.com
+可灵 AI | https://klingai.kuaishou.com
+扣子 Coze 专业版 | https://www.coze.cn
+Trae CN | https://www.trae.com.cn
+通义灵码 | https://lingma.aliyun.com
+字节豆包 MarsCode | https://www.marscode.cn
+百度文库会员 | https://wenku.baidu.com
+夸克扫描王会员
+白描会员
+扫描全能王 CamScanner
+
+# --- 视频、长剧集与短剧 ---
+爱奇艺 | https://www.iqiyi.com
+腾讯视频 | https://v.qq.com
+优酷 | https://www.youku.com
+芒果 TV | https://www.mgtv.com
+哔哩哔哩 | https://www.bilibili.com
+搜狐视频会员
+咪咕视频钻石会员
+PP体育 / 咪咕体育通
+央视频会员
+腾讯体育会员
+爱奇艺体育会员
+抖音极速/短剧会员
+红果短剧会员
+快手短剧会员
+西瓜视频会员
+南瓜电影会员
+欢喜首映会员
+埋堆堆会员
+风行视频会员
+乐视视频会员
+
+# --- 音乐、播客、有声书与数字阅读 ---
+QQ 音乐 | https://y.qq.com
+网易云音乐 | https://music.163.com
+酷狗音乐 | https://www.kugou.com
+酷我音乐豪华 VIP
+汽水音乐 VIP | https://music.douyin.com
+波点音乐 VIP
+咪咕音乐白金会员
+喜马拉雅 VIP | https://www.ximalaya.com
+蜻蜓 FM 会员
+荔枝播客会员
+小宇宙播客会员
+懒人听书会员
+猫耳 FM 会员
+微信读书付费会员 | https://weread.qq.com
+QQ 阅读会员 | https://book.qq.com
+起点读书会员 | https://www.qidian.com
+番茄小说会员
+七猫免费小说会员
+晋江文学城会员
+知乎盐选会员 | https://www.zhihu.com
+得到 App 会员
+樊登读书 / 帆书会员
+豆瓣读书 / 豆瓣时间会员
+Kindle / 多看阅读会员
+掌阅 iReader 会员
+
+# --- 云存储、网盘与同步盘 ---
+百度网盘 | https://pan.baidu.com
+夸克网盘 | https://pan.quark.cn
+阿里云盘 | https://www.alipan.com
+坚果云专业版 | https://www.jianguoyun.com
+115 网盘 VIP
+天翼云盘会员
+移动云盘会员
+联通云盘会员
+迅雷会员 | https://vip.xunlei.com
+PikPak 会员
+UC 网盘会员
+联想个人云 / 百度网盘青春版
+蓝奏云会员
+微云会员
+小米云服务会员 | https://i.mi.com
+华为云空间 | https://cloud.huawei.com
+OPPO 云服务会员
+vivo 云服务会员
+荣耀云空间会员
+Synology C2 Storage
+
+# --- 办公、笔记、效率与创作设计 ---
+WPS | https://vip.wps.cn
+飞书个人版 / 会员 | https://www.feishu.cn
+语雀会员 | https://www.yuque.com
+印象笔记专业版
+有道云笔记会员
+Notion 中文 / FlowUs 息流
+Wolai 我来会员
+幕布高级版
+Xmind 思维导图会员
+GitMind 思乎会员
+ProcessOn 会员
+墨刀个人版
+蓝湖设计会员
+即时设计专业版
+创客贴会员
+稿定设计会员
+Canva 可画中国版
+美图秀秀粉钻 VIP
+醒图 VIP
+剪映 VIP
+必剪会员
+万兴喵影会员
+Premiere / 达芬奇中国区插件
+滴答清单高级会员
+Todo清单 / 极简待办会员
+Flomo 浮墨笔记 Pro
+Cubox 稍后阅读 Pro
+钱迹 / 随手记 / 鲨鱼记账 VIP
+柠檬记账 / 网易有钱 VIP
+搜狗输入法会员 / 皮肤
+
+# --- 电商、超市与本地生活 ---
+淘宝 88VIP | https://www.taobao.com
+京东 PLUS 会员 | https://www.jd.com
+盒马 X 会员 | https://www.freshippo.com
+拼多多省钱月卡 | https://www.pinduoduo.com
+美团神会员 | https://www.meituan.com
+饿了么超级吃货卡 | https://www.ele.me
+山姆会员商店 | https://www.samsclub.cn
+Costco 开市客会员 | https://www.costco.com.cn
+麦德龙 PLUS 会员
+叮咚买菜绿卡会员
+朴朴超市会员
+小象超市会员
+唯品会超级 VIP
+得物会员
+闲鱼省心卖 / 玩家卡
+小红书薯队长 / 会员
+携程超级会员 / 黑钻
+飞猪 F3/F4 / 省钱卡
+同程旅行黑鲸会员
+去哪儿旅行卡
+滴滴打车青桔骑行月卡
+高德打车会员
+哈啰单车月卡
+美团单车月卡
+青桔单车月卡
+
+# --- 餐饮、咖啡与茶饮月卡 ---
+肯德基 KFC 大神卡 | https://www.kfc.com.cn
+麦当劳 麦金卡 | https://www.mcdonalds.com.cn
+汉堡王 国王卡 | https://www.bkchina.cn
+必胜客 尊享卡 | https://www.pizzahut.com.cn
+瑞幸咖啡 自由卡 | https://www.luckincoffee.com
+库迪咖啡畅饮卡
+星巴克 星享卡 / 月卡
+霸王茶姬会员卡
+喜茶会员卡
+奈雪的茶会员卡
+蜜雪冰城甜蜜卡
+塔斯汀会员卡
+达美乐比萨会员
+老乡鸡月卡
+吉野家会员卡
+
+# --- 游戏、月卡与网络加速 ---
+网易 UU 加速器 | https://uu.163.com
+雷神加速器时长包
+迅游加速器会员
+奇游联机宝加速器
+腾讯网游加速器
+Biubiu 加速器会员
+TapTap 玩赏家 / 云游戏
+腾讯 START 云游戏会员
+网易云游戏会员
+原神 月卡 (空月祝福) | https://ys.mihoyo.com
+崩坏：星穹铁道 列车补给凭证 | https://sr.mihoyo.com
+绝区零 绳网会员 | https://zzz.mihoyo.com
+鸣潮 月相观测卡
+王者荣耀 战令 / 贵族
+和平精英 精英手册
+地下城与勇士:起源 黑钻 | https://mdnf.qq.com
+QQ 会员 / 超级会员 SVIP
+QQ 黄钻豪华版
+QQ 红钻 / 绿钻组合
+
+# --- 云主机、域名、通讯与宽带 ---
+腾讯云服务器 CVM | https://cloud.tencent.com
+腾讯云域名 / DNSPod | https://www.dnspod.cn
+阿里云轻量服务器 | https://www.aliyun.com
+华为云耀云服务器 L 实例
+火山引擎云服务器
+七牛云对象存储资源包
+又拍云 CDN 资源包
+宝塔面板专业版
+1Panel 专业版
+中国电信 | https://www.189.cn
+中国移动 | https://www.10086.cn
+中国联通 | https://www.10010.com
+中国广电 5G 套餐
+长城宽带 / 鹏博士宽带
+阿里小号 / 移动和多号
+
+# --- 健身、医疗、教育与社交社区 ---
+乐刻运动 | https://www.leoao.com
+Keep 会员 | https://www.gotokeep.com
+训记 Pro 会员 | https://xunjiapp.cn
+薄荷健康会员
+每日瑜伽会员
+超级猩猩超猩卡
+咕咚会员
+百词斩会员
+墨墨背单词会员
+扇贝单词会员
+不背单词会员
+欧路词典专业版
+有道词典 VIP
+流利说英语会员
+多邻国中国区 Super
+虎扑会员 | https://www.hupu.com
+百度贴吧 | https://tieba.baidu.com
+微博会员 | https://weibo.com
+Soul 超级星人
+探探 VIP
+陌陌会员
+豆瓣会员
+小红书 / 绿洲 VIP
+腾讯文档会员
+石墨文档会员
