@@ -1,0 +1,27 @@
+companies:
+  windy:
+    zh: Windy
+    en: Windy
+    zh_sort: windy
+    en_sort: windy
+presets:
+- key: windy_premium
+  name: Windy Premium
+  company: windy
+  category: tools
+  icon: globe
+  color: '#0052CC'
+  url: https://www.windy.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Windy
+  - Windy Premium
+  plans:
+  - label: Annual
+    price: 29.99
+    unit: year
+    display_name: Windy Premium Annual

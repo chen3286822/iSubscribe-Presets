@@ -15,6 +15,7 @@ includes:
 - companies/adguard.yaml
 - companies/adobe.yaml
 - companies/airalo.yaml
+- companies/airtable.yaml
 - companies/akiflow.yaml
 - companies/alibaba.yaml
 - companies/alltrails.yaml
@@ -53,6 +54,7 @@ includes:
 - companies/blizzard.yaml
 - companies/bloomberg.yaml
 - companies/blue_apron.yaml
+- companies/bolt_new.yaml
 - companies/boosteroid.yaml
 - companies/box.yaml
 - companies/brilliant.yaml
@@ -69,6 +71,7 @@ includes:
 - companies/capture_one.yaml
 - companies/carbonite.yaml
 - companies/carrd.yaml
+- companies/carrot_weather.yaml
 - companies/castro.yaml
 - companies/ccp_games.yaml
 - companies/centr.yaml
@@ -94,6 +97,7 @@ includes:
 - companies/codecademy.yaml
 - companies/coderabbit.yaml
 - companies/codoon.yaml
+- companies/cognition.yaml
 - companies/control_d.yaml
 - companies/copilot_money.yaml
 - companies/copy_ai.yaml
@@ -112,6 +116,7 @@ includes:
 - companies/daily_yoga.yaml
 - companies/darkroom.yaml
 - companies/dashlane.yaml
+- companies/datacamp.yaml
 - companies/datadog.yaml
 - companies/day_one.yaml
 - companies/dazn.yaml
@@ -138,6 +143,7 @@ includes:
 - companies/dropbox.yaml
 - companies/duolingo.yaml
 - companies/ea.yaml
+- companies/edx.yaml
 - companies/egghead.yaml
 - companies/eight_sleep.yaml
 - companies/elevenlabs.yaml
@@ -145,6 +151,7 @@ includes:
 - companies/envato.yaml
 - companies/epic_games.yaml
 - companies/epidemic_sound.yaml
+- companies/equinox.yaml
 - companies/espn.yaml
 - companies/eudic.yaml
 - companies/everand.yaml
@@ -284,6 +291,7 @@ includes:
 - companies/lyft.yaml
 - companies/macpaw.yaml
 - companies/magnific_ai.yaml
+- companies/mailbox_org.yaml
 - companies/mailchimp.yaml
 - companies/mailgun.yaml
 - companies/maimemo.yaml
@@ -348,6 +356,7 @@ includes:
 - companies/notion.yaml
 - companies/nvidia.yaml
 - companies/obsidian.yaml
+- companies/omnifocus.yaml
 - companies/omnigroup.yaml
 - companies/onx.yaml
 - companies/openai.yaml
@@ -438,6 +447,7 @@ includes:
 - companies/shipt.yaml
 - companies/shopify.yaml
 - companies/shortform.yaml
+- companies/shutterstock.yaml
 - companies/simplelogin.yaml
 - companies/simplisafe.yaml
 - companies/sketch.yaml
@@ -447,6 +457,7 @@ includes:
 - companies/sleep_cycle.yaml
 - companies/sling_tv.yaml
 - companies/smallpdf.yaml
+- companies/smartsheet.yaml
 - companies/snapchat.yaml
 - companies/snipd.yaml
 - companies/snyk.yaml
@@ -461,6 +472,7 @@ includes:
 - companies/squarespace.yaml
 - companies/starbucks.yaml
 - companies/starlink.yaml
+- companies/startmail.yaml
 - companies/stratechery.yaml
 - companies/strava.yaml
 - companies/streamlabs.yaml
@@ -480,6 +492,7 @@ includes:
 - companies/synthesia.yaml
 - companies/tabnine.yaml
 - companies/tailscale.yaml
+- companies/talkspace.yaml
 - companies/tally.yaml
 - companies/tantan.yaml
 - companies/taptap.yaml
@@ -514,6 +527,7 @@ includes:
 - companies/typeform.yaml
 - companies/uber.yaml
 - companies/ubisoft.yaml
+- companies/udemy.yaml
 - companies/udio.yaml
 - companies/ufc.yaml
 - companies/ulysses.yaml
@@ -540,6 +554,7 @@ includes:
 - companies/whoop.yaml
 - companies/windscribe.yaml
 - companies/windsurf.yaml
+- companies/windy.yaml
 - companies/wired.yaml
 - companies/wise.yaml
 - companies/wix.yaml

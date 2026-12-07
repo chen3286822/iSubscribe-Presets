@@ -1,0 +1,35 @@
+companies:
+  carrot_weather:
+    zh: Carrot Weather
+    en: Carrot Weather
+    zh_sort: carrot_weather
+    en_sort: carrot_weather
+presets:
+- key: carrot_weather_premium
+  name: CARROT Weather Premium
+  company: carrot_weather
+  category: tools
+  icon: sparkles
+  color: '#FF6B00'
+  url: https://carrotweather.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - CARROT Weather
+  - Carrot Weather Tier Club
+  plans:
+  - label: Tier 1 Annual
+    price: 4.99
+    unit: year
+    display_name: CARROT Weather Tier 1 Annual
+  - label: Tier 2 Annual
+    price: 19.99
+    unit: year
+    display_name: CARROT Weather Tier 2 Annual
+  - label: Tier 3 Annual
+    price: 39.99
+    unit: year
+    display_name: CARROT Weather Tier 3 Annual

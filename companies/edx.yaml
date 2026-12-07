@@ -1,0 +1,27 @@
+companies:
+  edx:
+    zh: edX
+    en: edX
+    zh_sort: edx
+    en_sort: edx
+presets:
+- key: edx
+  name: edX
+  company: edx
+  category: music-reading
+  icon: book
+  color: '#02262B'
+  url: https://www.edx.org
+  currency: USD
+  unit: year
+  count: 1
+  price: 349.0
+  supports_stacked_tiers: false
+  aliases:
+  - edX
+  - edX All-Access
+  plans:
+  - label: Annual
+    price: 349.0
+    unit: year
+    display_name: edX Annual Subscription

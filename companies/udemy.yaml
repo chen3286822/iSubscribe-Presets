@@ -1,0 +1,31 @@
+companies:
+  udemy:
+    zh: Udemy
+    en: Udemy
+    zh_sort: udemy
+    en_sort: udemy
+presets:
+- key: udemy_personal_plan
+  name: Udemy Personal Plan
+  company: udemy
+  category: music-reading
+  icon: book
+  color: '#A435F0'
+  url: https://www.udemy.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Udemy
+  - Udemy Personal Plan
+  plans:
+  - label: Monthly
+    price: 19.99
+    unit: month
+    display_name: Udemy Personal Plan Monthly
+  - label: Annual
+    price: 199.99
+    unit: year
+    display_name: Udemy Personal Plan Annual

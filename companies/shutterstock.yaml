@@ -1,0 +1,30 @@
+companies:
+  shutterstock:
+    zh: Shutterstock
+    en: Shutterstock
+    zh_sort: s
+    en_sort: shutterstock
+presets:
+- key: shutterstock
+  name: Shutterstock
+  company: shutterstock
+  category: tools
+  icon: search
+  color: '#E31937'
+  url: https://www.shutterstock.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - Shutterstock Images
+  plans:
+  - label: 10 Images/Month Annual
+    price: 49.0
+    unit: year
+    display_name: Shutterstock 10 Images/Month Plan
+  - label: 50 Images/Month Annual
+    price: 149.0
+    unit: year
+    display_name: Shutterstock 50 Images/Month Plan

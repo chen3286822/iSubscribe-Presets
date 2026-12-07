@@ -28,3 +28,22 @@ presets:
     price: 167.88
     unit: year
     display_name: Skillshare Annual Membership
+- key: skillshare
+  name: Skillshare
+  company: skillshare
+  category: ai
+  icon: sparkles
+  color: '#00FF84'
+  url: https://www.skillshare.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 167.88
+  supports_stacked_tiers: false
+  aliases:
+  - skillshare membership
+  plans:
+  - label: Annual
+    price: 167.88
+    unit: year
+    display_name: Skillshare Annual Membership

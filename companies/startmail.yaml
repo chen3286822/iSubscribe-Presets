@@ -1,0 +1,29 @@
+companies:
+  startmail:
+    zh: StartMail
+    en: StartMail
+    zh_sort: startmail
+    en_sort: startmail
+presets:
+- key: startmail
+  name: StartMail
+  company: startmail
+  category: security
+  icon: lock
+  color: '#3B82F6'
+  url: https://www.startmail.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Monthly
+    price: 5.99
+    unit: month
+    display_name: StartMail Monthly
+  - label: Yearly
+    price: 59.99
+    unit: year
+    display_name: StartMail Yearly

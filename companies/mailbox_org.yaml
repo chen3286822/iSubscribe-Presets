@@ -1,0 +1,34 @@
+companies:
+  mailbox_org:
+    zh: Mailbox.org
+    en: Mailbox.org
+    zh_sort: mailbox
+    en_sort: mailbox
+presets:
+- key: mailbox_org
+  name: Mailbox.org
+  company: mailbox_org
+  category: security
+  icon: lock
+  color: '#1B4F72'
+  url: https://mailbox.org/en/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 3.0
+  supports_stacked_tiers: false
+  aliases:
+  - mailbox
+  plans:
+  - label: Light
+    price: 1.0
+    unit: month
+    display_name: Mailbox.org Light
+  - label: Standard
+    price: 3.0
+    unit: month
+    display_name: Mailbox.org Standard
+  - label: Premium
+    price: 9.0
+    unit: month
+    display_name: Mailbox.org Premium

@@ -1,0 +1,31 @@
+companies:
+  omnifocus:
+    zh: Omni Group
+    en: The Omni Group
+    zh_sort: omnigroup
+    en_sort: omnigroup
+presets:
+- key: omnifocus
+  name: OmniFocus
+  company: omnifocus
+  category: tools
+  icon: doc
+  color: '#303273'
+  url: https://www.omnigroup.com/omnifocus
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - OmniFocus Subscription
+  - OmniFocus 4
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: OmniFocus Monthly Subscription
+  - label: Yearly
+    price: 99.99
+    unit: year
+    display_name: OmniFocus Yearly Subscription

@@ -143,3 +143,27 @@ presets:
     price: 99.0
     unit: year
     display_name: Behance Pro Annual
+- key: adobe_photoshop
+  name: Adobe Photoshop
+  company: adobe
+  category: tools
+  icon: palette
+  color: '#31A8FF'
+  url: https://www.adobe.com/products/photoshop.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 22.99
+  supports_stacked_tiers: false
+  aliases:
+  - Photoshop
+  - PS
+  plans:
+  - label: Annual Plan, billed monthly
+    price: 22.99
+    unit: month
+    display_name: Adobe Photoshop Monthly Subscription
+  - label: Annual Plan, prepaid
+    price: 263.88
+    unit: year
+    display_name: Adobe Photoshop Annual Subscription

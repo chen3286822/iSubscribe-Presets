@@ -1,0 +1,27 @@
+companies:
+  cognition:
+    zh: Cognition
+    en: Cognition
+    zh_sort: cognition
+    en_sort: cognition
+presets:
+- key: devin
+  name: Devin
+  company: cognition
+  category: ai
+  icon: brain
+  color: '#111111'
+  url: https://cognition.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 500.0
+  supports_stacked_tiers: false
+  aliases:
+  - Devin AI
+  - Cognition Devin
+  plans:
+  - label: Standard
+    price: 500.0
+    unit: month
+    display_name: Devin Standard
