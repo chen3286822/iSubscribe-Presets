@@ -1,0 +1,22 @@
+companies:
+  tailscale:
+    zh: Tailscale
+    en: Tailscale
+    zh_sort: tailscale
+    en_sort: tailscale
+presets:
+- key: tailscale
+  name: Tailscale
+  company: tailscale
+  category: security
+  icon: globe
+  color: '#4B5563'
+  url: https://tailscale.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  aliases:
+  - tailscale
+  - ts
+  - 组网

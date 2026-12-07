@@ -1,0 +1,57 @@
+companies:
+  microsoft:
+    zh: 微软 (Microsoft)
+    en: Microsoft
+    zh_sort: weiruan
+    en_sort: microsoft
+presets:
+- key: onedrive
+  name: Microsoft 365
+  company: microsoft
+  category: cloud
+  icon: cloud
+  color: '#0078D4'
+  url: https://www.microsoft.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 398.0
+  aliases:
+  - 微软
+  - office
+  - '365'
+  - m365
+  - onedrive
+  - microsoft
+  plans:
+  - label: 个人版
+    price: 398.0
+    display_name: Microsoft 365 个人版
+  - label: 家庭版
+    price: 498.0
+    display_name: Microsoft 365 家庭版
+- key: xbox_gp
+  name: Xbox Game Pass
+  company: microsoft
+  category: gaming
+  icon: game
+  color: '#107C10'
+  url: https://www.xbox.com
+  currency: HKD
+  unit: month
+  count: 1
+  price: 79.0
+  aliases:
+  - xbox
+  - xgp
+  - game pass
+  plans:
+  - label: Core
+    price: 49.0
+    display_name: Xbox Game Pass Core
+  - label: PC
+    price: 49.0
+    display_name: PC Game Pass
+  - label: Ultimate
+    price: 79.0
+    display_name: Xbox Game Pass Ultimate

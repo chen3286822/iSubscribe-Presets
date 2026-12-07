@@ -1,0 +1,57 @@
+companies:
+  mihoyo:
+    zh: 米哈游 (miHoYo)
+    en: miHoYo
+    zh_sort: mihoyo
+    en_sort: mihoyo
+presets:
+- key: genshin_welkin
+  name: 原神 月卡 (空月祝福)
+  company: mihoyo
+  category: gaming
+  icon: game
+  color: '#3B82F6'
+  url: https://ys.mihoyo.com
+  currency: CNY
+  unit: day
+  count: 30
+  price: 30.0
+  aliases:
+  - 原神
+  - ys
+  - 月卡
+  - 空月
+  - mihoyo
+- key: hsr_express_pass
+  name: 崩坏：星穹铁道 列车补给凭证
+  company: mihoyo
+  category: gaming
+  icon: game
+  color: '#4F46E5'
+  url: https://sr.mihoyo.com
+  currency: CNY
+  unit: day
+  count: 30
+  price: 30.0
+  aliases:
+  - 星铁
+  - 崩铁
+  - 崩坏
+  - hsr
+  - mihoyo
+- key: zzz_inter_knot
+  name: 绝区零 绳网会员
+  company: mihoyo
+  category: gaming
+  icon: game
+  color: '#F59E0B'
+  url: https://zzz.mihoyo.com
+  currency: CNY
+  unit: day
+  count: 30
+  price: 30.0
+  aliases:
+  - 绝区零
+  - zql
+  - zzz
+  - mihoyo

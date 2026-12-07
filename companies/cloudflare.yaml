@@ -1,0 +1,22 @@
+companies:
+  cloudflare:
+    zh: Cloudflare
+    en: Cloudflare
+    zh_sort: cloudflare
+    en_sort: cloudflare
+presets:
+- key: cloudflare_domain
+  name: Cloudflare 域名续费
+  company: cloudflare
+  category: network
+  icon: globe
+  color: '#F38020'
+  url: https://dash.cloudflare.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 10.44
+  aliases:
+  - cloudflare
+  - cf
+  - 域名

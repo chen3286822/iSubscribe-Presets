@@ -1,0 +1,37 @@
+companies:
+  weibo:
+    zh: 微博
+    en: Weibo
+    zh_sort: weibo
+    en_sort: weibo
+presets:
+- key: weibo_vip
+  name: 微博会员
+  company: weibo
+  category: social
+  icon: social
+  color: '#E6162D'
+  url: https://weibo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  tiers:
+  - SVIP
+  - VVIP
+  - VIP
+  aliases:
+  - 微博
+  - wb
+  - weibo
+  plans:
+  - label: VIP
+    price: 12.0
+    display_name: 微博 VIP
+  - label: VVIP
+    price: 18.0
+    display_name: 微博 VVIP
+  - label: SVIP
+    price: 25.0
+    display_name: 微博 SVIP

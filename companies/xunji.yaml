@@ -1,0 +1,22 @@
+companies:
+  xunji:
+    zh: 训记
+    en: Xunji
+    zh_sort: xunji
+    en_sort: xunji
+presets:
+- key: xunji
+  name: 训记 Pro 会员
+  company: xunji
+  category: fitness
+  icon: fitness
+  color: '#111827'
+  url: https://xunjiapp.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  aliases:
+  - 训记
+  - xj
+  - 健身

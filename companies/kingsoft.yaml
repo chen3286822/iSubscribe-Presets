@@ -1,0 +1,37 @@
+companies:
+  kingsoft:
+    zh: 金山办公 (WPS)
+    en: Kingsoft (WPS)
+    zh_sort: jinshanbangong
+    en_sort: kingsoft
+presets:
+- key: wps
+  name: WPS
+  company: kingsoft
+  category: tools
+  icon: doc
+  color: '#EB3323'
+  url: https://vip.wps.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 148.0
+  supports_stacked_tiers: true
+  tiers:
+  - 超级会员 Pro
+  - 超级会员
+  - WPS 会员
+  aliases:
+  - wps
+  - 金山
+  - 办公
+  plans:
+  - label: WPS 会员
+    price: 89.0
+    display_name: WPS 会员
+  - label: 超级会员
+    price: 148.0
+    display_name: WPS 超级会员
+  - label: 超级会员 Pro
+    price: 248.0
+    display_name: WPS 超级会员 Pro

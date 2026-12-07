@@ -1,0 +1,29 @@
+companies:
+  mango_tv:
+    zh: 芒果 TV
+    en: Mango TV
+    zh_sort: mangguotv
+    en_sort: mangotv
+presets:
+- key: mango_tv
+  name: 芒果 TV
+  company: mango_tv
+  category: entertainment
+  icon: tv
+  color: '#FF7013'
+  url: https://www.mgtv.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 22.0
+  aliases:
+  - 芒果
+  - mgtv
+  - mg
+  plans:
+  - label: PC移动影视会员
+    price: 22.0
+    display_name: 芒果 TV 会员
+  - label: 全屏影视会员
+    price: 35.0
+    display_name: 芒果 TV 全屏会员

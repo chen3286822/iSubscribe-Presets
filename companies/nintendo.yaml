@@ -1,0 +1,36 @@
+companies:
+  nintendo:
+    zh: 任天堂 (Nintendo)
+    en: Nintendo
+    zh_sort: rentiantang
+    en_sort: nintendo
+presets:
+- key: nintendo
+  name: Nintendo Switch Online
+  company: nintendo
+  category: gaming
+  icon: game
+  color: '#E60012'
+  url: https://www.nintendo.com
+  currency: HKD
+  unit: year
+  count: 1
+  price: 155.0
+  aliases:
+  - ns
+  - switch
+  - 任天堂
+  - nso
+  plans:
+  - label: 个人版
+    price: 155.0
+    display_name: NSO 个人版
+  - label: 家庭版
+    price: 295.0
+    display_name: NSO 家庭版
+  - label: 个人+扩充包
+    price: 325.0
+    display_name: NSO 个人+扩充包
+  - label: 家庭+扩充包
+    price: 575.0
+    display_name: NSO 家庭+扩充包

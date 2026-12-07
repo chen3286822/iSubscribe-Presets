@@ -1,0 +1,22 @@
+companies:
+  pinduoduo:
+    zh: 拼多多
+    en: Pinduoduo
+    zh_sort: pinduoduo
+    en_sort: pinduoduo
+presets:
+- key: pdd_month_card
+  name: 拼多多省钱月卡
+  company: pinduoduo
+  category: shopping
+  icon: bag
+  color: '#E02E24'
+  url: https://www.pinduoduo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 5.9
+  aliases:
+  - 拼多多
+  - pdd
+  - 月卡

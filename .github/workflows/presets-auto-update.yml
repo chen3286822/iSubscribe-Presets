@@ -1,0 +1,80 @@
+name: Presets Auto Update
+
+on:
+  schedule:
+    # Every Monday 02:00 UTC (10:00 Beijing time)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: 'Optional comma-separated preset keys (e.g. chatgpt,claude); leave empty for all'
+        required: false
+        default: ''
+      min_confidence:
+        description: 'Minimum LLM confidence (0.0 - 1.0)'
+        required: false
+        default: '0.85'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check-preset-updates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check LLM secret availability
+        id: check_secret
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "LLM_API_KEY secret is not configured. Skipping automated pricing check."
+            echo "Add LLM_API_KEY in Settings -> Secrets and variables -> Actions to enable weekly auto-PRs."
+            echo "has_key=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_key=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.check_secret.outputs.has_key == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        if: steps.check_secret.outputs.has_key == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Check official pricing & App Store pages via LLM
+        if: steps.check_secret.outputs.has_key == 'true'
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || 'https://api.deepseek.com/v1' }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || 'deepseek-chat' }}
+        run: |
+          python scripts/check_updates.py \
+            --keys "${{ github.event.inputs.keys }}" \
+            --min-confidence "${{ github.event.inputs.min_confidence || '0.85' }}" \
+            --apply \
+            --report pr_body.md
+
+      - name: Rebuild registry index.yaml & dist/
+        if: steps.check_secret.outputs.has_key == 'true'
+        run: python scripts/build_registry.py
+
+      - name: Create Pull Request if presets changed
+        if: steps.check_secret.outputs.has_key == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'chore(presets): update subscription pricing from official sources'
+          title: 'chore(presets): 每周订阅价格自动巡检更新'
+          body-path: pr_body.md
+          branch: bot/presets-auto-update
+          delete-branch: true
+          labels: |
+            presets
+            automated

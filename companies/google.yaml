@@ -1,0 +1,82 @@
+companies:
+  google:
+    zh: Google
+    en: Google
+    zh_sort: google
+    en_sort: google
+presets:
+- key: gemini
+  name: Google AI
+  company: google
+  category: ai
+  icon: sparkles
+  color: '#4285F4'
+  url: https://one.google.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 199.0
+  aliases:
+  - gemini
+  - google
+  - 谷歌
+  plans:
+  - label: AI Pro 月付
+    price: 19.99
+    unit: month
+    display_name: Google AI Pro
+  - label: AI Pro 年付
+    price: 199.0
+    unit: year
+    display_name: Google AI Pro
+  - label: AI Ultra
+    price: 249.99
+    unit: month
+    display_name: Google AI Ultra
+- key: google_one
+  name: Google One
+  company: google
+  category: cloud
+  icon: cloud
+  color: '#34A853'
+  url: https://one.google.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.99
+  aliases:
+  - google one
+  - 谷歌网盘
+  plans:
+  - label: 100GB
+    price: 1.99
+  - label: 200GB
+    price: 2.99
+  - label: 2TB
+    price: 9.99
+- key: youtube
+  name: YouTube Premium
+  company: google
+  category: entertainment
+  icon: play
+  color: '#FF0000'
+  url: https://www.youtube.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 13.99
+  aliases:
+  - youtube
+  - yt
+  - 油管
+  - ytb
+  plans:
+  - label: 个人版
+    price: 13.99
+    display_name: YouTube Premium
+  - label: 家庭版
+    price: 22.99
+    display_name: YouTube Premium 家庭版
+  - label: 学生版
+    price: 7.99
+    display_name: YouTube Premium 学生版

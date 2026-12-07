@@ -1,0 +1,65 @@
+companies:
+  baidu:
+    zh: 百度
+    en: Baidu
+    zh_sort: baidu
+    en_sort: baidu
+presets:
+- key: baidu_pan
+  name: 百度网盘
+  company: baidu
+  category: cloud
+  icon: cloud
+  color: '#2979FF'
+  url: https://pan.baidu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  tiers:
+  - SVIP
+  - VIP
+  aliases:
+  - 百度
+  - 度盘
+  - 网盘
+  - bd
+  - baidu
+  plans:
+  - label: VIP
+    price: 10.0
+    display_name: 百度网盘 VIP
+  - label: SVIP
+    price: 25.0
+    display_name: 百度网盘 SVIP
+  - label: SVIP 包年
+    price: 263.0
+    unit: year
+    display_name: 百度网盘 SVIP
+- key: tieba_vip
+  name: 百度贴吧
+  company: baidu
+  category: social
+  icon: social
+  color: '#3385FF'
+  url: https://tieba.baidu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  tiers:
+  - 超级会员
+  - 皇冠会员
+  aliases:
+  - 贴吧
+  - tb
+  - 百度贴吧
+  plans:
+  - label: 超级会员
+    price: 15.0
+    display_name: 百度贴吧 超级会员
+  - label: 皇冠会员
+    price: 25.0
+    display_name: 百度贴吧 皇冠会员

@@ -1,0 +1,22 @@
+companies:
+  pizzahut:
+    zh: 必胜客
+    en: Pizza Hut
+    zh_sort: bishengke
+    en_sort: pizzahut
+presets:
+- key: pizzahut_card
+  name: 必胜客 尊享卡
+  company: pizzahut
+  category: dining
+  icon: dining
+  color: '#C8102E'
+  url: https://www.pizzahut.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  aliases:
+  - 必胜客
+  - bsk
+  - 尊享卡

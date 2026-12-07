@@ -1,0 +1,24 @@
+companies:
+  luckin:
+    zh: 瑞幸咖啡
+    en: Luckin Coffee
+    zh_sort: ruixingkafei
+    en_sort: luckin
+presets:
+- key: luckin_coffee
+  name: 瑞幸咖啡 自由卡
+  company: luckin
+  category: dining
+  icon: dining
+  color: '#0022AB'
+  url: https://www.luckincoffee.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 9.9
+  aliases:
+  - 瑞幸
+  - rx
+  - 咖啡
+  - luckin
+  - 生椰

@@ -1,0 +1,22 @@
+companies:
+  deepseek:
+    zh: DeepSeek 深度求索
+    en: DeepSeek
+    zh_sort: deepseek
+    en_sort: deepseek
+presets:
+- key: deepseek
+  name: DeepSeek API / 会员
+  company: deepseek
+  category: ai
+  icon: sparkles
+  color: '#4D6BFE'
+  url: https://www.deepseek.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 50.0
+  aliases:
+  - ds
+  - 深度求索
+  - deepseek

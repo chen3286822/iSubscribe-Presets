@@ -1,0 +1,21 @@
+companies:
+  costco:
+    zh: Costco 开市客
+    en: Costco
+    zh_sort: costco
+    en_sort: costco
+presets:
+- key: costco
+  name: Costco 开市客会员
+  company: costco
+  category: shopping
+  icon: bag
+  color: '#E31837'
+  url: https://www.costco.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 299.0
+  aliases:
+  - 开市客
+  - costco

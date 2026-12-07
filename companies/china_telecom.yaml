@@ -1,0 +1,35 @@
+companies:
+  china_telecom:
+    zh: 中国电信
+    en: China Telecom
+    zh_sort: zhongguodianxin
+    en_sort: chinatelecom
+presets:
+- key: china_telecom
+  name: 中国电信
+  company: china_telecom
+  category: telecom
+  icon: phone
+  color: '#0066B3'
+  url: https://www.189.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  aliases:
+  - 电信
+  - dx
+  - '189'
+  - 话费
+  - 月租
+  - 宽带
+  - 家庭套餐
+  plans:
+  - label: 手机月租
+    price: 59.0
+    unit: month
+    display_name: 中国电信 手机月租
+  - label: 家庭套餐 (包年)
+    price: 1299.0
+    unit: year
+    display_name: 中国电信 家庭套餐 (包年)

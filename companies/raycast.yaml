@@ -1,0 +1,21 @@
+companies:
+  raycast:
+    zh: Raycast
+    en: Raycast
+    zh_sort: raycast
+    en_sort: raycast
+presets:
+- key: raycast
+  name: Raycast Pro
+  company: raycast
+  category: tools
+  icon: bolt
+  color: '#FF6363'
+  url: https://www.raycast.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.0
+  aliases:
+  - raycast
+  - rc

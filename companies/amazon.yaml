@@ -1,0 +1,22 @@
+companies:
+  amazon:
+    zh: Amazon (亚马逊)
+    en: Amazon
+    zh_sort: amazon
+    en_sort: amazon
+presets:
+- key: amazon_prime
+  name: Amazon Prime
+  company: amazon
+  category: shopping
+  icon: bag
+  color: '#00A8E1'
+  url: https://www.amazon.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  aliases:
+  - amazon
+  - prime
+  - 亚马逊

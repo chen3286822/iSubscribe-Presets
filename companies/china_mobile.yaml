@@ -1,0 +1,35 @@
+companies:
+  china_mobile:
+    zh: 中国移动
+    en: China Mobile
+    zh_sort: zhongguoyidong
+    en_sort: chinamobile
+presets:
+- key: china_mobile
+  name: 中国移动
+  company: china_mobile
+  category: telecom
+  icon: phone
+  color: '#0085D0'
+  url: https://www.10086.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  aliases:
+  - 移动
+  - yd
+  - '10086'
+  - 话费
+  - 月租
+  - 宽带
+  - 家庭套餐
+  plans:
+  - label: 手机月租
+    price: 59.0
+    unit: month
+    display_name: 中国移动 手机月租
+  - label: 家庭套餐 (包年)
+    price: 999.0
+    unit: year
+    display_name: 中国移动 家庭套餐 (包年)

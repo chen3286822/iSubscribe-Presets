@@ -1,0 +1,33 @@
+companies:
+  sony:
+    zh: 索尼 (PlayStation)
+    en: Sony PlayStation
+    zh_sort: suoni
+    en_sort: sony
+presets:
+- key: ps_plus
+  name: PlayStation Plus
+  company: sony
+  category: gaming
+  icon: game
+  color: '#003087'
+  url: https://www.playstation.com
+  currency: HKD
+  unit: year
+  count: 1
+  price: 425.0
+  aliases:
+  - ps
+  - psn
+  - playstation
+  - 索尼
+  plans:
+  - label: 一档 基本
+    price: 425.0
+    display_name: PlayStation Plus 基本
+  - label: 二档 升级
+    price: 705.0
+    display_name: PlayStation Plus 升级
+  - label: 三档 高级
+    price: 820.0
+    display_name: PlayStation Plus 高级

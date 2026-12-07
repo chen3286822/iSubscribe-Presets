@@ -1,0 +1,37 @@
+companies:
+  leoao:
+    zh: 乐刻运动
+    en: Leoao Fitness
+    zh_sort: lekeyundong
+    en_sort: leoao
+presets:
+- key: leo_fitness
+  name: 乐刻运动
+  company: leoao
+  category: fitness
+  icon: fitness
+  color: '#FF6B00'
+  url: https://www.leoao.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: true
+  tiers:
+  - 全国通卡
+  - 城市通卡
+  - 单店月卡
+  aliases:
+  - 乐刻
+  - lk
+  - 健身
+  plans:
+  - label: 单店月卡
+    price: 159.0
+    display_name: 乐刻运动 单店月卡
+  - label: 城市通卡
+    price: 199.0
+    display_name: 乐刻运动 城市通卡
+  - label: 全国通卡
+    price: 299.0
+    display_name: 乐刻运动 全国通卡

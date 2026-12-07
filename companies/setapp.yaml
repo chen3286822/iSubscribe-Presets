@@ -1,0 +1,20 @@
+companies:
+  setapp:
+    zh: Setapp
+    en: Setapp
+    zh_sort: setapp
+    en_sort: setapp
+presets:
+- key: setapp
+  name: Setapp
+  company: setapp
+  category: tools
+  icon: apps
+  color: '#E5A93B'
+  url: https://setapp.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  aliases:
+  - setapp

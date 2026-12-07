@@ -1,0 +1,34 @@
+companies:
+  spotify:
+    zh: Spotify
+    en: Spotify
+    zh_sort: spotify
+    en_sort: spotify
+presets:
+- key: spotify
+  name: Spotify
+  company: spotify
+  category: music-reading
+  icon: music
+  color: '#1DB954'
+  url: https://www.spotify.com
+  currency: HKD
+  unit: month
+  count: 1
+  price: 68.0
+  aliases:
+  - spotify
+  - 声田
+  plans:
+  - label: 个人版
+    price: 68.0
+    display_name: Spotify Premium
+  - label: 双人版 Duo
+    price: 88.0
+    display_name: Spotify Duo
+  - label: 家庭版
+    price: 108.0
+    display_name: Spotify Family
+  - label: 学生版
+    price: 38.0
+    display_name: Spotify Student

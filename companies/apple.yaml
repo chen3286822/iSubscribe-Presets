@@ -1,0 +1,86 @@
+companies:
+  apple:
+    zh: Apple
+    en: Apple
+    zh_sort: apple
+    en_sort: apple
+presets:
+- key: icloud
+  name: iCloud+
+  company: apple
+  category: cloud
+  icon: cloud
+  color: '#007AFF'
+  url: https://www.icloud.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 6.0
+  aliases:
+  - 苹果
+  - icloud
+  - 云空间
+  - apple
+  - 50g
+  - 200g
+  - 2t
+  - 2tb
+  - 6tb
+  - 12tb
+  plans:
+  - label: 50GB
+    price: 6.0
+  - label: 200GB
+    price: 21.0
+  - label: 2TB
+    price: 68.0
+  - label: 6TB
+    price: 198.0
+  - label: 12TB
+    price: 398.0
+- key: apple_one
+  name: Apple One
+  company: apple
+  category: entertainment
+  icon: apps
+  color: '#1D1D1F'
+  url: https://www.apple.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.95
+  aliases:
+  - apple one
+  - 苹果全家桶
+  plans:
+  - label: 个人版
+    price: 19.95
+  - label: 家庭版
+    price: 25.95
+  - label: Premier
+    price: 37.95
+- key: apple_music
+  name: Apple Music
+  company: apple
+  category: music-reading
+  icon: music
+  color: '#FA243C'
+  url: https://music.apple.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 11.0
+  aliases:
+  - apple music
+  - am
+  - 苹果音乐
+  plans:
+  - label: 个人版
+    price: 11.0
+    display_name: Apple Music
+  - label: 家庭版
+    price: 17.0
+    display_name: Apple Music 家庭版
+  - label: 学生版
+    price: 6.0
+    display_name: Apple Music 学生版

@@ -1,0 +1,28 @@
+companies:
+  notion:
+    zh: Notion
+    en: Notion
+    zh_sort: notion
+    en_sort: notion
+presets:
+- key: notion
+  name: Notion
+  company: notion
+  category: tools
+  icon: doc
+  color: '#191919'
+  url: https://www.notion.so
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  aliases:
+  - notion
+  - 笔记
+  plans:
+  - label: Plus
+    price: 10.0
+    display_name: Notion Plus
+  - label: Business
+    price: 18.0
+    display_name: Notion Business

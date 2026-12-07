@@ -1,0 +1,35 @@
+companies:
+  midjourney:
+    zh: Midjourney
+    en: Midjourney
+    zh_sort: midjourney
+    en_sort: midjourney
+presets:
+- key: midjourney
+  name: Midjourney
+  company: midjourney
+  category: ai
+  icon: palette
+  color: '#5865F2'
+  url: https://www.midjourney.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  aliases:
+  - mj
+  - midjourney
+  - 绘图
+  plans:
+  - label: Basic
+    price: 10.0
+    display_name: Midjourney Basic
+  - label: Standard
+    price: 30.0
+    display_name: Midjourney Standard
+  - label: Pro
+    price: 60.0
+    display_name: Midjourney Pro
+  - label: Mega
+    price: 120.0
+    display_name: Midjourney Mega

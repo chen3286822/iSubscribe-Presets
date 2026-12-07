@@ -1,0 +1,29 @@
+companies:
+  sams_club:
+    zh: 山姆会员商店
+    en: Sam's Club
+    zh_sort: shanmu
+    en_sort: samsclub
+presets:
+- key: sams_club
+  name: 山姆会员商店
+  company: sams_club
+  category: shopping
+  icon: bag
+  color: '#0067A0'
+  url: https://www.samsclub.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 260.0
+  aliases:
+  - 山姆
+  - sm
+  - sams
+  plans:
+  - label: 普通会员
+    price: 260.0
+    display_name: 山姆会员商店
+  - label: 卓越会员
+    price: 680.0
+    display_name: 山姆卓越会员

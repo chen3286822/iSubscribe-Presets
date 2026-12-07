@@ -1,0 +1,22 @@
+companies:
+  kfc:
+    zh: 肯德基 KFC
+    en: KFC
+    zh_sort: kendeji
+    en_sort: kfc
+presets:
+- key: kfc_dashen
+  name: 肯德基 KFC 大神卡
+  company: kfc
+  category: dining
+  icon: dining
+  color: '#E4002B'
+  url: https://www.kfc.com.cn
+  currency: CNY
+  unit: month
+  count: 3
+  price: 38.0
+  aliases:
+  - 肯德基
+  - kfc
+  - 大神卡

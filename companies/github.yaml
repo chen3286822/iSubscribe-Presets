@@ -1,0 +1,28 @@
+companies:
+  github:
+    zh: GitHub
+    en: GitHub
+    zh_sort: github
+    en_sort: github
+presets:
+- key: copilot
+  name: GitHub Copilot
+  company: github
+  category: ai
+  icon: code
+  color: '#24292F'
+  url: https://github.com/settings/copilot
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  aliases:
+  - github
+  - copilot
+  plans:
+  - label: Pro
+    price: 10.0
+    display_name: GitHub Copilot Pro
+  - label: Pro+
+    price: 39.0
+    display_name: GitHub Copilot Pro+

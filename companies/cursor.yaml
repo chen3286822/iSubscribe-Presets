@@ -1,0 +1,31 @@
+companies:
+  cursor:
+    zh: Cursor
+    en: Cursor
+    zh_sort: cursor
+    en_sort: cursor
+presets:
+- key: cursor
+  name: Cursor
+  company: cursor
+  category: ai
+  icon: code
+  color: '#1F2937'
+  url: https://cursor.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  aliases:
+  - cursor
+  - ide
+  plans:
+  - label: Pro
+    price: 20.0
+    display_name: Cursor Pro
+  - label: Pro+
+    price: 60.0
+    display_name: Cursor Pro+
+  - label: Ultra
+    price: 200.0
+    display_name: Cursor Ultra

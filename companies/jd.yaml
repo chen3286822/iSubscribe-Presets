@@ -1,0 +1,22 @@
+companies:
+  jd:
+    zh: 京东
+    en: JD.com
+    zh_sort: jingdong
+    en_sort: jd
+presets:
+- key: jd_plus
+  name: 京东 PLUS 会员
+  company: jd
+  category: shopping
+  icon: bag
+  color: '#E1251B'
+  url: https://www.jd.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  aliases:
+  - 京东
+  - jd
+  - plus

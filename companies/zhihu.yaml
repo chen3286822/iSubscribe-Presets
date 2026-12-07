@@ -1,0 +1,22 @@
+companies:
+  zhihu:
+    zh: 知乎
+    en: Zhihu
+    zh_sort: zhihu
+    en_sort: zhihu
+presets:
+- key: zhihu
+  name: 知乎盐选会员
+  company: zhihu
+  category: social
+  icon: book
+  color: '#0066FF'
+  url: https://www.zhihu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  aliases:
+  - 知乎
+  - zh
+  - 盐选

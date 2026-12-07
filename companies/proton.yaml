@@ -1,0 +1,32 @@
+companies:
+  proton:
+    zh: Proton
+    en: Proton
+    zh_sort: proton
+    en_sort: proton
+presets:
+- key: proton
+  name: Proton
+  company: proton
+  category: security
+  icon: lock
+  color: '#6D4AFF'
+  url: https://proton.me
+  currency: EUR
+  unit: month
+  count: 1
+  price: 9.99
+  aliases:
+  - proton
+  - vpn
+  - mail
+  plans:
+  - label: Mail Plus
+    price: 3.99
+    display_name: Proton Mail Plus
+  - label: Unlimited
+    price: 9.99
+    display_name: Proton Unlimited
+  - label: Duo
+    price: 14.99
+    display_name: Proton Duo

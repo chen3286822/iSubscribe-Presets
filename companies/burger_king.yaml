@@ -1,0 +1,23 @@
+companies:
+  burger_king:
+    zh: 汉堡王
+    en: Burger King
+    zh_sort: hanbaowang
+    en_sort: burgerking
+presets:
+- key: burger_king_card
+  name: 汉堡王 国王卡
+  company: burger_king
+  category: dining
+  icon: dining
+  color: '#D62300'
+  url: https://www.bkchina.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.9
+  aliases:
+  - 汉堡王
+  - hbw
+  - bk
+  - 国王卡

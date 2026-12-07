@@ -1,0 +1,189 @@
+companies:
+  alibaba:
+    zh: 阿里巴巴
+    en: Alibaba
+    zh_sort: alibaba
+    en_sort: alibaba
+presets:
+- key: yuque
+  name: 语雀会员
+  company: alibaba
+  category: tools
+  icon: doc
+  color: '#00B96B'
+  url: https://www.yuque.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  aliases:
+  - 语雀
+  - yq
+  - yuque
+- key: quark_pan
+  name: 夸克网盘
+  company: alibaba
+  category: cloud
+  icon: cloud
+  color: '#4F46E5'
+  url: https://pan.quark.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: true
+  tiers:
+  - SVIP
+  - VIP
+  aliases:
+  - 夸克
+  - kk
+  - 网盘
+  - quark
+  plans:
+  - label: VIP
+    price: 10.0
+    display_name: 夸克网盘 VIP
+  - label: SVIP
+    price: 20.0
+    display_name: 夸克网盘 SVIP
+  - label: SVIP+
+    price: 30.0
+    display_name: 夸克网盘 SVIP+
+- key: aliyun_pan
+  name: 阿里云盘
+  company: alibaba
+  category: cloud
+  icon: cloud
+  color: '#6366F1'
+  url: https://www.alipan.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  aliases:
+  - 阿里
+  - 网盘
+  - alipan
+  - aliyun
+  plans:
+  - label: 会员
+    price: 18.0
+    display_name: 阿里云盘会员
+  - label: 超级会员
+    price: 30.0
+    display_name: 阿里云盘超级会员
+  - label: SVIP 包年
+    price: 288.0
+    unit: year
+    display_name: 阿里云盘超级会员
+- key: youku
+  name: 优酷
+  company: alibaba
+  category: entertainment
+  icon: tv
+  color: '#00A0E9'
+  url: https://www.youku.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  tiers:
+  - SVIP
+  - VIP
+  aliases:
+  - 优酷
+  - yk
+  - 酷喵
+  - youku
+  plans:
+  - label: VIP
+    price: 25.0
+    display_name: 优酷 VIP
+  - label: SVIP
+    price: 35.0
+    display_name: 优酷 SVIP
+- key: 88vip
+  name: 淘宝 88VIP
+  company: alibaba
+  category: shopping
+  icon: bag
+  color: '#FF5000'
+  url: https://www.taobao.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 88.0
+  aliases:
+  - 淘宝
+  - tb
+  - taobao
+  - 天猫
+  - 88vip
+  plans:
+  - label: 生活卡
+    price: 88.0
+  - label: 购物卡
+    price: 88.0
+  - label: 全能卡
+    price: 168.0
+- key: hema_diamond
+  name: 盒马 X 会员
+  company: alibaba
+  category: shopping
+  icon: bag
+  color: '#00A8FF'
+  url: https://www.freshippo.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 658.0
+  supports_stacked_tiers: true
+  tiers:
+  - 钻石卡
+  - 黄金卡
+  aliases:
+  - 盒马
+  - hm
+  - hema
+  - 钻石卡
+  plans:
+  - label: 黄金卡
+    price: 258.0
+    display_name: 盒马 X 会员 (黄金卡)
+  - label: 钻石卡
+    price: 658.0
+    display_name: 盒马 X 会员 (钻石卡)
+- key: eleme
+  name: 饿了么超级吃货卡
+  company: alibaba
+  category: shopping
+  icon: bag
+  color: '#0091FF'
+  url: https://www.ele.me
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  aliases:
+  - 饿了么
+  - elm
+  - 外卖
+  - 吃货卡
+- key: aliyun_ecs
+  name: 阿里云轻量服务器
+  company: alibaba
+  category: network
+  icon: server
+  color: '#FF6A00'
+  url: https://www.aliyun.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 68.0
+  aliases:
+  - 阿里云
+  - ecs
+  - 服务器
+  - aly

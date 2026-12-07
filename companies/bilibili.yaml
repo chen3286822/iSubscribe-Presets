@@ -1,0 +1,40 @@
+companies:
+  bilibili:
+    zh: 哔哩哔哩 (B站)
+    en: Bilibili
+    zh_sort: bilibili
+    en_sort: bilibili
+presets:
+- key: bilibili
+  name: 哔哩哔哩
+  company: bilibili
+  category: entertainment
+  icon: tv
+  color: '#FB7299'
+  url: https://www.bilibili.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  tiers:
+  - 电视大会员
+  - 大会员
+  aliases:
+  - b站
+  - bili
+  - blbl
+  - 小破站
+  - 哔哩哔哩
+  - 大会员
+  plans:
+  - label: 大会员
+    price: 25.0
+    display_name: 哔哩哔哩大会员
+  - label: 电视大会员
+    price: 35.0
+    display_name: 哔哩哔哩电视大会员
+  - label: 年卡大会员
+    price: 148.0
+    unit: year
+    display_name: 哔哩哔哩大会员

@@ -1,0 +1,33 @@
+companies:
+  openai:
+    zh: OpenAI
+    en: OpenAI
+    zh_sort: openai
+    en_sort: openai
+presets:
+- key: chatgpt
+  name: ChatGPT
+  company: openai
+  category: ai
+  icon: sparkles
+  color: '#10A37F'
+  url: https://chatgpt.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  aliases:
+  - gpt
+  - openai
+  - chatgpt
+  - ai
+  plans:
+  - label: Plus
+    price: 20.0
+    display_name: ChatGPT Plus
+  - label: Pro
+    price: 200.0
+    display_name: ChatGPT Pro
+  - label: Team
+    price: 25.0
+    display_name: ChatGPT Team

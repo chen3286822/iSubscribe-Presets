@@ -1,0 +1,2713 @@
+{
+  "schema_version": 2,
+  "name": "iSubscribe 社区订阅模板库",
+  "version": "2026.12.07",
+  "updated_at": "2026-12-07",
+  "description": "开源可持续更新的消费级订阅与软件会员模板库（单文件全量编译版）",
+  "companies": {
+    "1password": {
+      "zh": "1Password",
+      "en": "1Password",
+      "zh_sort": "1password",
+      "en_sort": "1password"
+    },
+    "adobe": {
+      "zh": "Adobe",
+      "en": "Adobe",
+      "zh_sort": "adobe",
+      "en_sort": "adobe"
+    },
+    "alibaba": {
+      "zh": "阿里巴巴",
+      "en": "Alibaba",
+      "zh_sort": "alibaba",
+      "en_sort": "alibaba"
+    },
+    "amazon": {
+      "zh": "Amazon (亚马逊)",
+      "en": "Amazon",
+      "zh_sort": "amazon",
+      "en_sort": "amazon"
+    },
+    "anthropic": {
+      "zh": "Anthropic",
+      "en": "Anthropic",
+      "zh_sort": "anthropic",
+      "en_sort": "anthropic"
+    },
+    "apple": {
+      "zh": "Apple",
+      "en": "Apple",
+      "zh_sort": "apple",
+      "en_sort": "apple"
+    },
+    "baidu": {
+      "zh": "百度",
+      "en": "Baidu",
+      "zh_sort": "baidu",
+      "en_sort": "baidu"
+    },
+    "bilibili": {
+      "zh": "哔哩哔哩 (B站)",
+      "en": "Bilibili",
+      "zh_sort": "bilibili",
+      "en_sort": "bilibili"
+    },
+    "bitwarden": {
+      "zh": "Bitwarden",
+      "en": "Bitwarden",
+      "zh_sort": "bitwarden",
+      "en_sort": "bitwarden"
+    },
+    "burger_king": {
+      "zh": "汉堡王",
+      "en": "Burger King",
+      "zh_sort": "hanbaowang",
+      "en_sort": "burgerking"
+    },
+    "bytedance": {
+      "zh": "字节跳动",
+      "en": "ByteDance",
+      "zh_sort": "zijietiaodong",
+      "en_sort": "bytedance"
+    },
+    "china_mobile": {
+      "zh": "中国移动",
+      "en": "China Mobile",
+      "zh_sort": "zhongguoyidong",
+      "en_sort": "chinamobile"
+    },
+    "china_telecom": {
+      "zh": "中国电信",
+      "en": "China Telecom",
+      "zh_sort": "zhongguodianxin",
+      "en_sort": "chinatelecom"
+    },
+    "china_unicom": {
+      "zh": "中国联通",
+      "en": "China Unicom",
+      "zh_sort": "zhongguoliantong",
+      "en_sort": "chinaunicom"
+    },
+    "cloudflare": {
+      "zh": "Cloudflare",
+      "en": "Cloudflare",
+      "zh_sort": "cloudflare",
+      "en_sort": "cloudflare"
+    },
+    "costco": {
+      "zh": "Costco 开市客",
+      "en": "Costco",
+      "zh_sort": "costco",
+      "en_sort": "costco"
+    },
+    "cursor": {
+      "zh": "Cursor",
+      "en": "Cursor",
+      "zh_sort": "cursor",
+      "en_sort": "cursor"
+    },
+    "deepseek": {
+      "zh": "DeepSeek 深度求索",
+      "en": "DeepSeek",
+      "zh_sort": "deepseek",
+      "en_sort": "deepseek"
+    },
+    "disney": {
+      "zh": "Disney+ (迪士尼)",
+      "en": "Disney",
+      "zh_sort": "disney",
+      "en_sort": "disney"
+    },
+    "dropbox": {
+      "zh": "Dropbox",
+      "en": "Dropbox",
+      "zh_sort": "dropbox",
+      "en_sort": "dropbox"
+    },
+    "generic": {
+      "zh": "通用模板",
+      "en": "General",
+      "zh_sort": "zzzz_generic",
+      "en_sort": "zzzz_generic"
+    },
+    "github": {
+      "zh": "GitHub",
+      "en": "GitHub",
+      "zh_sort": "github",
+      "en_sort": "github"
+    },
+    "google": {
+      "zh": "Google",
+      "en": "Google",
+      "zh_sort": "google",
+      "en_sort": "google"
+    },
+    "hupu": {
+      "zh": "虎扑",
+      "en": "Hupu",
+      "zh_sort": "hupu",
+      "en_sort": "hupu"
+    },
+    "iqiyi": {
+      "zh": "爱奇艺",
+      "en": "iQIYI",
+      "zh_sort": "aiqiyi",
+      "en_sort": "iqiyi"
+    },
+    "jd": {
+      "zh": "京东",
+      "en": "JD.com",
+      "zh_sort": "jingdong",
+      "en_sort": "jd"
+    },
+    "jianguoyun": {
+      "zh": "坚果云",
+      "en": "Jianguoyun",
+      "zh_sort": "jianguoyun",
+      "en_sort": "jianguoyun"
+    },
+    "keep": {
+      "zh": "Keep",
+      "en": "Keep",
+      "zh_sort": "keep",
+      "en_sort": "keep"
+    },
+    "kfc": {
+      "zh": "肯德基 KFC",
+      "en": "KFC",
+      "zh_sort": "kendeji",
+      "en_sort": "kfc"
+    },
+    "kingsoft": {
+      "zh": "金山办公 (WPS)",
+      "en": "Kingsoft (WPS)",
+      "zh_sort": "jinshanbangong",
+      "en_sort": "kingsoft"
+    },
+    "leoao": {
+      "zh": "乐刻运动",
+      "en": "Leoao Fitness",
+      "zh_sort": "lekeyundong",
+      "en_sort": "leoao"
+    },
+    "luckin": {
+      "zh": "瑞幸咖啡",
+      "en": "Luckin Coffee",
+      "zh_sort": "ruixingkafei",
+      "en_sort": "luckin"
+    },
+    "mango_tv": {
+      "zh": "芒果 TV",
+      "en": "Mango TV",
+      "zh_sort": "mangguotv",
+      "en_sort": "mangotv"
+    },
+    "mcdonalds": {
+      "zh": "麦当劳",
+      "en": "McDonald's",
+      "zh_sort": "maidanglao",
+      "en_sort": "mcdonalds"
+    },
+    "meituan": {
+      "zh": "美团",
+      "en": "Meituan",
+      "zh_sort": "meituan",
+      "en_sort": "meituan"
+    },
+    "microsoft": {
+      "zh": "微软 (Microsoft)",
+      "en": "Microsoft",
+      "zh_sort": "weiruan",
+      "en_sort": "microsoft"
+    },
+    "midjourney": {
+      "zh": "Midjourney",
+      "en": "Midjourney",
+      "zh_sort": "midjourney",
+      "en_sort": "midjourney"
+    },
+    "mihoyo": {
+      "zh": "米哈游 (miHoYo)",
+      "en": "miHoYo",
+      "zh_sort": "mihoyo",
+      "en_sort": "mihoyo"
+    },
+    "moonshot": {
+      "zh": "月之暗面 (Kimi)",
+      "en": "Moonshot AI",
+      "zh_sort": "yuezhianmian",
+      "en_sort": "moonshot"
+    },
+    "netease": {
+      "zh": "网易",
+      "en": "NetEase",
+      "zh_sort": "wangyi",
+      "en_sort": "netease"
+    },
+    "netflix": {
+      "zh": "Netflix",
+      "en": "Netflix",
+      "zh_sort": "netflix",
+      "en_sort": "netflix"
+    },
+    "nintendo": {
+      "zh": "任天堂 (Nintendo)",
+      "en": "Nintendo",
+      "zh_sort": "rentiantang",
+      "en_sort": "nintendo"
+    },
+    "notion": {
+      "zh": "Notion",
+      "en": "Notion",
+      "zh_sort": "notion",
+      "en_sort": "notion"
+    },
+    "openai": {
+      "zh": "OpenAI",
+      "en": "OpenAI",
+      "zh_sort": "openai",
+      "en_sort": "openai"
+    },
+    "perplexity": {
+      "zh": "Perplexity",
+      "en": "Perplexity",
+      "zh_sort": "perplexity",
+      "en_sort": "perplexity"
+    },
+    "pinduoduo": {
+      "zh": "拼多多",
+      "en": "Pinduoduo",
+      "zh_sort": "pinduoduo",
+      "en_sort": "pinduoduo"
+    },
+    "pizzahut": {
+      "zh": "必胜客",
+      "en": "Pizza Hut",
+      "zh_sort": "bishengke",
+      "en_sort": "pizzahut"
+    },
+    "proton": {
+      "zh": "Proton",
+      "en": "Proton",
+      "zh_sort": "proton",
+      "en_sort": "proton"
+    },
+    "raycast": {
+      "zh": "Raycast",
+      "en": "Raycast",
+      "zh_sort": "raycast",
+      "en_sort": "raycast"
+    },
+    "sams_club": {
+      "zh": "山姆会员商店",
+      "en": "Sam's Club",
+      "zh_sort": "shanmu",
+      "en_sort": "samsclub"
+    },
+    "setapp": {
+      "zh": "Setapp",
+      "en": "Setapp",
+      "zh_sort": "setapp",
+      "en_sort": "setapp"
+    },
+    "sony": {
+      "zh": "索尼 (PlayStation)",
+      "en": "Sony PlayStation",
+      "zh_sort": "suoni",
+      "en_sort": "sony"
+    },
+    "spotify": {
+      "zh": "Spotify",
+      "en": "Spotify",
+      "zh_sort": "spotify",
+      "en_sort": "spotify"
+    },
+    "tailscale": {
+      "zh": "Tailscale",
+      "en": "Tailscale",
+      "zh_sort": "tailscale",
+      "en_sort": "tailscale"
+    },
+    "tencent": {
+      "zh": "腾讯",
+      "en": "Tencent",
+      "zh_sort": "tengxun",
+      "en_sort": "tencent"
+    },
+    "weibo": {
+      "zh": "微博",
+      "en": "Weibo",
+      "zh_sort": "weibo",
+      "en_sort": "weibo"
+    },
+    "ximalaya": {
+      "zh": "喜马拉雅",
+      "en": "Ximalaya",
+      "zh_sort": "ximalaya",
+      "en_sort": "ximalaya"
+    },
+    "xunji": {
+      "zh": "训记",
+      "en": "Xunji",
+      "zh_sort": "xunji",
+      "en_sort": "xunji"
+    },
+    "zhihu": {
+      "zh": "知乎",
+      "en": "Zhihu",
+      "zh_sort": "zhihu",
+      "en_sort": "zhihu"
+    }
+  },
+  "presets": [
+    {
+      "key": "1password",
+      "name": "1Password",
+      "company": "1password",
+      "category": "security",
+      "icon": "lock",
+      "color": "#0572EC",
+      "url": "https://1password.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 35.88,
+      "aliases": [
+        "1p",
+        "1password",
+        "密码"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 35.88,
+          "display_name": "1Password 个人版"
+        },
+        {
+          "label": "家庭版",
+          "price": 59.88,
+          "display_name": "1Password 家庭版"
+        }
+      ]
+    },
+    {
+      "key": "adobe_cc",
+      "name": "Adobe Creative Cloud",
+      "company": "adobe",
+      "category": "tools",
+      "icon": "palette",
+      "color": "#FF0000",
+      "url": "https://www.adobe.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 59.99,
+      "aliases": [
+        "adobe",
+        "ps",
+        "cc",
+        "photoshop"
+      ]
+    },
+    {
+      "key": "yuque",
+      "name": "语雀会员",
+      "company": "alibaba",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#00B96B",
+      "url": "https://www.yuque.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 99.0,
+      "aliases": [
+        "语雀",
+        "yq",
+        "yuque"
+      ]
+    },
+    {
+      "key": "quark_pan",
+      "name": "夸克网盘",
+      "company": "alibaba",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#4F46E5",
+      "url": "https://pan.quark.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "SVIP",
+        "VIP"
+      ],
+      "aliases": [
+        "夸克",
+        "kk",
+        "网盘",
+        "quark"
+      ],
+      "plans": [
+        {
+          "label": "VIP",
+          "price": 10.0,
+          "display_name": "夸克网盘 VIP"
+        },
+        {
+          "label": "SVIP",
+          "price": 20.0,
+          "display_name": "夸克网盘 SVIP"
+        },
+        {
+          "label": "SVIP+",
+          "price": 30.0,
+          "display_name": "夸克网盘 SVIP+"
+        }
+      ]
+    },
+    {
+      "key": "aliyun_pan",
+      "name": "阿里云盘",
+      "company": "alibaba",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#6366F1",
+      "url": "https://www.alipan.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "aliases": [
+        "阿里",
+        "网盘",
+        "alipan",
+        "aliyun"
+      ],
+      "plans": [
+        {
+          "label": "会员",
+          "price": 18.0,
+          "display_name": "阿里云盘会员"
+        },
+        {
+          "label": "超级会员",
+          "price": 30.0,
+          "display_name": "阿里云盘超级会员"
+        },
+        {
+          "label": "SVIP 包年",
+          "price": 288.0,
+          "unit": "year",
+          "display_name": "阿里云盘超级会员"
+        }
+      ]
+    },
+    {
+      "key": "youku",
+      "name": "优酷",
+      "company": "alibaba",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#00A0E9",
+      "url": "https://www.youku.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "SVIP",
+        "VIP"
+      ],
+      "aliases": [
+        "优酷",
+        "yk",
+        "酷喵",
+        "youku"
+      ],
+      "plans": [
+        {
+          "label": "VIP",
+          "price": 25.0,
+          "display_name": "优酷 VIP"
+        },
+        {
+          "label": "SVIP",
+          "price": 35.0,
+          "display_name": "优酷 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "88vip",
+      "name": "淘宝 88VIP",
+      "company": "alibaba",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#FF5000",
+      "url": "https://www.taobao.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 88.0,
+      "aliases": [
+        "淘宝",
+        "tb",
+        "taobao",
+        "天猫",
+        "88vip"
+      ],
+      "plans": [
+        {
+          "label": "生活卡",
+          "price": 88.0
+        },
+        {
+          "label": "购物卡",
+          "price": 88.0
+        },
+        {
+          "label": "全能卡",
+          "price": 168.0
+        }
+      ]
+    },
+    {
+      "key": "hema_diamond",
+      "name": "盒马 X 会员",
+      "company": "alibaba",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#00A8FF",
+      "url": "https://www.freshippo.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 658.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "钻石卡",
+        "黄金卡"
+      ],
+      "aliases": [
+        "盒马",
+        "hm",
+        "hema",
+        "钻石卡"
+      ],
+      "plans": [
+        {
+          "label": "黄金卡",
+          "price": 258.0,
+          "display_name": "盒马 X 会员 (黄金卡)"
+        },
+        {
+          "label": "钻石卡",
+          "price": 658.0,
+          "display_name": "盒马 X 会员 (钻石卡)"
+        }
+      ]
+    },
+    {
+      "key": "eleme",
+      "name": "饿了么超级吃货卡",
+      "company": "alibaba",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#0091FF",
+      "url": "https://www.ele.me",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "aliases": [
+        "饿了么",
+        "elm",
+        "外卖",
+        "吃货卡"
+      ]
+    },
+    {
+      "key": "aliyun_ecs",
+      "name": "阿里云轻量服务器",
+      "company": "alibaba",
+      "category": "network",
+      "icon": "server",
+      "color": "#FF6A00",
+      "url": "https://www.aliyun.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 68.0,
+      "aliases": [
+        "阿里云",
+        "ecs",
+        "服务器",
+        "aly"
+      ]
+    },
+    {
+      "key": "amazon_prime",
+      "name": "Amazon Prime",
+      "company": "amazon",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#00A8E1",
+      "url": "https://www.amazon.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 14.99,
+      "aliases": [
+        "amazon",
+        "prime",
+        "亚马逊"
+      ]
+    },
+    {
+      "key": "claude",
+      "name": "Claude",
+      "company": "anthropic",
+      "category": "ai",
+      "icon": "brain",
+      "color": "#D97757",
+      "url": "https://claude.ai",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "aliases": [
+        "claude",
+        "anthropic"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "display_name": "Claude Pro"
+        },
+        {
+          "label": "Max 5x",
+          "price": 100.0,
+          "display_name": "Claude Max 5x"
+        },
+        {
+          "label": "Max 20x",
+          "price": 200.0,
+          "display_name": "Claude Max 20x"
+        }
+      ]
+    },
+    {
+      "key": "icloud",
+      "name": "iCloud+",
+      "company": "apple",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#007AFF",
+      "url": "https://www.icloud.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 6.0,
+      "aliases": [
+        "苹果",
+        "icloud",
+        "云空间",
+        "apple",
+        "50g",
+        "200g",
+        "2t",
+        "2tb",
+        "6tb",
+        "12tb"
+      ],
+      "plans": [
+        {
+          "label": "50GB",
+          "price": 6.0
+        },
+        {
+          "label": "200GB",
+          "price": 21.0
+        },
+        {
+          "label": "2TB",
+          "price": 68.0
+        },
+        {
+          "label": "6TB",
+          "price": 198.0
+        },
+        {
+          "label": "12TB",
+          "price": 398.0
+        }
+      ]
+    },
+    {
+      "key": "apple_one",
+      "name": "Apple One",
+      "company": "apple",
+      "category": "entertainment",
+      "icon": "apps",
+      "color": "#1D1D1F",
+      "url": "https://www.apple.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 19.95,
+      "aliases": [
+        "apple one",
+        "苹果全家桶"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 19.95
+        },
+        {
+          "label": "家庭版",
+          "price": 25.95
+        },
+        {
+          "label": "Premier",
+          "price": 37.95
+        }
+      ]
+    },
+    {
+      "key": "apple_music",
+      "name": "Apple Music",
+      "company": "apple",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#FA243C",
+      "url": "https://music.apple.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 11.0,
+      "aliases": [
+        "apple music",
+        "am",
+        "苹果音乐"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 11.0,
+          "display_name": "Apple Music"
+        },
+        {
+          "label": "家庭版",
+          "price": 17.0,
+          "display_name": "Apple Music 家庭版"
+        },
+        {
+          "label": "学生版",
+          "price": 6.0,
+          "display_name": "Apple Music 学生版"
+        }
+      ]
+    },
+    {
+      "key": "baidu_pan",
+      "name": "百度网盘",
+      "company": "baidu",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#2979FF",
+      "url": "https://pan.baidu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "SVIP",
+        "VIP"
+      ],
+      "aliases": [
+        "百度",
+        "度盘",
+        "网盘",
+        "bd",
+        "baidu"
+      ],
+      "plans": [
+        {
+          "label": "VIP",
+          "price": 10.0,
+          "display_name": "百度网盘 VIP"
+        },
+        {
+          "label": "SVIP",
+          "price": 25.0,
+          "display_name": "百度网盘 SVIP"
+        },
+        {
+          "label": "SVIP 包年",
+          "price": 263.0,
+          "unit": "year",
+          "display_name": "百度网盘 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "tieba_vip",
+      "name": "百度贴吧",
+      "company": "baidu",
+      "category": "social",
+      "icon": "social",
+      "color": "#3385FF",
+      "url": "https://tieba.baidu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "超级会员",
+        "皇冠会员"
+      ],
+      "aliases": [
+        "贴吧",
+        "tb",
+        "百度贴吧"
+      ],
+      "plans": [
+        {
+          "label": "超级会员",
+          "price": 15.0,
+          "display_name": "百度贴吧 超级会员"
+        },
+        {
+          "label": "皇冠会员",
+          "price": 25.0,
+          "display_name": "百度贴吧 皇冠会员"
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "哔哩哔哩",
+      "company": "bilibili",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#FB7299",
+      "url": "https://www.bilibili.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "电视大会员",
+        "大会员"
+      ],
+      "aliases": [
+        "b站",
+        "bili",
+        "blbl",
+        "小破站",
+        "哔哩哔哩",
+        "大会员"
+      ],
+      "plans": [
+        {
+          "label": "大会员",
+          "price": 25.0,
+          "display_name": "哔哩哔哩大会员"
+        },
+        {
+          "label": "电视大会员",
+          "price": 35.0,
+          "display_name": "哔哩哔哩电视大会员"
+        },
+        {
+          "label": "年卡大会员",
+          "price": 148.0,
+          "unit": "year",
+          "display_name": "哔哩哔哩大会员"
+        }
+      ]
+    },
+    {
+      "key": "bitwarden",
+      "name": "Bitwarden Premium",
+      "company": "bitwarden",
+      "category": "security",
+      "icon": "lock",
+      "color": "#175DDC",
+      "url": "https://bitwarden.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 10.0,
+      "aliases": [
+        "bitwarden",
+        "bw",
+        "密码"
+      ]
+    },
+    {
+      "key": "burger_king_card",
+      "name": "汉堡王 国王卡",
+      "company": "burger_king",
+      "category": "dining",
+      "icon": "dining",
+      "color": "#D62300",
+      "url": "https://www.bkchina.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.9,
+      "aliases": [
+        "汉堡王",
+        "hbw",
+        "bk",
+        "国王卡"
+      ]
+    },
+    {
+      "key": "doubao",
+      "name": "豆包 AI",
+      "company": "bytedance",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#3B82F6",
+      "url": "https://www.doubao.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "aliases": [
+        "豆包",
+        "db",
+        "字节",
+        "doubao"
+      ]
+    },
+    {
+      "key": "feishu",
+      "name": "飞书个人版 / 会员",
+      "company": "bytedance",
+      "category": "tools",
+      "icon": "apps",
+      "color": "#3370FF",
+      "url": "https://www.feishu.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 29.0,
+      "aliases": [
+        "飞书",
+        "fs",
+        "feishu",
+        "lark"
+      ]
+    },
+    {
+      "key": "qishui_music",
+      "name": "汽水音乐 VIP",
+      "company": "bytedance",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#16C79A",
+      "url": "https://music.douyin.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 8.0,
+      "aliases": [
+        "汽水",
+        "qs",
+        "抖音音乐"
+      ]
+    },
+    {
+      "key": "china_mobile",
+      "name": "中国移动",
+      "company": "china_mobile",
+      "category": "telecom",
+      "icon": "phone",
+      "color": "#0085D0",
+      "url": "https://www.10086.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "aliases": [
+        "移动",
+        "yd",
+        "10086",
+        "话费",
+        "月租",
+        "宽带",
+        "家庭套餐"
+      ],
+      "plans": [
+        {
+          "label": "手机月租",
+          "price": 59.0,
+          "unit": "month",
+          "display_name": "中国移动 手机月租"
+        },
+        {
+          "label": "家庭套餐 (包年)",
+          "price": 999.0,
+          "unit": "year",
+          "display_name": "中国移动 家庭套餐 (包年)"
+        }
+      ]
+    },
+    {
+      "key": "china_telecom",
+      "name": "中国电信",
+      "company": "china_telecom",
+      "category": "telecom",
+      "icon": "phone",
+      "color": "#0066B3",
+      "url": "https://www.189.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "aliases": [
+        "电信",
+        "dx",
+        "189",
+        "话费",
+        "月租",
+        "宽带",
+        "家庭套餐"
+      ],
+      "plans": [
+        {
+          "label": "手机月租",
+          "price": 59.0,
+          "unit": "month",
+          "display_name": "中国电信 手机月租"
+        },
+        {
+          "label": "家庭套餐 (包年)",
+          "price": 1299.0,
+          "unit": "year",
+          "display_name": "中国电信 家庭套餐 (包年)"
+        }
+      ]
+    },
+    {
+      "key": "china_unicom",
+      "name": "中国联通",
+      "company": "china_unicom",
+      "category": "telecom",
+      "icon": "phone",
+      "color": "#E60012",
+      "url": "https://www.10010.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 39.0,
+      "aliases": [
+        "联通",
+        "lt",
+        "10010",
+        "话费",
+        "月租",
+        "宽带",
+        "家庭套餐"
+      ],
+      "plans": [
+        {
+          "label": "手机月租",
+          "price": 39.0,
+          "unit": "month",
+          "display_name": "中国联通 手机月租"
+        },
+        {
+          "label": "家庭套餐 (包年)",
+          "price": 999.0,
+          "unit": "year",
+          "display_name": "中国联通 家庭套餐 (包年)"
+        }
+      ]
+    },
+    {
+      "key": "cloudflare_domain",
+      "name": "Cloudflare 域名续费",
+      "company": "cloudflare",
+      "category": "network",
+      "icon": "globe",
+      "color": "#F38020",
+      "url": "https://dash.cloudflare.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 10.44,
+      "aliases": [
+        "cloudflare",
+        "cf",
+        "域名"
+      ]
+    },
+    {
+      "key": "costco",
+      "name": "Costco 开市客会员",
+      "company": "costco",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#E31837",
+      "url": "https://www.costco.com.cn",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 299.0,
+      "aliases": [
+        "开市客",
+        "costco"
+      ]
+    },
+    {
+      "key": "cursor",
+      "name": "Cursor",
+      "company": "cursor",
+      "category": "ai",
+      "icon": "code",
+      "color": "#1F2937",
+      "url": "https://cursor.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "aliases": [
+        "cursor",
+        "ide"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "display_name": "Cursor Pro"
+        },
+        {
+          "label": "Pro+",
+          "price": 60.0,
+          "display_name": "Cursor Pro+"
+        },
+        {
+          "label": "Ultra",
+          "price": 200.0,
+          "display_name": "Cursor Ultra"
+        }
+      ]
+    },
+    {
+      "key": "deepseek",
+      "name": "DeepSeek API / 会员",
+      "company": "deepseek",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#4D6BFE",
+      "url": "https://www.deepseek.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 50.0,
+      "aliases": [
+        "ds",
+        "深度求索",
+        "deepseek"
+      ]
+    },
+    {
+      "key": "disney",
+      "name": "Disney+",
+      "company": "disney",
+      "category": "entertainment",
+      "icon": "film",
+      "color": "#113CCF",
+      "url": "https://www.disneyplus.com",
+      "currency": "HKD",
+      "unit": "month",
+      "count": 1,
+      "price": 73.0,
+      "aliases": [
+        "disney",
+        "迪士尼",
+        "d+"
+      ],
+      "plans": [
+        {
+          "label": "标准版",
+          "price": 73.0,
+          "display_name": "Disney+ 标准"
+        },
+        {
+          "label": "高级版 4K",
+          "price": 90.0,
+          "display_name": "Disney+ 高级"
+        }
+      ]
+    },
+    {
+      "key": "dropbox",
+      "name": "Dropbox",
+      "company": "dropbox",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#0061FF",
+      "url": "https://www.dropbox.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 11.99,
+      "aliases": [
+        "dropbox",
+        "dbx"
+      ],
+      "plans": [
+        {
+          "label": "Plus 2TB",
+          "price": 11.99,
+          "display_name": "Dropbox Plus"
+        },
+        {
+          "label": "Essentials 3TB",
+          "price": 19.99,
+          "display_name": "Dropbox Essentials"
+        }
+      ]
+    },
+    {
+      "key": "mobile_plan",
+      "name": "手机话费套餐",
+      "company": "generic",
+      "category": "telecom",
+      "icon": "phone",
+      "color": "#0EA5E9",
+      "url": "",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "aliases": [
+        "话费",
+        "手机套餐",
+        "月租"
+      ]
+    },
+    {
+      "key": "broadband",
+      "name": "家庭宽带",
+      "company": "generic",
+      "category": "telecom",
+      "icon": "wifi",
+      "color": "#0284C7",
+      "url": "",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 100.0,
+      "aliases": [
+        "宽带",
+        "光纤",
+        "家庭宽带"
+      ]
+    },
+    {
+      "key": "copilot",
+      "name": "GitHub Copilot",
+      "company": "github",
+      "category": "ai",
+      "icon": "code",
+      "color": "#24292F",
+      "url": "https://github.com/settings/copilot",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 10.0,
+      "aliases": [
+        "github",
+        "copilot"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 10.0,
+          "display_name": "GitHub Copilot Pro"
+        },
+        {
+          "label": "Pro+",
+          "price": 39.0,
+          "display_name": "GitHub Copilot Pro+"
+        }
+      ]
+    },
+    {
+      "key": "gemini",
+      "name": "Google AI",
+      "company": "google",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#4285F4",
+      "url": "https://one.google.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 199.0,
+      "aliases": [
+        "gemini",
+        "google",
+        "谷歌"
+      ],
+      "plans": [
+        {
+          "label": "AI Pro 月付",
+          "price": 19.99,
+          "unit": "month",
+          "display_name": "Google AI Pro"
+        },
+        {
+          "label": "AI Pro 年付",
+          "price": 199.0,
+          "unit": "year",
+          "display_name": "Google AI Pro"
+        },
+        {
+          "label": "AI Ultra",
+          "price": 249.99,
+          "unit": "month",
+          "display_name": "Google AI Ultra"
+        }
+      ]
+    },
+    {
+      "key": "google_one",
+      "name": "Google One",
+      "company": "google",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#34A853",
+      "url": "https://one.google.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 2.99,
+      "aliases": [
+        "google one",
+        "谷歌网盘"
+      ],
+      "plans": [
+        {
+          "label": "100GB",
+          "price": 1.99
+        },
+        {
+          "label": "200GB",
+          "price": 2.99
+        },
+        {
+          "label": "2TB",
+          "price": 9.99
+        }
+      ]
+    },
+    {
+      "key": "youtube",
+      "name": "YouTube Premium",
+      "company": "google",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#FF0000",
+      "url": "https://www.youtube.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 13.99,
+      "aliases": [
+        "youtube",
+        "yt",
+        "油管",
+        "ytb"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 13.99,
+          "display_name": "YouTube Premium"
+        },
+        {
+          "label": "家庭版",
+          "price": 22.99,
+          "display_name": "YouTube Premium 家庭版"
+        },
+        {
+          "label": "学生版",
+          "price": 7.99,
+          "display_name": "YouTube Premium 学生版"
+        }
+      ]
+    },
+    {
+      "key": "hupu_vip",
+      "name": "虎扑会员",
+      "company": "hupu",
+      "category": "social",
+      "icon": "social",
+      "color": "#C8161D",
+      "url": "https://www.hupu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "aliases": [
+        "虎扑",
+        "hp",
+        "hupu"
+      ]
+    },
+    {
+      "key": "iqiyi",
+      "name": "爱奇艺",
+      "company": "iqiyi",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#00BE06",
+      "url": "https://www.iqiyi.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "星钻 VIP",
+        "白金 VIP",
+        "黄金 VIP"
+      ],
+      "aliases": [
+        "爱奇艺",
+        "aqy",
+        "奇异果",
+        "iqiyi"
+      ],
+      "plans": [
+        {
+          "label": "黄金 VIP",
+          "price": 25.0,
+          "display_name": "爱奇艺黄金VIP"
+        },
+        {
+          "label": "白金 VIP",
+          "price": 35.0,
+          "display_name": "爱奇艺白金VIP"
+        },
+        {
+          "label": "星钻 VIP",
+          "price": 45.0,
+          "display_name": "爱奇艺星钻VIP"
+        }
+      ]
+    },
+    {
+      "key": "jd_plus",
+      "name": "京东 PLUS 会员",
+      "company": "jd",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#E1251B",
+      "url": "https://www.jd.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 99.0,
+      "aliases": [
+        "京东",
+        "jd",
+        "plus"
+      ]
+    },
+    {
+      "key": "jianguoyun",
+      "name": "坚果云专业版",
+      "company": "jianguoyun",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#3B82F6",
+      "url": "https://www.jianguoyun.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 199.0,
+      "aliases": [
+        "坚果云",
+        "jgy",
+        "webdav"
+      ]
+    },
+    {
+      "key": "keep",
+      "name": "Keep 会员",
+      "company": "keep",
+      "category": "fitness",
+      "icon": "fitness",
+      "color": "#23B891",
+      "url": "https://www.gotokeep.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.0,
+      "aliases": [
+        "keep",
+        "健身"
+      ]
+    },
+    {
+      "key": "kfc_dashen",
+      "name": "肯德基 KFC 大神卡",
+      "company": "kfc",
+      "category": "dining",
+      "icon": "dining",
+      "color": "#E4002B",
+      "url": "https://www.kfc.com.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 3,
+      "price": 38.0,
+      "aliases": [
+        "肯德基",
+        "kfc",
+        "大神卡"
+      ]
+    },
+    {
+      "key": "wps",
+      "name": "WPS",
+      "company": "kingsoft",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#EB3323",
+      "url": "https://vip.wps.cn",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 148.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "超级会员 Pro",
+        "超级会员",
+        "WPS 会员"
+      ],
+      "aliases": [
+        "wps",
+        "金山",
+        "办公"
+      ],
+      "plans": [
+        {
+          "label": "WPS 会员",
+          "price": 89.0,
+          "display_name": "WPS 会员"
+        },
+        {
+          "label": "超级会员",
+          "price": 148.0,
+          "display_name": "WPS 超级会员"
+        },
+        {
+          "label": "超级会员 Pro",
+          "price": 248.0,
+          "display_name": "WPS 超级会员 Pro"
+        }
+      ]
+    },
+    {
+      "key": "leo_fitness",
+      "name": "乐刻运动",
+      "company": "leoao",
+      "category": "fitness",
+      "icon": "fitness",
+      "color": "#FF6B00",
+      "url": "https://www.leoao.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 199.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "全国通卡",
+        "城市通卡",
+        "单店月卡"
+      ],
+      "aliases": [
+        "乐刻",
+        "lk",
+        "健身"
+      ],
+      "plans": [
+        {
+          "label": "单店月卡",
+          "price": 159.0,
+          "display_name": "乐刻运动 单店月卡"
+        },
+        {
+          "label": "城市通卡",
+          "price": 199.0,
+          "display_name": "乐刻运动 城市通卡"
+        },
+        {
+          "label": "全国通卡",
+          "price": 299.0,
+          "display_name": "乐刻运动 全国通卡"
+        }
+      ]
+    },
+    {
+      "key": "luckin_coffee",
+      "name": "瑞幸咖啡 自由卡",
+      "company": "luckin",
+      "category": "dining",
+      "icon": "dining",
+      "color": "#0022AB",
+      "url": "https://www.luckincoffee.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 9.9,
+      "aliases": [
+        "瑞幸",
+        "rx",
+        "咖啡",
+        "luckin",
+        "生椰"
+      ]
+    },
+    {
+      "key": "mango_tv",
+      "name": "芒果 TV",
+      "company": "mango_tv",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#FF7013",
+      "url": "https://www.mgtv.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 22.0,
+      "aliases": [
+        "芒果",
+        "mgtv",
+        "mg"
+      ],
+      "plans": [
+        {
+          "label": "PC移动影视会员",
+          "price": 22.0,
+          "display_name": "芒果 TV 会员"
+        },
+        {
+          "label": "全屏影视会员",
+          "price": 35.0,
+          "display_name": "芒果 TV 全屏会员"
+        }
+      ]
+    },
+    {
+      "key": "mcdonalds_ohcard",
+      "name": "麦当劳 麦金卡",
+      "company": "mcdonalds",
+      "category": "dining",
+      "icon": "dining",
+      "color": "#FFC72C",
+      "url": "https://www.mcdonalds.com.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 29.0,
+      "aliases": [
+        "麦当劳",
+        "mdl",
+        "金拱门",
+        "麦金卡",
+        "m记"
+      ]
+    },
+    {
+      "key": "meituan",
+      "name": "美团神会员",
+      "company": "meituan",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#FFC300",
+      "url": "https://www.meituan.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "aliases": [
+        "美团",
+        "mt",
+        "外卖",
+        "神会员"
+      ]
+    },
+    {
+      "key": "onedrive",
+      "name": "Microsoft 365",
+      "company": "microsoft",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#0078D4",
+      "url": "https://www.microsoft.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 398.0,
+      "aliases": [
+        "微软",
+        "office",
+        "365",
+        "m365",
+        "onedrive",
+        "microsoft"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 398.0,
+          "display_name": "Microsoft 365 个人版"
+        },
+        {
+          "label": "家庭版",
+          "price": 498.0,
+          "display_name": "Microsoft 365 家庭版"
+        }
+      ]
+    },
+    {
+      "key": "xbox_gp",
+      "name": "Xbox Game Pass",
+      "company": "microsoft",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#107C10",
+      "url": "https://www.xbox.com",
+      "currency": "HKD",
+      "unit": "month",
+      "count": 1,
+      "price": 79.0,
+      "aliases": [
+        "xbox",
+        "xgp",
+        "game pass"
+      ],
+      "plans": [
+        {
+          "label": "Core",
+          "price": 49.0,
+          "display_name": "Xbox Game Pass Core"
+        },
+        {
+          "label": "PC",
+          "price": 49.0,
+          "display_name": "PC Game Pass"
+        },
+        {
+          "label": "Ultimate",
+          "price": 79.0,
+          "display_name": "Xbox Game Pass Ultimate"
+        }
+      ]
+    },
+    {
+      "key": "midjourney",
+      "name": "Midjourney",
+      "company": "midjourney",
+      "category": "ai",
+      "icon": "palette",
+      "color": "#5865F2",
+      "url": "https://www.midjourney.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 10.0,
+      "aliases": [
+        "mj",
+        "midjourney",
+        "绘图"
+      ],
+      "plans": [
+        {
+          "label": "Basic",
+          "price": 10.0,
+          "display_name": "Midjourney Basic"
+        },
+        {
+          "label": "Standard",
+          "price": 30.0,
+          "display_name": "Midjourney Standard"
+        },
+        {
+          "label": "Pro",
+          "price": 60.0,
+          "display_name": "Midjourney Pro"
+        },
+        {
+          "label": "Mega",
+          "price": 120.0,
+          "display_name": "Midjourney Mega"
+        }
+      ]
+    },
+    {
+      "key": "genshin_welkin",
+      "name": "原神 月卡 (空月祝福)",
+      "company": "mihoyo",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#3B82F6",
+      "url": "https://ys.mihoyo.com",
+      "currency": "CNY",
+      "unit": "day",
+      "count": 30,
+      "price": 30.0,
+      "aliases": [
+        "原神",
+        "ys",
+        "月卡",
+        "空月",
+        "mihoyo"
+      ]
+    },
+    {
+      "key": "hsr_express_pass",
+      "name": "崩坏：星穹铁道 列车补给凭证",
+      "company": "mihoyo",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#4F46E5",
+      "url": "https://sr.mihoyo.com",
+      "currency": "CNY",
+      "unit": "day",
+      "count": 30,
+      "price": 30.0,
+      "aliases": [
+        "星铁",
+        "崩铁",
+        "崩坏",
+        "hsr",
+        "mihoyo"
+      ]
+    },
+    {
+      "key": "zzz_inter_knot",
+      "name": "绝区零 绳网会员",
+      "company": "mihoyo",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#F59E0B",
+      "url": "https://zzz.mihoyo.com",
+      "currency": "CNY",
+      "unit": "day",
+      "count": 30,
+      "price": 30.0,
+      "aliases": [
+        "绝区零",
+        "zql",
+        "zzz",
+        "mihoyo"
+      ]
+    },
+    {
+      "key": "kimi",
+      "name": "Kimi 智能助手",
+      "company": "moonshot",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#1D1D1F",
+      "url": "https://kimi.moonshot.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 49.0,
+      "aliases": [
+        "kimi",
+        "月之暗面",
+        "moonshot"
+      ]
+    },
+    {
+      "key": "netease_music",
+      "name": "网易云音乐",
+      "company": "netease",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#D43C33",
+      "url": "https://music.163.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "黑胶 SVIP",
+        "黑胶 VIP"
+      ],
+      "aliases": [
+        "网易云",
+        "wyy",
+        "云音乐",
+        "163",
+        "黑胶"
+      ],
+      "plans": [
+        {
+          "label": "黑胶 VIP",
+          "price": 15.0,
+          "display_name": "网易云音乐黑胶 VIP"
+        },
+        {
+          "label": "黑胶 SVIP",
+          "price": 28.0,
+          "display_name": "网易云音乐黑胶 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "uu_booster",
+      "name": "网易 UU 加速器",
+      "company": "netease",
+      "category": "gaming",
+      "icon": "bolt",
+      "color": "#22C55E",
+      "url": "https://uu.163.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "aliases": [
+        "uu",
+        "加速器",
+        "网易uu"
+      ]
+    },
+    {
+      "key": "netflix",
+      "name": "Netflix",
+      "company": "netflix",
+      "category": "entertainment",
+      "icon": "film",
+      "color": "#E50914",
+      "url": "https://www.netflix.com",
+      "currency": "HKD",
+      "unit": "month",
+      "count": 1,
+      "price": 93.0,
+      "aliases": [
+        "netflix",
+        "nf",
+        "奈飞",
+        "网飞"
+      ],
+      "plans": [
+        {
+          "label": "标准版",
+          "price": 78.0,
+          "display_name": "Netflix 标准"
+        },
+        {
+          "label": "高级版 4K",
+          "price": 93.0,
+          "display_name": "Netflix 高级"
+        }
+      ]
+    },
+    {
+      "key": "nintendo",
+      "name": "Nintendo Switch Online",
+      "company": "nintendo",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#E60012",
+      "url": "https://www.nintendo.com",
+      "currency": "HKD",
+      "unit": "year",
+      "count": 1,
+      "price": 155.0,
+      "aliases": [
+        "ns",
+        "switch",
+        "任天堂",
+        "nso"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 155.0,
+          "display_name": "NSO 个人版"
+        },
+        {
+          "label": "家庭版",
+          "price": 295.0,
+          "display_name": "NSO 家庭版"
+        },
+        {
+          "label": "个人+扩充包",
+          "price": 325.0,
+          "display_name": "NSO 个人+扩充包"
+        },
+        {
+          "label": "家庭+扩充包",
+          "price": 575.0,
+          "display_name": "NSO 家庭+扩充包"
+        }
+      ]
+    },
+    {
+      "key": "notion",
+      "name": "Notion",
+      "company": "notion",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#191919",
+      "url": "https://www.notion.so",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 10.0,
+      "aliases": [
+        "notion",
+        "笔记"
+      ],
+      "plans": [
+        {
+          "label": "Plus",
+          "price": 10.0,
+          "display_name": "Notion Plus"
+        },
+        {
+          "label": "Business",
+          "price": 18.0,
+          "display_name": "Notion Business"
+        }
+      ]
+    },
+    {
+      "key": "chatgpt",
+      "name": "ChatGPT",
+      "company": "openai",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#10A37F",
+      "url": "https://chatgpt.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "aliases": [
+        "gpt",
+        "openai",
+        "chatgpt",
+        "ai"
+      ],
+      "plans": [
+        {
+          "label": "Plus",
+          "price": 20.0,
+          "display_name": "ChatGPT Plus"
+        },
+        {
+          "label": "Pro",
+          "price": 200.0,
+          "display_name": "ChatGPT Pro"
+        },
+        {
+          "label": "Team",
+          "price": 25.0,
+          "display_name": "ChatGPT Team"
+        }
+      ]
+    },
+    {
+      "key": "perplexity",
+      "name": "Perplexity",
+      "company": "perplexity",
+      "category": "ai",
+      "icon": "search",
+      "color": "#20808D",
+      "url": "https://www.perplexity.ai",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "aliases": [
+        "perplexity",
+        "pplx"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "display_name": "Perplexity Pro"
+        },
+        {
+          "label": "Max",
+          "price": 200.0,
+          "display_name": "Perplexity Max"
+        }
+      ]
+    },
+    {
+      "key": "pdd_month_card",
+      "name": "拼多多省钱月卡",
+      "company": "pinduoduo",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#E02E24",
+      "url": "https://www.pinduoduo.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 5.9,
+      "aliases": [
+        "拼多多",
+        "pdd",
+        "月卡"
+      ]
+    },
+    {
+      "key": "pizzahut_card",
+      "name": "必胜客 尊享卡",
+      "company": "pizzahut",
+      "category": "dining",
+      "icon": "dining",
+      "color": "#C8102E",
+      "url": "https://www.pizzahut.com.cn",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 99.0,
+      "aliases": [
+        "必胜客",
+        "bsk",
+        "尊享卡"
+      ]
+    },
+    {
+      "key": "proton",
+      "name": "Proton",
+      "company": "proton",
+      "category": "security",
+      "icon": "lock",
+      "color": "#6D4AFF",
+      "url": "https://proton.me",
+      "currency": "EUR",
+      "unit": "month",
+      "count": 1,
+      "price": 9.99,
+      "aliases": [
+        "proton",
+        "vpn",
+        "mail"
+      ],
+      "plans": [
+        {
+          "label": "Mail Plus",
+          "price": 3.99,
+          "display_name": "Proton Mail Plus"
+        },
+        {
+          "label": "Unlimited",
+          "price": 9.99,
+          "display_name": "Proton Unlimited"
+        },
+        {
+          "label": "Duo",
+          "price": 14.99,
+          "display_name": "Proton Duo"
+        }
+      ]
+    },
+    {
+      "key": "raycast",
+      "name": "Raycast Pro",
+      "company": "raycast",
+      "category": "tools",
+      "icon": "bolt",
+      "color": "#FF6363",
+      "url": "https://www.raycast.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 8.0,
+      "aliases": [
+        "raycast",
+        "rc"
+      ]
+    },
+    {
+      "key": "sams_club",
+      "name": "山姆会员商店",
+      "company": "sams_club",
+      "category": "shopping",
+      "icon": "bag",
+      "color": "#0067A0",
+      "url": "https://www.samsclub.cn",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 260.0,
+      "aliases": [
+        "山姆",
+        "sm",
+        "sams"
+      ],
+      "plans": [
+        {
+          "label": "普通会员",
+          "price": 260.0,
+          "display_name": "山姆会员商店"
+        },
+        {
+          "label": "卓越会员",
+          "price": 680.0,
+          "display_name": "山姆卓越会员"
+        }
+      ]
+    },
+    {
+      "key": "setapp",
+      "name": "Setapp",
+      "company": "setapp",
+      "category": "tools",
+      "icon": "apps",
+      "color": "#E5A93B",
+      "url": "https://setapp.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 9.99,
+      "aliases": [
+        "setapp"
+      ]
+    },
+    {
+      "key": "ps_plus",
+      "name": "PlayStation Plus",
+      "company": "sony",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#003087",
+      "url": "https://www.playstation.com",
+      "currency": "HKD",
+      "unit": "year",
+      "count": 1,
+      "price": 425.0,
+      "aliases": [
+        "ps",
+        "psn",
+        "playstation",
+        "索尼"
+      ],
+      "plans": [
+        {
+          "label": "一档 基本",
+          "price": 425.0,
+          "display_name": "PlayStation Plus 基本"
+        },
+        {
+          "label": "二档 升级",
+          "price": 705.0,
+          "display_name": "PlayStation Plus 升级"
+        },
+        {
+          "label": "三档 高级",
+          "price": 820.0,
+          "display_name": "PlayStation Plus 高级"
+        }
+      ]
+    },
+    {
+      "key": "spotify",
+      "name": "Spotify",
+      "company": "spotify",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#1DB954",
+      "url": "https://www.spotify.com",
+      "currency": "HKD",
+      "unit": "month",
+      "count": 1,
+      "price": 68.0,
+      "aliases": [
+        "spotify",
+        "声田"
+      ],
+      "plans": [
+        {
+          "label": "个人版",
+          "price": 68.0,
+          "display_name": "Spotify Premium"
+        },
+        {
+          "label": "双人版 Duo",
+          "price": 88.0,
+          "display_name": "Spotify Duo"
+        },
+        {
+          "label": "家庭版",
+          "price": 108.0,
+          "display_name": "Spotify Family"
+        },
+        {
+          "label": "学生版",
+          "price": 38.0,
+          "display_name": "Spotify Student"
+        }
+      ]
+    },
+    {
+      "key": "tailscale",
+      "name": "Tailscale",
+      "company": "tailscale",
+      "category": "security",
+      "icon": "globe",
+      "color": "#4B5563",
+      "url": "https://tailscale.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 0.0,
+      "aliases": [
+        "tailscale",
+        "ts",
+        "组网"
+      ]
+    },
+    {
+      "key": "tencent_video",
+      "name": "腾讯视频",
+      "company": "tencent",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#FF6A00",
+      "url": "https://v.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "SVIP 家庭卡",
+        "SVIP",
+        "VIP"
+      ],
+      "aliases": [
+        "腾讯",
+        "tx",
+        "qq视频",
+        "vqq",
+        "腾讯视频"
+      ],
+      "plans": [
+        {
+          "label": "VIP",
+          "price": 25.0,
+          "display_name": "腾讯视频 VIP"
+        },
+        {
+          "label": "SVIP",
+          "price": 35.0,
+          "display_name": "腾讯视频 SVIP"
+        },
+        {
+          "label": "SVIP 家庭卡",
+          "price": 45.0,
+          "display_name": "腾讯视频 SVIP 家庭卡"
+        }
+      ]
+    },
+    {
+      "key": "qq_music",
+      "name": "QQ 音乐",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#31C27C",
+      "url": "https://y.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "超级会员 SVIP",
+        "绿钻豪华版"
+      ],
+      "aliases": [
+        "qq音乐",
+        "绿钻",
+        "qqm",
+        "qq music"
+      ],
+      "plans": [
+        {
+          "label": "绿钻豪华版",
+          "price": 15.0,
+          "display_name": "QQ 音乐绿钻"
+        },
+        {
+          "label": "超级会员 SVIP",
+          "price": 30.0,
+          "display_name": "QQ 音乐超级会员 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "kugou_music",
+      "name": "酷狗音乐",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#00A9FF",
+      "url": "https://www.kugou.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "超级 VIP",
+        "豪华 VIP"
+      ],
+      "aliases": [
+        "酷狗",
+        "kg",
+        "kugou"
+      ],
+      "plans": [
+        {
+          "label": "豪华 VIP",
+          "price": 15.0,
+          "display_name": "酷狗音乐豪华 VIP"
+        },
+        {
+          "label": "超级 VIP",
+          "price": 30.0,
+          "display_name": "酷狗音乐超级 VIP"
+        }
+      ]
+    },
+    {
+      "key": "weread",
+      "name": "微信读书付费会员",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#07C160",
+      "url": "https://weread.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.0,
+      "aliases": [
+        "微信读书",
+        "wxds",
+        "读书",
+        "weread"
+      ]
+    },
+    {
+      "key": "qq_read",
+      "name": "QQ 阅读会员",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#1E88E5",
+      "url": "https://book.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "aliases": [
+        "qq阅读",
+        "阅读"
+      ]
+    },
+    {
+      "key": "qidian_read",
+      "name": "起点读书会员",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#D32F2F",
+      "url": "https://www.qidian.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "aliases": [
+        "起点",
+        "qd",
+        "小说",
+        "qidian"
+      ]
+    },
+    {
+      "key": "dnf_mobile_black_diamond",
+      "name": "地下城与勇士:起源 黑钻",
+      "company": "tencent",
+      "category": "gaming",
+      "icon": "game",
+      "color": "#6D28D9",
+      "url": "https://mdnf.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "aliases": [
+        "地下城",
+        "dnf",
+        "黑钻",
+        "勇士"
+      ]
+    },
+    {
+      "key": "tencent_cvm",
+      "name": "腾讯云服务器 CVM",
+      "company": "tencent",
+      "category": "network",
+      "icon": "server",
+      "color": "#0052D9",
+      "url": "https://cloud.tencent.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 68.0,
+      "aliases": [
+        "腾讯云",
+        "cvm",
+        "服务器",
+        "txy"
+      ]
+    },
+    {
+      "key": "tencent_domain",
+      "name": "腾讯云域名 / DNSPod",
+      "company": "tencent",
+      "category": "network",
+      "icon": "globe",
+      "color": "#0052D9",
+      "url": "https://www.dnspod.cn",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 55.0,
+      "aliases": [
+        "腾讯云",
+        "dnspod",
+        "域名"
+      ]
+    },
+    {
+      "key": "weibo_vip",
+      "name": "微博会员",
+      "company": "weibo",
+      "category": "social",
+      "icon": "social",
+      "color": "#E6162D",
+      "url": "https://weibo.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "tiers": [
+        "SVIP",
+        "VVIP",
+        "VIP"
+      ],
+      "aliases": [
+        "微博",
+        "wb",
+        "weibo"
+      ],
+      "plans": [
+        {
+          "label": "VIP",
+          "price": 12.0,
+          "display_name": "微博 VIP"
+        },
+        {
+          "label": "VVIP",
+          "price": 18.0,
+          "display_name": "微博 VVIP"
+        },
+        {
+          "label": "SVIP",
+          "price": 25.0,
+          "display_name": "微博 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "ximalaya",
+      "name": "喜马拉雅 VIP",
+      "company": "ximalaya",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#F86442",
+      "url": "https://www.ximalaya.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "aliases": [
+        "喜马拉雅",
+        "xmly",
+        "听书"
+      ]
+    },
+    {
+      "key": "xunji",
+      "name": "训记 Pro 会员",
+      "company": "xunji",
+      "category": "fitness",
+      "icon": "fitness",
+      "color": "#111827",
+      "url": "https://xunjiapp.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "aliases": [
+        "训记",
+        "xj",
+        "健身"
+      ]
+    },
+    {
+      "key": "zhihu",
+      "name": "知乎盐选会员",
+      "company": "zhihu",
+      "category": "social",
+      "icon": "book",
+      "color": "#0066FF",
+      "url": "https://www.zhihu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.0,
+      "aliases": [
+        "知乎",
+        "zh",
+        "盐选"
+      ]
+    }
+  ]
+}

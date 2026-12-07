@@ -1,0 +1,21 @@
+companies:
+  keep:
+    zh: Keep
+    en: Keep
+    zh_sort: keep
+    en_sort: keep
+presets:
+- key: keep
+  name: Keep 会员
+  company: keep
+  category: fitness
+  icon: fitness
+  color: '#23B891'
+  url: https://www.gotokeep.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  aliases:
+  - keep
+  - 健身

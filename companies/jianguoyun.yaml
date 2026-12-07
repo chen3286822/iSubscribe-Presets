@@ -1,0 +1,22 @@
+companies:
+  jianguoyun:
+    zh: 坚果云
+    en: Jianguoyun
+    zh_sort: jianguoyun
+    en_sort: jianguoyun
+presets:
+- key: jianguoyun
+  name: 坚果云专业版
+  company: jianguoyun
+  category: cloud
+  icon: cloud
+  color: '#3B82F6'
+  url: https://www.jianguoyun.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 199.0
+  aliases:
+  - 坚果云
+  - jgy
+  - webdav

@@ -1,0 +1,37 @@
+companies:
+  generic:
+    zh: 通用模板
+    en: General
+    zh_sort: zzzz_generic
+    en_sort: zzzz_generic
+presets:
+- key: mobile_plan
+  name: 手机话费套餐
+  company: generic
+  category: telecom
+  icon: phone
+  color: '#0EA5E9'
+  url: ''
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  aliases:
+  - 话费
+  - 手机套餐
+  - 月租
+- key: broadband
+  name: 家庭宽带
+  company: generic
+  category: telecom
+  icon: wifi
+  color: '#0284C7'
+  url: ''
+  currency: CNY
+  unit: month
+  count: 1
+  price: 100.0
+  aliases:
+  - 宽带
+  - 光纤
+  - 家庭宽带

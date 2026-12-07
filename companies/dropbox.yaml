@@ -1,0 +1,28 @@
+companies:
+  dropbox:
+    zh: Dropbox
+    en: Dropbox
+    zh_sort: dropbox
+    en_sort: dropbox
+presets:
+- key: dropbox
+  name: Dropbox
+  company: dropbox
+  category: cloud
+  icon: cloud
+  color: '#0061FF'
+  url: https://www.dropbox.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  aliases:
+  - dropbox
+  - dbx
+  plans:
+  - label: Plus 2TB
+    price: 11.99
+    display_name: Dropbox Plus
+  - label: Essentials 3TB
+    price: 19.99
+    display_name: Dropbox Essentials

@@ -1,0 +1,22 @@
+companies:
+  hupu:
+    zh: 虎扑
+    en: Hupu
+    zh_sort: hupu
+    en_sort: hupu
+presets:
+- key: hupu_vip
+  name: 虎扑会员
+  company: hupu
+  category: social
+  icon: social
+  color: '#C8161D'
+  url: https://www.hupu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  aliases:
+  - 虎扑
+  - hp
+  - hupu

@@ -1,0 +1,54 @@
+companies:
+  bytedance:
+    zh: 字节跳动
+    en: ByteDance
+    zh_sort: zijietiaodong
+    en_sort: bytedance
+presets:
+- key: doubao
+  name: 豆包 AI
+  company: bytedance
+  category: ai
+  icon: sparkles
+  color: '#3B82F6'
+  url: https://www.doubao.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  aliases:
+  - 豆包
+  - db
+  - 字节
+  - doubao
+- key: feishu
+  name: 飞书个人版 / 会员
+  company: bytedance
+  category: tools
+  icon: apps
+  color: '#3370FF'
+  url: https://www.feishu.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 29.0
+  aliases:
+  - 飞书
+  - fs
+  - feishu
+  - lark
+- key: qishui_music
+  name: 汽水音乐 VIP
+  company: bytedance
+  category: music-reading
+  icon: music
+  color: '#16C79A'
+  url: https://music.douyin.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 8.0
+  aliases:
+  - 汽水
+  - qs
+  - 抖音音乐

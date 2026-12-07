@@ -1,0 +1,35 @@
+companies:
+  china_unicom:
+    zh: 中国联通
+    en: China Unicom
+    zh_sort: zhongguoliantong
+    en_sort: chinaunicom
+presets:
+- key: china_unicom
+  name: 中国联通
+  company: china_unicom
+  category: telecom
+  icon: phone
+  color: '#E60012'
+  url: https://www.10010.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 39.0
+  aliases:
+  - 联通
+  - lt
+  - '10010'
+  - 话费
+  - 月租
+  - 宽带
+  - 家庭套餐
+  plans:
+  - label: 手机月租
+    price: 39.0
+    unit: month
+    display_name: 中国联通 手机月租
+  - label: 家庭套餐 (包年)
+    price: 999.0
+    unit: year
+    display_name: 中国联通 家庭套餐 (包年)

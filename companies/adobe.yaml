@@ -1,0 +1,23 @@
+companies:
+  adobe:
+    zh: Adobe
+    en: Adobe
+    zh_sort: adobe
+    en_sort: adobe
+presets:
+- key: adobe_cc
+  name: Adobe Creative Cloud
+  company: adobe
+  category: tools
+  icon: palette
+  color: '#FF0000'
+  url: https://www.adobe.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 59.99
+  aliases:
+  - adobe
+  - ps
+  - cc
+  - photoshop

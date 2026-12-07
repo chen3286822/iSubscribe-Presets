@@ -1,0 +1,22 @@
+companies:
+  bitwarden:
+    zh: Bitwarden
+    en: Bitwarden
+    zh_sort: bitwarden
+    en_sort: bitwarden
+presets:
+- key: bitwarden
+  name: Bitwarden Premium
+  company: bitwarden
+  category: security
+  icon: lock
+  color: '#175DDC'
+  url: https://bitwarden.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 10.0
+  aliases:
+  - bitwarden
+  - bw
+  - 密码

@@ -1,0 +1,38 @@
+companies:
+  iqiyi:
+    zh: 爱奇艺
+    en: iQIYI
+    zh_sort: aiqiyi
+    en_sort: iqiyi
+presets:
+- key: iqiyi
+  name: 爱奇艺
+  company: iqiyi
+  category: entertainment
+  icon: tv
+  color: '#00BE06'
+  url: https://www.iqiyi.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  tiers:
+  - 星钻 VIP
+  - 白金 VIP
+  - 黄金 VIP
+  aliases:
+  - 爱奇艺
+  - aqy
+  - 奇异果
+  - iqiyi
+  plans:
+  - label: 黄金 VIP
+    price: 25.0
+    display_name: 爱奇艺黄金VIP
+  - label: 白金 VIP
+    price: 35.0
+    display_name: 爱奇艺白金VIP
+  - label: 星钻 VIP
+    price: 45.0
+    display_name: 爱奇艺星钻VIP

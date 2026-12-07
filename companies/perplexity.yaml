@@ -1,0 +1,28 @@
+companies:
+  perplexity:
+    zh: Perplexity
+    en: Perplexity
+    zh_sort: perplexity
+    en_sort: perplexity
+presets:
+- key: perplexity
+  name: Perplexity
+  company: perplexity
+  category: ai
+  icon: search
+  color: '#20808D'
+  url: https://www.perplexity.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  aliases:
+  - perplexity
+  - pplx
+  plans:
+  - label: Pro
+    price: 20.0
+    display_name: Perplexity Pro
+  - label: Max
+    price: 200.0
+    display_name: Perplexity Max

@@ -1,0 +1,22 @@
+companies:
+  moonshot:
+    zh: 月之暗面 (Kimi)
+    en: Moonshot AI
+    zh_sort: yuezhianmian
+    en_sort: moonshot
+presets:
+- key: kimi
+  name: Kimi 智能助手
+  company: moonshot
+  category: ai
+  icon: sparkles
+  color: '#1D1D1F'
+  url: https://kimi.moonshot.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 49.0
+  aliases:
+  - kimi
+  - 月之暗面
+  - moonshot

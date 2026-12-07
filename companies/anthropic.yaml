@@ -1,0 +1,31 @@
+companies:
+  anthropic:
+    zh: Anthropic
+    en: Anthropic
+    zh_sort: anthropic
+    en_sort: anthropic
+presets:
+- key: claude
+  name: Claude
+  company: anthropic
+  category: ai
+  icon: brain
+  color: '#D97757'
+  url: https://claude.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  aliases:
+  - claude
+  - anthropic
+  plans:
+  - label: Pro
+    price: 20.0
+    display_name: Claude Pro
+  - label: Max 5x
+    price: 100.0
+    display_name: Claude Max 5x
+  - label: Max 20x
+    price: 200.0
+    display_name: Claude Max 20x

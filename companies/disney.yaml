@@ -1,0 +1,29 @@
+companies:
+  disney:
+    zh: Disney+ (迪士尼)
+    en: Disney
+    zh_sort: disney
+    en_sort: disney
+presets:
+- key: disney
+  name: Disney+
+  company: disney
+  category: entertainment
+  icon: film
+  color: '#113CCF'
+  url: https://www.disneyplus.com
+  currency: HKD
+  unit: month
+  count: 1
+  price: 73.0
+  aliases:
+  - disney
+  - 迪士尼
+  - d+
+  plans:
+  - label: 标准版
+    price: 73.0
+    display_name: Disney+ 标准
+  - label: 高级版 4K
+    price: 90.0
+    display_name: Disney+ 高级

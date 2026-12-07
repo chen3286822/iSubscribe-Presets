@@ -1,0 +1,185 @@
+companies:
+  tencent:
+    zh: 腾讯
+    en: Tencent
+    zh_sort: tengxun
+    en_sort: tencent
+presets:
+- key: tencent_video
+  name: 腾讯视频
+  company: tencent
+  category: entertainment
+  icon: tv
+  color: '#FF6A00'
+  url: https://v.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  tiers:
+  - SVIP 家庭卡
+  - SVIP
+  - VIP
+  aliases:
+  - 腾讯
+  - tx
+  - qq视频
+  - vqq
+  - 腾讯视频
+  plans:
+  - label: VIP
+    price: 25.0
+    display_name: 腾讯视频 VIP
+  - label: SVIP
+    price: 35.0
+    display_name: 腾讯视频 SVIP
+  - label: SVIP 家庭卡
+    price: 45.0
+    display_name: 腾讯视频 SVIP 家庭卡
+- key: qq_music
+  name: QQ 音乐
+  company: tencent
+  category: music-reading
+  icon: music
+  color: '#31C27C'
+  url: https://y.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  tiers:
+  - 超级会员 SVIP
+  - 绿钻豪华版
+  aliases:
+  - qq音乐
+  - 绿钻
+  - qqm
+  - qq music
+  plans:
+  - label: 绿钻豪华版
+    price: 15.0
+    display_name: QQ 音乐绿钻
+  - label: 超级会员 SVIP
+    price: 30.0
+    display_name: QQ 音乐超级会员 SVIP
+- key: kugou_music
+  name: 酷狗音乐
+  company: tencent
+  category: music-reading
+  icon: music
+  color: '#00A9FF'
+  url: https://www.kugou.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  tiers:
+  - 超级 VIP
+  - 豪华 VIP
+  aliases:
+  - 酷狗
+  - kg
+  - kugou
+  plans:
+  - label: 豪华 VIP
+    price: 15.0
+    display_name: 酷狗音乐豪华 VIP
+  - label: 超级 VIP
+    price: 30.0
+    display_name: 酷狗音乐超级 VIP
+- key: weread
+  name: 微信读书付费会员
+  company: tencent
+  category: music-reading
+  icon: book
+  color: '#07C160'
+  url: https://weread.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  aliases:
+  - 微信读书
+  - wxds
+  - 读书
+  - weread
+- key: qq_read
+  name: QQ 阅读会员
+  company: tencent
+  category: music-reading
+  icon: book
+  color: '#1E88E5'
+  url: https://book.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  aliases:
+  - qq阅读
+  - 阅读
+- key: qidian_read
+  name: 起点读书会员
+  company: tencent
+  category: music-reading
+  icon: book
+  color: '#D32F2F'
+  url: https://www.qidian.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  aliases:
+  - 起点
+  - qd
+  - 小说
+  - qidian
+- key: dnf_mobile_black_diamond
+  name: 地下城与勇士:起源 黑钻
+  company: tencent
+  category: gaming
+  icon: game
+  color: '#6D28D9'
+  url: https://mdnf.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  aliases:
+  - 地下城
+  - dnf
+  - 黑钻
+  - 勇士
+- key: tencent_cvm
+  name: 腾讯云服务器 CVM
+  company: tencent
+  category: network
+  icon: server
+  color: '#0052D9'
+  url: https://cloud.tencent.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 68.0
+  aliases:
+  - 腾讯云
+  - cvm
+  - 服务器
+  - txy
+- key: tencent_domain
+  name: 腾讯云域名 / DNSPod
+  company: tencent
+  category: network
+  icon: globe
+  color: '#0052D9'
+  url: https://www.dnspod.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 55.0
+  aliases:
+  - 腾讯云
+  - dnspod
+  - 域名

@@ -1,0 +1,24 @@
+companies:
+  mcdonalds:
+    zh: 麦当劳
+    en: McDonald's
+    zh_sort: maidanglao
+    en_sort: mcdonalds
+presets:
+- key: mcdonalds_ohcard
+  name: 麦当劳 麦金卡
+  company: mcdonalds
+  category: dining
+  icon: dining
+  color: '#FFC72C'
+  url: https://www.mcdonalds.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 29.0
+  aliases:
+  - 麦当劳
+  - mdl
+  - 金拱门
+  - 麦金卡
+  - m记

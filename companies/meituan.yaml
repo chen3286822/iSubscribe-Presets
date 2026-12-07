@@ -1,0 +1,23 @@
+companies:
+  meituan:
+    zh: 美团
+    en: Meituan
+    zh_sort: meituan
+    en_sort: meituan
+presets:
+- key: meituan
+  name: 美团神会员
+  company: meituan
+  category: shopping
+  icon: bag
+  color: '#FFC300'
+  url: https://www.meituan.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  aliases:
+  - 美团
+  - mt
+  - 外卖
+  - 神会员

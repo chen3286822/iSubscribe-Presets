@@ -1,0 +1,22 @@
+companies:
+  ximalaya:
+    zh: 喜马拉雅
+    en: Ximalaya
+    zh_sort: ximalaya
+    en_sort: ximalaya
+presets:
+- key: ximalaya
+  name: 喜马拉雅 VIP
+  company: ximalaya
+  category: music-reading
+  icon: music
+  color: '#F86442'
+  url: https://www.ximalaya.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  aliases:
+  - 喜马拉雅
+  - xmly
+  - 听书

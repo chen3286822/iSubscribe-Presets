@@ -1,0 +1,102 @@
+# 订阅源监控清单：GitHub Actions 每周自动抓取官方定价页或 App Store 内购页，
+# 由 LLM 对比当前 YAML 档位与价格变化并在有变更时自动提 PR。
+sources:
+  # --- 海外 AI 与效率工具 ---
+  - key: chatgpt
+    pricing_url: https://openai.com/chatgpt/pricing/
+    region_note: US USD standard plans (Plus, Pro, Team)
+  - key: claude
+    pricing_url: https://www.anthropic.com/pricing
+    region_note: US USD consumer plans (Pro, Max 5x, Max 20x)
+  - key: gemini
+    pricing_url: https://one.google.com/about/plans
+    region_note: US USD Google AI Pro / Ultra plans
+  - key: google_one
+    pricing_url: https://one.google.com/about/plans
+    region_note: US USD storage plans (100GB, 200GB, 2TB)
+  - key: cursor
+    pricing_url: https://cursor.com/pricing
+    region_note: US USD individual plans (Pro, Pro+, Ultra)
+  - key: copilot
+    pricing_url: https://github.com/features/copilot/plans
+    region_note: US USD individual plans (Pro, Pro+)
+  - key: midjourney
+    pricing_url: https://docs.midjourney.com/docs/plans
+    region_note: US USD monthly plans (Basic, Standard, Pro, Mega)
+  - key: perplexity
+    pricing_url: https://www.perplexity.ai/pro
+    region_note: US USD consumer plans (Pro, Max)
+  - key: notion
+    pricing_url: https://www.notion.com/pricing
+    region_note: US USD plans (Plus, Business)
+  - key: 1password
+    pricing_url: https://1password.com/pricing
+    region_note: US USD annual personal & family plans
+  - key: proton
+    pricing_url: https://proton.me/mail/pricing
+    region_note: EUR monthly plans (Mail Plus, Unlimited, Duo)
+  - key: dropbox
+    pricing_url: https://www.dropbox.com/plans
+    region_note: US USD individual plans (Plus, Essentials)
+  - key: onedrive
+    pricing_url: https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products
+    region_note: China CNY annual Personal & Family plans
+
+  # --- Apple / 流媒体 / 游戏 ---
+  - key: icloud
+    pricing_url: https://support.apple.com/zh-cn/108047
+    region_note: Mainland China CNY monthly iCloud+ storage plans
+  - key: apple_one
+    pricing_url: https://www.apple.com/apple-one/
+    region_note: US USD monthly Apple One plans
+  - key: apple_music
+    pricing_url: https://www.apple.com.cn/apple-music/
+    region_note: Mainland China CNY monthly Apple Music plans
+  - key: netflix
+    pricing_url: https://help.netflix.com/en/node/24926
+    region_note: Hong Kong HKD monthly plans (Standard, Premium)
+  - key: youtube
+    pricing_url: https://www.youtube.com/premium
+    region_note: US USD monthly plans (Individual, Family, Student)
+  - key: spotify
+    pricing_url: https://www.spotify.com/hk-en/premium/
+    region_note: Hong Kong HKD monthly plans
+  - key: ps_plus
+    pricing_url: https://www.playstation.com/zh-hant-hk/ps-plus/
+    region_note: Hong Kong HKD annual Essential / Extra / Deluxe plans
+  - key: xbox_gp
+    pricing_url: https://www.xbox.com/zh-HK/xbox-game-pass
+    region_note: Hong Kong HKD monthly Core / PC / Ultimate plans
+  - key: nintendo
+    pricing_url: https://www.nintendo.com/hk/switch/online/
+    region_note: Hong Kong HKD annual NSO plans
+
+  # --- 国内高频消费会员（App Store 中国区公开内购 + 官网） ---
+  - key: iqiyi
+    app_store_id: "393765873"
+    country: cn
+    region_note: Mainland China CNY standard VIP tiers
+  - key: tencent_video
+    app_store_id: "458318329"
+    country: cn
+    region_note: Mainland China CNY VIP / SVIP tiers
+  - key: bilibili
+    app_store_id: "736536022"
+    country: cn
+    region_note: Mainland China CNY 大会员 / 电视大会员
+  - key: baidu_pan
+    app_store_id: "547166701"
+    country: cn
+    region_note: Mainland China CNY VIP / SVIP
+  - key: wps
+    app_store_id: "599852710"
+    country: cn
+    region_note: Mainland China CNY annual membership tiers
+  - key: netease_music
+    app_store_id: "590338362"
+    country: cn
+    region_note: Mainland China CNY 黑胶 VIP / SVIP
+  - key: qq_music
+    app_store_id: "414603431"
+    country: cn
+    region_note: Mainland China CNY 绿钻 / 超级会员 SVIP

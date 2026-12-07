@@ -1,0 +1,30 @@
+companies:
+  netflix:
+    zh: Netflix
+    en: Netflix
+    zh_sort: netflix
+    en_sort: netflix
+presets:
+- key: netflix
+  name: Netflix
+  company: netflix
+  category: entertainment
+  icon: film
+  color: '#E50914'
+  url: https://www.netflix.com
+  currency: HKD
+  unit: month
+  count: 1
+  price: 93.0
+  aliases:
+  - netflix
+  - nf
+  - 奈飞
+  - 网飞
+  plans:
+  - label: 标准版
+    price: 78.0
+    display_name: Netflix 标准
+  - label: 高级版 4K
+    price: 93.0
+    display_name: Netflix 高级
