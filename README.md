@@ -1,5 +1,7 @@
 # iSubscribe Presets
 
+简体中文 | [English](README.en.md)
+
 [iSubscribe](https://github.com/chen3286822/iSubscribe) 的官方独立公开订阅模板库，采用按公司拆分的 YAML 结构与 GitHub Actions 自动化巡检管线，支持客户端直接在线订阅更新。
 
 ---
@@ -77,3 +79,11 @@ python scripts/build_registry.py
 ```
 
 欢迎直接修改或新增 `companies/<company>.yaml` 提交 Pull Request，PR 检查通过并合入 `main` 后会自动更新 `dist/` 分发文件。
+
+---
+
+## 五、开源协议与免责声明
+
+- **开源协议**：本模板数据仓库采用 **[MIT License](LICENSE)** 开源。
+- **商标与非关联声明**：本仓库收录的所有服务名称、公司名称、图标链接及商标均归其各自所有者所有；本仓库为社区整理的数据索引，与所列任何服务商无官方隶属、赞助或背书关系。
+- **价格与档位免责声明**：本仓库中的会员价格、币种、周期与档位由社区贡献与自动化脚本整理维护，**仅供参考**；实际定价可能因地区、促销或官网调整而变化，请以各服务商官网及您的实际扣费账单为准。

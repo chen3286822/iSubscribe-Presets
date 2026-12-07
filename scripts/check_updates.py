@@ -26,10 +26,7 @@ REGISTRY_DIR = Path(__file__).resolve().parents[1]
 COMPANIES_DIR = REGISTRY_DIR / "companies"
 SOURCES_YAML = REGISTRY_DIR / "sources.yaml"
 
-USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-)
+USER_AGENT = "iSubscribe-Presets-Bot/1.0 (+https://github.com/chen3286822/iSubscribe-Presets)"
 
 
 class _TextExtractor(HTMLParser):
