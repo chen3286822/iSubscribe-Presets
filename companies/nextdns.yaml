@@ -1,0 +1,30 @@
+companies:
+  nextdns:
+    zh: NextDNS
+    en: NextDNS
+    zh_sort: nextdns
+    en_sort: nextdns
+presets:
+- key: nextdns
+  name: NextDNS Pro
+  company: nextdns
+  category: security
+  icon: globe
+  color: '#000000'
+  url: https://nextdns.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 1.99
+  supports_stacked_tiers: false
+  aliases:
+  - NextDNS
+  plans:
+  - label: Monthly
+    price: 1.99
+    unit: month
+    display_name: NextDNS Pro Monthly
+  - label: Yearly
+    price: 19.9
+    unit: year
+    display_name: NextDNS Pro Yearly

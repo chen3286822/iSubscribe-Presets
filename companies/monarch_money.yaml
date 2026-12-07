@@ -1,0 +1,30 @@
+companies:
+  monarch_money:
+    zh: Monarch Money
+    en: Monarch Money
+    zh_sort: monarch money
+    en_sort: monarch money
+presets:
+- key: monarch_money
+  name: Monarch Money
+  company: monarch_money
+  category: shopping
+  icon: credit_card
+  color: '#2C3E50'
+  url: https://www.monarchmoney.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Monarch
+  plans:
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Monarch Money Annual
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: Monarch Money Monthly

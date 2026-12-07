@@ -1,0 +1,30 @@
+companies:
+  pocket_casts:
+    zh: Pocket Casts
+    en: Pocket Casts
+    zh_sort: pocket_casts
+    en_sort: pocket casts
+presets:
+- key: pocket_casts_plus
+  name: Pocket Casts Plus
+  company: pocket_casts
+  category: entertainment
+  icon: play
+  color: '#F06A33'
+  url: https://pocketcasts.com/plus/
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Pocket Casts
+  plans:
+  - label: Monthly
+    price: 3.99
+    unit: month
+    display_name: Pocket Casts Plus Monthly
+  - label: Annual
+    price: 39.99
+    unit: year
+    display_name: Pocket Casts Plus Annual

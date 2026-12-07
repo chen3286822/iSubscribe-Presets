@@ -1,0 +1,26 @@
+companies:
+  deleteme:
+    zh: DeleteMe
+    en: DeleteMe
+    zh_sort: deleteme
+    en_sort: deleteme
+presets:
+- key: deleteme
+  name: DeleteMe
+  company: deleteme
+  category: security
+  icon: lock
+  color: '#FF6B6B'
+  url: https://joindeleteme.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 129.0
+  supports_stacked_tiers: false
+  aliases:
+  - joindeleteme
+  plans:
+  - label: Standard Annual
+    price: 129.0
+    unit: year
+    display_name: DeleteMe Standard Annual

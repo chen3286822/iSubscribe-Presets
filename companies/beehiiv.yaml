@@ -1,0 +1,25 @@
+companies:
+  beehiiv:
+    zh: Beehiiv
+    en: Beehiiv
+    zh_sort: beehiiv
+    en_sort: beehiiv
+presets:
+- key: beehiiv
+  name: Beehiiv
+  company: beehiiv
+  category: tools
+  icon: doc
+  color: '#232323'
+  url: https://www.beehiiv.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Lite Monthly
+    price: 49.0
+    unit: month
+    display_name: Beehiiv Lite Monthly

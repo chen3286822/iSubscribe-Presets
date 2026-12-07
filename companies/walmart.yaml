@@ -1,0 +1,32 @@
+companies:
+  walmart:
+    zh: 沃尔玛
+    en: Walmart
+    zh_sort: woerma
+    en_sort: walmart
+presets:
+- key: walmart_plus
+  name: Walmart+
+  company: walmart
+  category: shopping
+  icon: bag
+  color: '#0071DC'
+  url: https://www.walmart.com/plus
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.95
+  supports_stacked_tiers: false
+  aliases:
+  - Walmart+
+  - Walmart Plus
+  - 沃尔玛会员
+  plans:
+  - label: 月付
+    price: 12.95
+    unit: month
+    display_name: Walmart+ 月付
+  - label: 年付
+    price: 98.0
+    unit: year
+    display_name: Walmart+ 年付

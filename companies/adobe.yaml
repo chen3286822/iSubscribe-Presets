@@ -21,3 +21,117 @@ presets:
   - ps
   - cc
   - photoshop
+- key: adobe_lightroom
+  name: Adobe Lightroom
+  company: adobe
+  category: tools
+  icon: palette
+  color: '#31A8FF'
+  url: https://www.adobe.com/products/photoshop-lightroom.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Lightroom
+  - LR
+  plans:
+  - label: Annual
+    price: 9.99
+    unit: year
+    display_name: Adobe Lightroom Annual Plan
+- key: adobe_acrobat_pro
+  name: Adobe Acrobat Pro
+  company: adobe
+  category: tools
+  icon: doc
+  color: '#EC1C24'
+  url: https://www.adobe.com/acrobat.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Acrobat Pro
+  - Adobe PDF
+  plans:
+  - label: Annual
+    price: 19.99
+    unit: year
+    display_name: Adobe Acrobat Pro Annual Plan
+- key: adobe_express
+  name: Adobe Express
+  company: adobe
+  category: tools
+  icon: sparkles
+  color: '#FF4500'
+  url: https://www.adobe.com/express/
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Adobe Express Premium
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Adobe Express Monthly Plan
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: Adobe Express Annual Plan
+- key: adobe_stock
+  name: Adobe Stock
+  company: adobe
+  category: shopping
+  icon: bag
+  color: '#FF0000'
+  url: https://stock.adobe.com/plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Adobe Stock
+  - Adobe Stock Subscription
+  plans:
+  - label: 10 Stock credits/mo
+    price: 29.99
+    unit: month
+    display_name: Adobe Stock 10 Stock credits/mo
+  - label: 10 Stock credits/mo + AI Studio
+    price: 34.99
+    unit: month
+    display_name: Adobe Stock 10 Stock credits/mo + AI Studio
+  - label: 40 Stock credits/mo + AI Studio
+    price: 89.99
+    unit: month
+    display_name: Adobe Stock 40 Stock credits/mo + AI Studio
+  - label: Unlimited Stock + AI Studio
+    price: 129.99
+    unit: month
+    display_name: Adobe Stock Unlimited Stock + AI Studio
+- key: behance_pro
+  name: Behance Pro
+  company: adobe
+  category: tools
+  icon: palette
+  color: '#1769FF'
+  url: https://www.behance.net/pro
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Behance Pro
+  plans:
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Behance Pro Annual

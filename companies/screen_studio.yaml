@@ -1,0 +1,30 @@
+companies:
+  screen_studio:
+    zh: Screen Studio
+    en: Screen Studio
+    zh_sort: screen studio
+    en_sort: screen studio
+presets:
+- key: screen_studio
+  name: Screen Studio
+  company: screen_studio
+  category: tools
+  icon: film
+  color: '#000000'
+  url: https://www.screen.studio/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - ScreenStudio
+  plans:
+  - label: Monthly
+    price: 29.0
+    unit: month
+    display_name: Screen Studio Monthly
+  - label: Yearly
+    price: 108.0
+    unit: year
+    display_name: Screen Studio Yearly

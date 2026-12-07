@@ -1,0 +1,30 @@
+companies:
+  windscribe:
+    zh: Windscribe
+    en: Windscribe
+    zh_sort: windscribe
+    en_sort: windscribe
+presets:
+- key: windscribe
+  name: Windscribe Pro
+  company: windscribe
+  category: security
+  icon: lock
+  color: '#1F2229'
+  url: https://windscribe.com/upgrade
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Windscribe VPN
+  plans:
+  - label: Monthly
+    price: 9.0
+    unit: month
+    display_name: Windscribe Pro Monthly Plan
+  - label: Yearly
+    price: 69.0
+    unit: year
+    display_name: Windscribe Pro Yearly Plan

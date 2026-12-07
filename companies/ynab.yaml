@@ -1,0 +1,30 @@
+companies:
+  ynab:
+    zh: YNAB
+    en: YNAB
+    zh_sort: ynab
+    en_sort: ynab
+presets:
+- key: ynab
+  name: YNAB (You Need A Budget)
+  company: ynab
+  category: shopping
+  icon: credit_card
+  color: '#00353F'
+  url: https://www.ynab.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 109.0
+  supports_stacked_tiers: false
+  aliases:
+  - You Need A Budget
+  plans:
+  - label: Annual Plan
+    price: 109.0
+    unit: year
+    display_name: YNAB Annual Plan
+  - label: Monthly Plan
+    price: 14.99
+    unit: month
+    display_name: YNAB Monthly Plan

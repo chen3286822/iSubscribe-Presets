@@ -1,0 +1,26 @@
+companies:
+  masterclass:
+    zh: MasterClass
+    en: MasterClass
+    zh_sort: m
+    en_sort: masterclass
+presets:
+- key: masterclass
+  name: MasterClass
+  company: masterclass
+  category: music-reading
+  icon: book
+  color: '#111111'
+  url: https://www.masterclass.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 120.0
+  supports_stacked_tiers: false
+  aliases:
+  - MasterClass Membership
+  plans:
+  - label: Annual Standard
+    price: 120.0
+    unit: year
+    display_name: MasterClass Annual Membership

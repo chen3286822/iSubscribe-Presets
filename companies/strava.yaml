@@ -1,0 +1,31 @@
+companies:
+  strava:
+    zh: Strava
+    en: Strava
+    zh_sort: strava
+    en_sort: strava
+presets:
+- key: strava
+  name: Strava
+  company: strava
+  category: fitness
+  icon: fitness
+  color: '#FC4C02'
+  url: https://www.strava.com/subscribe
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.5
+  supports_stacked_tiers: false
+  aliases:
+  - Strava Subscription
+  - Strava 订阅
+  plans:
+  - label: Monthly
+    price: 12.5
+    unit: month
+    display_name: Strava Monthly
+  - label: Annual
+    price: 79.99
+    unit: year
+    display_name: Strava Annual

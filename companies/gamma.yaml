@@ -1,0 +1,31 @@
+companies:
+  gamma:
+    zh: Gamma
+    en: Gamma
+    zh_sort: gamma
+    en_sort: gamma
+presets:
+- key: gamma
+  name: Gamma App
+  company: gamma
+  category: ai
+  icon: sparkles
+  color: '#6D28D9'
+  url: https://gamma.app/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Gamma
+  - Gamma AI
+  plans:
+  - label: Plus Monthly
+    price: 10.0
+    unit: month
+    display_name: Gamma Plus Monthly
+  - label: Pro Monthly
+    price: 20.0
+    unit: month
+    display_name: Gamma Pro Monthly

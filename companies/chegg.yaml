@@ -1,0 +1,27 @@
+companies:
+  chegg:
+    zh: Chegg
+    en: Chegg
+    zh_sort: chegg
+    en_sort: chegg
+presets:
+- key: chegg_study
+  name: Chegg Study
+  company: chegg
+  category: music-reading
+  icon: doc
+  color: '#FF8F1C'
+  url: https://www.chegg.com/study
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.95
+  supports_stacked_tiers: false
+  aliases:
+  - Chegg
+  - Chegg Study
+  plans:
+  - label: Monthly
+    price: 19.95
+    unit: month
+    display_name: Chegg Study Monthly

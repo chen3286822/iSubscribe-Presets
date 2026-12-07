@@ -1,0 +1,35 @@
+companies:
+  memrise:
+    zh: Memrise
+    en: Memrise
+    zh_sort: memrise
+    en_sort: memrise
+presets:
+- key: memrise_pro
+  name: Memrise Pro
+  company: memrise
+  category: music-reading
+  icon: book
+  color: '#FF5722'
+  url: https://www.memrise.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Memrise
+  - Memrise Pro
+  plans:
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: Memrise Pro Monthly
+  - label: Annual
+    price: 89.99
+    unit: year
+    display_name: Memrise Pro Annual
+  - label: Lifetime
+    price: 199.99
+    unit: once
+    display_name: Memrise Pro Lifetime

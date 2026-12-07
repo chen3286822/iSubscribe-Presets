@@ -1,0 +1,34 @@
+companies:
+  koofr:
+    zh: Koofr
+    en: Koofr
+    zh_sort: koofr
+    en_sort: koofr
+presets:
+- key: koofr
+  name: Koofr Cloud Storage
+  company: koofr
+  category: cloud
+  icon: cloud
+  color: '#0B1D3A'
+  url: https://koofr.eu/pricing/
+  currency: EUR
+  unit: month
+  count: 1
+  price: 2.0
+  supports_stacked_tiers: false
+  aliases:
+  - koofr
+  plans:
+  - label: Briefcase 100 GB
+    price: 2.0
+    unit: month
+    display_name: Koofr Briefcase 100 GB
+  - label: Suitcase 1 TB
+    price: 10.0
+    unit: month
+    display_name: Koofr Suitcase 1 TB
+  - label: Crate 2.5 TB
+    price: 20.0
+    unit: month
+    display_name: Koofr Crate 2.5 TB

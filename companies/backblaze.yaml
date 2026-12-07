@@ -1,0 +1,50 @@
+companies:
+  backblaze:
+    zh: Backblaze
+    en: Backblaze
+    zh_sort: backblaze
+    en_sort: backblaze
+presets:
+- key: backblaze
+  name: Backblaze Computer Backup
+  company: backblaze
+  category: cloud
+  icon: cloud
+  color: '#E51B24'
+  url: https://www.backblaze.com/cloud-backup/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - backblaze
+  plans:
+  - label: Personal Backup
+    price: 99.0
+    unit: year
+    display_name: Backblaze Personal Backup
+  - label: Business Backup
+    price: 99.0
+    unit: year
+    display_name: Backblaze Business Backup
+- key: backblaze_b2
+  name: Backblaze B2 Cloud Storage
+  company: backblaze
+  category: cloud
+  icon: cloud
+  color: '#E31837'
+  url: https://www.backblaze.com/cloud-storage/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - backblaze b2
+  - b2 cloud storage
+  plans:
+  - label: Pay as You Go
+    price: 6.0
+    unit: month
+    display_name: Backblaze B2 Per TB

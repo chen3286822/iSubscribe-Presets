@@ -1,0 +1,31 @@
+companies:
+  snapchat:
+    zh: Snapchat
+    en: Snapchat
+    zh_sort: snapchat
+    en_sort: snapchat
+presets:
+- key: snapchat_plus
+  name: Snapchat+
+  company: snapchat
+  category: social
+  icon: sparkles
+  color: '#FFFC00'
+  url: https://www.snapchat.com/plus
+  currency: USD
+  unit: month
+  count: 1
+  price: 3.99
+  supports_stacked_tiers: false
+  aliases:
+  - Snapchat Plus
+  - 色拉布会员
+  plans:
+  - label: 连续包月
+    price: 3.99
+    unit: month
+    display_name: Snapchat+ 连续包月
+  - label: 年卡
+    price: 29.99
+    unit: year
+    display_name: Snapchat+ 年卡

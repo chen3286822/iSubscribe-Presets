@@ -1,0 +1,35 @@
+companies:
+  plex:
+    zh: Plex
+    en: Plex
+    zh_sort: plex
+    en_sort: plex
+presets:
+- key: plex_pass
+  name: Plex Pass
+  company: plex
+  category: entertainment
+  icon: film
+  color: '#E5A00D'
+  url: https://www.plex.tv/plex-pass/
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - plex pass
+  - plex
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Plex Pass Monthly
+  - label: Annual
+    price: 39.99
+    unit: year
+    display_name: Plex Pass Annual
+  - label: Lifetime
+    price: 119.99
+    unit: once
+    display_name: Plex Pass Lifetime

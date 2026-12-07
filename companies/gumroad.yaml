@@ -1,0 +1,25 @@
+companies:
+  gumroad:
+    zh: Gumroad
+    en: Gumroad
+    zh_sort: gumroad
+    en_sort: gumroad
+presets:
+- key: gumroad
+  name: Gumroad
+  company: gumroad
+  category: tools
+  icon: bag
+  color: '#FF90E8'
+  url: https://gumroad.com/
+  currency: USD
+  unit: once
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Free Tier
+    price: 0.0
+    unit: once
+    display_name: Gumroad 10% Fee Tier

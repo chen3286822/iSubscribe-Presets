@@ -1,0 +1,30 @@
+companies:
+  hubspot:
+    zh: HubSpot
+    en: HubSpot
+    zh_sort: h
+    en_sort: h
+presets:
+- key: hubspot_starter
+  name: HubSpot Starter
+  company: hubspot
+  category: tools
+  icon: bolt
+  color: '#FF7A59'
+  url: https://www.hubspot.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - HubSpot
+  plans:
+  - label: Starter
+    price: 15.0
+    unit: month
+    display_name: HubSpot Starter 订阅
+  - label: Professional
+    price: 890.0
+    unit: month
+    display_name: HubSpot Professional 订阅

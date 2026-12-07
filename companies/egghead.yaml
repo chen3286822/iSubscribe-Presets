@@ -1,0 +1,30 @@
+companies:
+  egghead:
+    zh: egghead.io
+    en: Egghead.io
+    zh_sort: egghead
+    en_sort: egghead
+presets:
+- key: egghead_io
+  name: Egghead.io
+  company: egghead
+  category: tools
+  icon: code
+  color: '#231F20'
+  url: https://egghead.io
+  currency: USD
+  unit: month
+  count: 1
+  price: 40.0
+  supports_stacked_tiers: false
+  aliases:
+  - Egghead
+  plans:
+  - label: 月付会员
+    price: 40.0
+    unit: month
+    display_name: Egghead.io 月付会员
+  - label: 年付会员
+    price: 400.0
+    unit: year
+    display_name: Egghead.io 年付会员

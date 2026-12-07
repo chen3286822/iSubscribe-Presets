@@ -1,0 +1,31 @@
+companies:
+  n8n:
+    zh: n8n
+    en: n8n
+    zh_sort: n8n
+    en_sort: n8n
+presets:
+- key: n8n_cloud
+  name: n8n Cloud
+  company: n8n
+  category: tools
+  icon: cloud
+  color: '#EA580C'
+  url: https://n8n.io/pricing/
+  currency: EUR
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - n8n
+  - n8n Cloud
+  plans:
+  - label: Starter
+    price: 20.0
+    unit: year
+    display_name: n8n Starter Annual
+  - label: Pro
+    price: 50.0
+    unit: year
+    display_name: n8n Pro Annual

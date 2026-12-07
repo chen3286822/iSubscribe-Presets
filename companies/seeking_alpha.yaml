@@ -1,0 +1,26 @@
+companies:
+  seeking_alpha:
+    zh: Seeking Alpha
+    en: Seeking Alpha
+    zh_sort: seeking_alpha
+    en_sort: seeking_alpha
+presets:
+- key: seeking_alpha_premium
+  name: Seeking Alpha Premium
+  company: seeking_alpha
+  category: tools
+  icon: credit_card
+  color: '#003366'
+  url: https://seekingalpha.com/subscriptions
+  currency: USD
+  unit: year
+  count: 1
+  price: 239.0
+  supports_stacked_tiers: false
+  aliases:
+  - Seeking Alpha
+  plans:
+  - label: Premium Annual
+    price: 239.0
+    unit: year
+    display_name: Seeking Alpha Premium Annual

@@ -1,0 +1,35 @@
+companies:
+  emby:
+    zh: Emby
+    en: Emby
+    zh_sort: emby
+    en_sort: emby
+presets:
+- key: emby_premiere
+  name: Emby Premiere
+  company: emby
+  category: entertainment
+  icon: film
+  color: '#52B54B'
+  url: https://emby.media/premiere.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - emby premiere
+  - emby
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Emby Premiere Monthly
+  - label: Annual
+    price: 54.0
+    unit: year
+    display_name: Emby Premiere Annual
+  - label: Lifetime
+    price: 119.0
+    unit: once
+    display_name: Emby Premiere Lifetime

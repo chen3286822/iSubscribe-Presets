@@ -1,0 +1,27 @@
+companies:
+  quickbooks:
+    zh: QuickBooks
+    en: QuickBooks
+    zh_sort: quickbooks
+    en_sort: quickbooks
+presets:
+- key: quickbooks_online
+  name: QuickBooks Online
+  company: quickbooks
+  category: tools
+  icon: credit_card
+  color: '#2CA01C'
+  url: https://quickbooks.intuit.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - QuickBooks
+  - QuickBooks Online
+  plans:
+  - label: Simple Start
+    price: 30.0
+    unit: month
+    display_name: QuickBooks Simple Start

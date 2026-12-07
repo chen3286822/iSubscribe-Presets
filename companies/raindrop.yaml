@@ -1,0 +1,31 @@
+companies:
+  raindrop:
+    zh: Raindrop.io
+    en: Raindrop.io
+    zh_sort: raindrop
+    en_sort: raindrop
+presets:
+- key: raindrop_io_pro
+  name: Raindrop.io Pro
+  company: raindrop
+  category: tools
+  icon: doc
+  color: '#3366CC'
+  url: https://raindrop.io/pro
+  currency: USD
+  unit: year
+  count: 1
+  price: 28.0
+  supports_stacked_tiers: false
+  aliases:
+  - Raindrop Pro
+  - Raindrop.io 会员
+  plans:
+  - label: 月卡
+    price: 3.0
+    unit: month
+    display_name: Raindrop.io Pro 月卡
+  - label: 年卡
+    price: 28.0
+    unit: year
+    display_name: Raindrop.io Pro 年卡

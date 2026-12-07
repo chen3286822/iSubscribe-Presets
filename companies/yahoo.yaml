@@ -1,0 +1,31 @@
+companies:
+  yahoo:
+    zh: 雅虎
+    en: Yahoo
+    zh_sort: yahu
+    en_sort: yahoo
+presets:
+- key: yahoo_finance_plus
+  name: Yahoo Finance Plus
+  company: yahoo
+  category: tools
+  icon: search
+  color: '#6001D2'
+  url: https://finance.yahoo.com/plus
+  currency: USD
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Yahoo Finance+
+  - Yahoo Finance Essential
+  plans:
+  - label: Monthly
+    price: 25.0
+    unit: month
+    display_name: Yahoo Finance Plus Monthly
+  - label: Annual
+    price: 250.0
+    unit: year
+    display_name: Yahoo Finance Plus Annual

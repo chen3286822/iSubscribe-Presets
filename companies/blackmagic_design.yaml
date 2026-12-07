@@ -1,0 +1,27 @@
+companies:
+  blackmagic_design:
+    zh: Blackmagic Design
+    en: Blackmagic Design
+    zh_sort: blackmagic design
+    en_sort: blackmagic design
+presets:
+- key: davinci_resolve_studio
+  name: DaVinci Resolve Studio
+  company: blackmagic_design
+  category: tools
+  icon: code
+  color: '#1A1A1A'
+  url: https://www.blackmagicdesign.com/products/davinciresolve
+  currency: USD
+  unit: once
+  count: 1
+  price: 295.0
+  supports_stacked_tiers: false
+  aliases:
+  - DaVinci Resolve Studio
+  - 达芬奇Studio
+  plans:
+  - label: Permanent License
+    price: 295.0
+    unit: once
+    display_name: DaVinci Resolve Studio Permanent License

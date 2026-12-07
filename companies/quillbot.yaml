@@ -1,0 +1,36 @@
+companies:
+  quillbot:
+    zh: QuillBot
+    en: QuillBot
+    zh_sort: quillbot
+    en_sort: quillbot
+presets:
+- key: quillbot
+  name: QuillBot Premium
+  company: quillbot
+  category: ai
+  icon: sparkles
+  color: '#28A745'
+  url: https://quillbot.com/premium
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.95
+  supports_stacked_tiers: false
+  aliases:
+  - quillbot
+  - quillbot premium
+  plans:
+  - label: 月卡
+    price: 19.95
+    unit: month
+    display_name: QuillBot Premium 月卡
+  - label: 半年卡
+    price: 79.95
+    unit: month
+    count: 6
+    display_name: QuillBot Premium 半年卡
+  - label: 年卡
+    price: 99.95
+    unit: year
+    display_name: QuillBot Premium 年卡

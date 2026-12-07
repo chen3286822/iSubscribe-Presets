@@ -1,0 +1,30 @@
+companies:
+  nebula:
+    zh: Nebula
+    en: Nebula
+    zh_sort: nebula
+    en_sort: nebula
+presets:
+- key: nebula
+  name: Nebula
+  company: nebula
+  category: entertainment
+  icon: play
+  color: '#2C2C2C'
+  url: https://nebula.tv
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - nebula tv
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Nebula Monthly
+  - label: Annual
+    price: 50.0
+    unit: year
+    display_name: Nebula Annual

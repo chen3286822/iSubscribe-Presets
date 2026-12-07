@@ -1,0 +1,53 @@
+companies:
+  obsidian:
+    zh: Obsidian
+    en: Obsidian
+    zh_sort: obsidian
+    en_sort: obsidian
+presets:
+- key: obsidian_sync
+  name: Obsidian Sync
+  company: obsidian
+  category: tools
+  icon: doc
+  color: '#7C3AED'
+  url: https://obsidian.md/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Obsidian Sync
+  plans:
+  - label: 月付
+    price: 5.0
+    unit: month
+    display_name: Obsidian Sync 月付
+  - label: 年付
+    price: 48.0
+    unit: year
+    display_name: Obsidian Sync 年付
+- key: obsidian_publish
+  name: Obsidian Publish
+  company: obsidian
+  category: tools
+  icon: globe
+  color: '#7C3AED'
+  url: https://obsidian.md/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Obsidian Publish
+  plans:
+  - label: 月付
+    price: 10.0
+    unit: month
+    display_name: Obsidian Publish 月付
+  - label: 年付
+    price: 96.0
+    unit: year
+    display_name: Obsidian Publish 年付

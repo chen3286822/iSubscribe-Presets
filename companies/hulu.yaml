@@ -1,0 +1,30 @@
+companies:
+  hulu:
+    zh: Hulu
+    en: Hulu
+    zh_sort: hulu
+    en_sort: hulu
+presets:
+- key: hulu
+  name: Hulu
+  company: hulu
+  category: entertainment
+  icon: tv
+  color: '#1CE783'
+  url: https://www.hulu.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - hulu
+  plans:
+  - label: Hulu (With Ads)
+    price: 12.99
+    unit: month
+    display_name: Hulu (With Ads)
+  - label: Hulu (With Ads) + Live TV
+    price: 99.99
+    unit: month
+    display_name: Hulu (With Ads) + Live TV

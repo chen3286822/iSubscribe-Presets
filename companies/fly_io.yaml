@@ -1,0 +1,31 @@
+companies:
+  fly_io:
+    zh: Fly.io
+    en: Fly.io
+    zh_sort: flyio
+    en_sort: fly_io
+presets:
+- key: fly_io
+  name: Fly.io
+  company: fly_io
+  category: cloud
+  icon: cloud
+  color: '#241855'
+  url: https://fly.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Fly.io
+  - Fly Machines
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Fly.io Free
+  - label: Pay As You Go
+    price: 0.0
+    unit: month
+    display_name: Fly.io Pay As You Go

@@ -1,0 +1,39 @@
+companies:
+  filen:
+    zh: Filen
+    en: Filen
+    zh_sort: filen
+    en_sort: filen
+presets:
+- key: filen
+  name: Filen Cloud Storage
+  company: filen
+  category: cloud
+  icon: cloud
+  color: '#2563EB'
+  url: https://filen.io/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 1.99
+  supports_stacked_tiers: false
+  aliases:
+  - filen
+  - filen.io
+  plans:
+  - label: Pro I (200 GiB)
+    price: 1.99
+    unit: month
+    display_name: Filen Pro I 200 GiB
+  - label: Pro II (500 GiB)
+    price: 3.99
+    unit: month
+    display_name: Filen Pro II 500 GiB
+  - label: Pro III (2 TiB)
+    price: 8.99
+    unit: month
+    display_name: Filen Pro III 2 TiB
+  - label: Pro X (10 TiB)
+    price: 39.99
+    unit: month
+    display_name: Filen Pro X 10 TiB

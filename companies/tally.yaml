@@ -1,0 +1,31 @@
+companies:
+  tally:
+    zh: Tally
+    en: Tally
+    zh_sort: tally
+    en_sort: tally
+presets:
+- key: tally_pro
+  name: Tally Pro
+  company: tally
+  category: tools
+  icon: doc
+  color: '#111111'
+  url: https://tally.so/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 24.0
+  supports_stacked_tiers: false
+  aliases:
+  - Tally Forms
+  - Tally Pro
+  plans:
+  - label: Pro
+    price: 24.0
+    unit: month
+    display_name: Tally Pro
+  - label: Business
+    price: 74.0
+    unit: month
+    display_name: Tally Business

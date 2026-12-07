@@ -1,0 +1,35 @@
+companies:
+  discord:
+    zh: Discord
+    en: Discord
+    zh_sort: discord
+    en_sort: discord
+presets:
+- key: discord_nitro
+  name: Discord Nitro
+  company: discord
+  category: social
+  icon: social
+  color: '#5865F2'
+  url: https://discord.com/nitro
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Nitro
+  - Discord Nitro Basic
+  plans:
+  - label: Nitro Basic
+    price: 2.99
+    unit: month
+    display_name: Discord Nitro Basic
+  - label: Nitro
+    price: 9.99
+    unit: month
+    display_name: Discord Nitro
+  - label: Nitro Annual
+    price: 99.99
+    unit: year
+    display_name: Discord Nitro Annual

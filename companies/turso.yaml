@@ -1,0 +1,39 @@
+companies:
+  turso:
+    zh: Turso
+    en: Turso
+    zh_sort: turso
+    en_sort: turso
+presets:
+- key: turso
+  name: Turso Database
+  company: turso
+  category: cloud
+  icon: server
+  color: '#4FF8D2'
+  url: https://turso.tech/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - turso
+  - turso database
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Turso Free Plan
+  - label: Developer
+    price: 4.99
+    unit: month
+    display_name: Turso Developer Plan
+  - label: Scaler
+    price: 24.92
+    unit: month
+    display_name: Turso Scaler Plan
+  - label: Pro
+    price: 416.58
+    unit: month
+    display_name: Turso Pro Plan

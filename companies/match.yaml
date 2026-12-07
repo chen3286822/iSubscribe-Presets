@@ -1,0 +1,34 @@
+companies:
+  match:
+    zh: Match
+    en: Match
+    zh_sort: match
+    en_sort: match
+presets:
+- key: match_subscription
+  name: Match
+  company: match
+  category: social
+  icon: social
+  color: '#F96302'
+  url: https://www.match.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 41.99
+  supports_stacked_tiers: false
+  aliases:
+  - Match.com
+  plans:
+  - label: 1 Month
+    price: 41.99
+    unit: month
+    display_name: Match 1 Month
+  - label: 3 Months
+    price: 23.99
+    unit: month
+    display_name: Match 3 Months
+  - label: 6 Months
+    price: 19.99
+    unit: month
+    display_name: Match 6 Months

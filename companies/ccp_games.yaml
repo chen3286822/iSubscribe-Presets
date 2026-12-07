@@ -1,0 +1,36 @@
+companies:
+  ccp_games:
+    zh: CCP Games
+    en: CCP Games
+    zh_sort: ccp games
+    en_sort: ccp games
+presets:
+- key: eve_online_omega
+  name: EVE Online Omega
+  company: ccp_games
+  category: gaming
+  icon: game
+  color: '#222222'
+  url: https://www.eveonline.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.95
+  supports_stacked_tiers: false
+  aliases:
+  - eve online
+  - eve omega
+  plans:
+  - label: 1 Month
+    price: 19.95
+    unit: month
+    display_name: EVE Online Omega 1 Month
+  - label: 3 Months
+    price: 53.85
+    unit: month
+    count: 3
+    display_name: EVE Online Omega 3 Months
+  - label: 12 Months
+    price: 149.4
+    unit: year
+    display_name: EVE Online Omega 12 Months

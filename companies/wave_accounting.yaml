@@ -1,0 +1,31 @@
+companies:
+  wave_accounting:
+    zh: Wave
+    en: Wave
+    zh_sort: wave
+    en_sort: wave
+presets:
+- key: wave_accounting
+  name: Wave Accounting
+  company: wave_accounting
+  category: tools
+  icon: credit_card
+  color: '#1B2A4A'
+  url: https://www.waveapps.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.0
+  supports_stacked_tiers: false
+  aliases:
+  - Wave
+  - Wave Apps
+  plans:
+  - label: Starter
+    price: 0.0
+    unit: month
+    display_name: Wave Starter
+  - label: Pro
+    price: 16.0
+    unit: month
+    display_name: Wave Pro

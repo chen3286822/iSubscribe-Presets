@@ -1,0 +1,31 @@
+companies:
+  retool:
+    zh: Retool
+    en: Retool
+    zh_sort: retool
+    en_sort: retool
+presets:
+- key: retool
+  name: Retool
+  company: retool
+  category: tools
+  icon: code
+  color: '#F97316'
+  url: https://retool.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Retool Team
+  - Retool Cloud
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Retool Free
+  - label: Team
+    price: 10.0
+    unit: month
+    display_name: Retool Team

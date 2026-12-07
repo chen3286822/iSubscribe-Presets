@@ -1,0 +1,54 @@
+companies:
+  atlassian:
+    zh: Atlassian
+    en: Atlassian
+    zh_sort: atlassian
+    en_sort: atlassian
+presets:
+- key: jira
+  name: Jira
+  company: atlassian
+  category: tools
+  icon: code
+  color: '#0052CC'
+  url: https://www.atlassian.com/software/jira/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Jira Software
+  - Jira Work Management
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Jira Free
+  - label: Standard
+    price: 8.48
+    unit: month
+    display_name: Jira Standard
+- key: confluence
+  name: Confluence
+  company: atlassian
+  category: tools
+  icon: doc
+  color: '#0052CC'
+  url: https://www.atlassian.com/software/confluence/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Atlassian Confluence
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Confluence Free
+  - label: Standard
+    price: 5.78
+    unit: month
+    display_name: Confluence Standard

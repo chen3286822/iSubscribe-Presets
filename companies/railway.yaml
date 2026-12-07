@@ -1,0 +1,31 @@
+companies:
+  railway:
+    zh: Railway
+    en: Railway
+    zh_sort: railway
+    en_sort: railway
+presets:
+- key: railway
+  name: Railway
+  company: railway
+  category: cloud
+  icon: bolt
+  color: '#0B0B0B'
+  url: https://railway.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Railway Hobby
+  - Railway Pro
+  plans:
+  - label: Hobby
+    price: 5.0
+    unit: month
+    display_name: Railway Hobby
+  - label: Pro
+    price: 20.0
+    unit: month
+    display_name: Railway Pro

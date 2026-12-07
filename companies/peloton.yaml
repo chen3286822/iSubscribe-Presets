@@ -1,0 +1,26 @@
+companies:
+  peloton:
+    zh: Peloton
+    en: Peloton
+    zh_sort: peloton
+    en_sort: peloton
+presets:
+- key: peloton_all_access
+  name: Peloton All-Access
+  company: peloton
+  category: fitness
+  icon: fitness
+  color: '#DF1C2F'
+  url: https://www.onepeloton.com/membership
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Peloton All-Access Membership
+  plans:
+  - label: Monthly
+    price: 49.99
+    unit: month
+    display_name: Peloton All-Access Monthly

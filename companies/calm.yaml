@@ -1,0 +1,26 @@
+companies:
+  calm:
+    zh: Calm
+    en: Calm
+    zh_sort: calm
+    en_sort: calm
+presets:
+- key: calm
+  name: Calm
+  company: calm
+  category: fitness
+  icon: sparkles
+  color: '#004851'
+  url: https://www.calm.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 69.99
+  supports_stacked_tiers: false
+  aliases:
+  - Calm Premium
+  plans:
+  - label: Annual
+    price: 69.99
+    unit: year
+    display_name: Calm Annual

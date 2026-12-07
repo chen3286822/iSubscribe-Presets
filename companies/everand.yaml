@@ -1,0 +1,27 @@
+companies:
+  everand:
+    zh: Everand
+    en: Everand
+    zh_sort: everand
+    en_sort: everand
+presets:
+- key: everand
+  name: Everand
+  company: everand
+  category: music-reading
+  icon: book
+  color: '#232B32'
+  url: https://www.everand.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - Scribd
+  - Everand
+  plans:
+  - label: Monthly
+    price: 11.99
+    unit: month
+    display_name: Everand Monthly Subscription

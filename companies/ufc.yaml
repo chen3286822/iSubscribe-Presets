@@ -1,0 +1,31 @@
+companies:
+  ufc:
+    zh: UFC
+    en: UFC
+    zh_sort: ufc
+    en_sort: ufc
+presets:
+- key: ufc_fight_pass
+  name: UFC Fight Pass
+  company: ufc
+  category: entertainment
+  icon: play
+  color: '#D20A0A'
+  url: https://www.ufc.com/fightpass
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - UFC Fight Pass
+  - UFC TV
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: UFC Fight Pass Monthly
+  - label: Annual
+    price: 95.99
+    unit: year
+    display_name: UFC Fight Pass Annual

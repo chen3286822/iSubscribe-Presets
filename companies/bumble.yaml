@@ -1,0 +1,38 @@
+companies:
+  bumble:
+    zh: Bumble
+    en: Bumble
+    zh_sort: bumble
+    en_sort: bumble
+presets:
+- key: bumble_premium
+  name: Bumble Premium
+  company: bumble
+  category: social
+  icon: social
+  color: '#FFC629'
+  url: https://bumble.com
+  currency: USD
+  unit: week
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Bumble Premium
+  plans:
+  - label: 1 Week
+    price: 19.99
+    unit: week
+    display_name: Bumble Premium 1 Week
+  - label: 1 Month
+    price: 39.99
+    unit: month
+    display_name: Bumble Premium 1 Month
+  - label: 3 Months
+    price: 79.99
+    unit: month
+    display_name: Bumble Premium 3 Months
+  - label: Lifetime
+    price: 229.99
+    unit: once
+    display_name: Bumble Premium Lifetime

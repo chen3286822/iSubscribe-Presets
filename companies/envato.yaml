@@ -1,0 +1,30 @@
+companies:
+  envato:
+    zh: Envato
+    en: Envato
+    zh_sort: envato
+    en_sort: envato
+presets:
+- key: envato_elements
+  name: Envato Elements
+  company: envato
+  category: tools
+  icon: apps
+  color: '#81B441'
+  url: https://elements.envato.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - Envato Elements
+  plans:
+  - label: Monthly
+    price: 39.0
+    unit: month
+    display_name: Envato Elements Monthly
+  - label: Annual
+    price: 198.0
+    unit: year
+    display_name: Envato Elements Annual

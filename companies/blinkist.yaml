@@ -1,0 +1,30 @@
+companies:
+  blinkist:
+    zh: Blinkist
+    en: Blinkist
+    zh_sort: blinkist
+    en_sort: blinkist
+presets:
+- key: blinkist
+  name: Blinkist
+  company: blinkist
+  category: music-reading
+  icon: book
+  color: '#20B2AA'
+  url: https://www.blinkist.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.99
+  supports_stacked_tiers: false
+  aliases:
+  - Blinkist Premium
+  plans:
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: Blinkist Annual Subscription
+  - label: Monthly
+    price: 15.99
+    unit: month
+    display_name: Blinkist Monthly Subscription

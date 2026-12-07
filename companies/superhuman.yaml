@@ -1,0 +1,26 @@
+companies:
+  superhuman:
+    zh: Superhuman
+    en: Superhuman
+    zh_sort: superhuman
+    en_sort: superhuman
+presets:
+- key: superhuman
+  name: Superhuman
+  company: superhuman
+  category: tools
+  icon: bolt
+  color: '#6236FF'
+  url: https://superhuman.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - Superhuman Mail
+  plans:
+  - label: Pro
+    price: 30.0
+    unit: month
+    display_name: Superhuman Pro

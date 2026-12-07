@@ -1,0 +1,30 @@
+companies:
+  amplitude:
+    zh: Amplitude
+    en: Amplitude
+    zh_sort: amplitude
+    en_sort: amplitude
+presets:
+- key: amplitude
+  name: Amplitude
+  company: amplitude
+  category: tools
+  icon: search
+  color: '#0066FF'
+  url: https://amplitude.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - amplitude
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Amplitude Free
+  - label: Plus
+    price: 49.0
+    unit: month
+    display_name: Amplitude Plus

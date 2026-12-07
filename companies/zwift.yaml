@@ -1,0 +1,26 @@
+companies:
+  zwift:
+    zh: Zwift
+    en: Zwift
+    zh_sort: zwift
+    en_sort: zwift
+presets:
+- key: zwift
+  name: Zwift
+  company: zwift
+  category: fitness
+  icon: fitness
+  color: '#FF6600'
+  url: https://www.zwift.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Zwift Membership
+  plans:
+  - label: Monthly
+    price: 19.99
+    unit: month
+    display_name: Zwift Monthly

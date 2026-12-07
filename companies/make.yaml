@@ -1,0 +1,31 @@
+companies:
+  make:
+    zh: Make
+    en: Make
+    zh_sort: make
+    en_sort: make
+presets:
+- key: make
+  name: Make
+  company: make
+  category: tools
+  icon: bolt
+  color: '#6B46C1'
+  url: https://www.make.com/en/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Make
+  - Integromat
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Make Free
+  - label: Core
+    price: 9.0
+    unit: month
+    display_name: Make Core

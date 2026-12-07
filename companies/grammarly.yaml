@@ -1,0 +1,31 @@
+companies:
+  grammarly:
+    zh: Grammarly
+    en: Grammarly
+    zh_sort: grammarly
+    en_sort: grammarly
+presets:
+- key: grammarly
+  name: Grammarly
+  company: grammarly
+  category: ai
+  icon: sparkles
+  color: '#15C39A'
+  url: https://www.grammarly.com/plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.0
+  supports_stacked_tiers: false
+  aliases:
+  - Grammarly Pro
+  - Grammarly Premium
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Grammarly 免费版
+  - label: Pro
+    price: 12.0
+    unit: month
+    display_name: Grammarly Pro 订阅

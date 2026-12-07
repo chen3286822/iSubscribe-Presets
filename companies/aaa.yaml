@@ -1,0 +1,34 @@
+companies:
+  aaa:
+    zh: 美国汽车协会
+    en: AAA
+    zh_sort: meiguoqichexiehui
+    en_sort: aaa
+presets:
+- key: aaa_membership
+  name: AAA Membership
+  company: aaa
+  category: tools
+  icon: credit_card
+  color: '#003366'
+  url: https://www.aaa.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 75.0
+  supports_stacked_tiers: false
+  aliases:
+  - AAA Membership
+  plans:
+  - label: Classic
+    price: 75.0
+    unit: year
+    display_name: AAA Classic Membership
+  - label: Plus
+    price: 110.0
+    unit: year
+    display_name: AAA Plus Membership
+  - label: Premier
+    price: 135.0
+    unit: year
+    display_name: AAA Premier Membership

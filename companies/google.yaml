@@ -80,3 +80,180 @@ presets:
   - label: 学生版
     price: 7.99
     display_name: YouTube Premium 学生版
+- key: google_colab_pro
+  name: Google Colab Pro
+  company: google
+  category: ai
+  icon: code
+  color: '#F8AB1C'
+  url: https://colab.research.google.com/signup
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Google Colab Pro
+  - Colab Pro
+  plans:
+  - label: Pro
+    price: 9.99
+    unit: month
+    display_name: Google Colab Pro
+- key: google_workspace
+  name: Google Workspace
+  company: google
+  category: cloud
+  icon: cloud
+  color: '#4285F4'
+  url: https://workspace.google.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.0
+  supports_stacked_tiers: false
+  aliases:
+  - Google Workspace
+  - G Suite
+  plans:
+  - label: 新手版
+    price: 7.0
+    unit: month
+    display_name: Google Workspace 新手版
+  - label: 标准版
+    price: 14.0
+    unit: month
+    display_name: Google Workspace 标准版
+  - label: Plus 版
+    price: 22.0
+    unit: month
+    display_name: Google Workspace Plus 版
+- key: youtube_tv
+  name: YouTube TV
+  company: google
+  category: entertainment
+  icon: tv
+  color: '#FF0000'
+  url: https://tv.youtube.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 72.99
+  supports_stacked_tiers: false
+  aliases:
+  - YouTube TV Base Plan
+  plans:
+  - label: Base Plan
+    price: 72.99
+    unit: month
+    display_name: YouTube TV Base Plan
+- key: youtube_music
+  name: YouTube Music
+  company: google
+  category: music-reading
+  icon: music
+  color: '#FF0000'
+  url: https://music.youtube.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - yt music
+  plans:
+  - label: Individual
+    price: 10.99
+    unit: month
+    display_name: YouTube Music Individual
+  - label: Family
+    price: 16.99
+    unit: month
+    display_name: YouTube Music Family
+- key: google_fi
+  name: Google Fi
+  company: google
+  category: telecom
+  icon: phone
+  color: '#4285F4'
+  url: https://fi.google.com/about/plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Google Fi Wireless
+  plans:
+  - label: Flexible
+    price: 20.0
+    unit: month
+    display_name: Google Fi Flexible
+  - label: Unlimited Essentials
+    price: 50.0
+    unit: month
+    display_name: Google Fi Unlimited Essentials
+  - label: Unlimited Standard
+    price: 60.0
+    unit: month
+    display_name: Google Fi Unlimited Standard
+  - label: Unlimited Premium
+    price: 65.0
+    unit: month
+    display_name: Google Fi Unlimited Premium
+- key: google_nest_aware
+  name: Google Nest Aware
+  company: google
+  category: security
+  icon: credit_card
+  color: '#4285F4'
+  url: https://store.google.com/product/nest_aware
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.0
+  supports_stacked_tiers: false
+  aliases:
+  - nest aware
+  - google nest aware
+  plans:
+  - label: Nest Aware
+    price: 8.0
+    unit: month
+    display_name: Google Nest Aware 月卡
+  - label: Nest Aware Annual
+    price: 80.0
+    unit: year
+    display_name: Google Nest Aware 年卡
+  - label: Nest Aware Plus
+    price: 15.0
+    unit: month
+    display_name: Google Nest Aware Plus 月卡
+  - label: Nest Aware Plus Annual
+    price: 150.0
+    unit: year
+    display_name: Google Nest Aware Plus 年卡
+- key: fitbit_premium
+  name: Fitbit Premium
+  company: google
+  category: fitness
+  icon: fitness
+  color: '#00B0B9'
+  url: https://www.fitbit.com/global/us/products/services/premium
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Fitbit
+  - Fitbit Coach
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Fitbit Premium Monthly
+  - label: Annual
+    price: 79.99
+    unit: year
+    display_name: Fitbit Premium Annual

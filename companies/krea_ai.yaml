@@ -1,0 +1,38 @@
+companies:
+  krea_ai:
+    zh: Krea AI
+    en: Krea AI
+    zh_sort: krea
+    en_sort: krea ai
+presets:
+- key: krea_ai
+  name: Krea AI
+  company: krea_ai
+  category: ai
+  icon: sparkles
+  color: '#7C3AED'
+  url: https://www.krea.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Krea
+  plans:
+  - label: Monthly Basic
+    price: 10.0
+    unit: month
+    display_name: Krea AI Basic Monthly
+  - label: Annual Basic
+    price: 96.0
+    unit: year
+    display_name: Krea AI Basic Annual
+  - label: Monthly Pro
+    price: 30.0
+    unit: month
+    display_name: Krea AI Pro Monthly
+  - label: Annual Pro
+    price: 288.0
+    unit: year
+    display_name: Krea AI Pro Annual

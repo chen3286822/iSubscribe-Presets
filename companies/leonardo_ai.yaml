@@ -1,0 +1,30 @@
+companies:
+  leonardo_ai:
+    zh: Leonardo.ai
+    en: Leonardo.ai
+    zh_sort: leonardo
+    en_sort: leonardo_ai
+presets:
+- key: leonardo_ai
+  name: Leonardo.ai
+  company: leonardo_ai
+  category: ai
+  icon: sparkles
+  color: '#7C3AED'
+  url: https://leonardo.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.0
+  supports_stacked_tiers: false
+  aliases:
+  - Leonardo AI
+  plans:
+  - label: Apprentice Monthly
+    price: 12.0
+    unit: month
+    display_name: Leonardo.ai Apprentice Monthly
+  - label: Artisan Monthly
+    price: 30.0
+    unit: month
+    display_name: Leonardo.ai Artisan Monthly

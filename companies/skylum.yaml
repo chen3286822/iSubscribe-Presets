@@ -1,0 +1,30 @@
+companies:
+  skylum:
+    zh: Skylum
+    en: Skylum
+    zh_sort: skylum
+    en_sort: skylum
+presets:
+- key: luminar_neo
+  name: Luminar Neo
+  company: skylum
+  category: tools
+  icon: palette
+  color: '#00AEEF'
+  url: https://skylum.com/luminar
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Luminar
+  plans:
+  - label: 年卡订阅
+    price: 99.0
+    unit: year
+    display_name: Luminar Neo 年卡
+  - label: 永久买断
+    price: 149.0
+    unit: once
+    display_name: Luminar Neo 永久买断

@@ -1,0 +1,26 @@
+companies:
+  hazel:
+    zh: Hazel
+    en: Hazel
+    zh_sort: hazel
+    en_sort: hazel
+presets:
+- key: hazel
+  name: Hazel
+  company: hazel
+  category: tools
+  icon: code
+  color: '#4A90E2'
+  url: https://www.noodlesoft.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 42.0
+  supports_stacked_tiers: false
+  aliases:
+  - Hazel Mac
+  plans:
+  - label: Single License
+    price: 42.0
+    unit: once
+    display_name: Hazel Single License

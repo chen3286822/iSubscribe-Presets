@@ -1,0 +1,35 @@
+companies:
+  firecore:
+    zh: Firecore
+    en: Firecore
+    zh_sort: firecore
+    en_sort: firecore
+presets:
+- key: infuse_pro
+  name: Infuse Pro
+  company: firecore
+  category: entertainment
+  icon: play
+  color: '#1C2128'
+  url: https://firecore.com/infuse
+  currency: USD
+  unit: year
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Infuse
+  - Infuse Pro
+  plans:
+  - label: 月卡
+    price: 0.99
+    unit: month
+    display_name: Infuse Pro 月卡
+  - label: 年卡
+    price: 9.99
+    unit: year
+    display_name: Infuse Pro 年卡
+  - label: 终身买断
+    price: 79.99
+    unit: once
+    display_name: Infuse Pro 终身买断

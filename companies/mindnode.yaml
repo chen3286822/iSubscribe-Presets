@@ -1,0 +1,26 @@
+companies:
+  mindnode:
+    zh: MindNode
+    en: MindNode
+    zh_sort: mindnode
+    en_sort: mindnode
+presets:
+- key: mindnode
+  name: MindNode
+  company: mindnode
+  category: tools
+  icon: doc
+  color: '#1A73E8'
+  url: https://mindnode.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - MindNode Plus
+  plans:
+  - label: 年卡
+    price: 29.99
+    unit: year
+    display_name: MindNode Plus 年卡

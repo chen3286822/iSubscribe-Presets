@@ -1,0 +1,30 @@
+companies:
+  darkroom:
+    zh: Darkroom
+    en: Darkroom
+    zh_sort: darkroom
+    en_sort: darkroom
+presets:
+- key: darkroom_plus
+  name: Darkroom+
+  company: darkroom
+  category: tools
+  icon: palette
+  color: '#1C1C1E'
+  url: https://darkroom.co
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Darkroom Plus
+  plans:
+  - label: 月卡
+    price: 6.99
+    unit: month
+    display_name: Darkroom+ 月卡
+  - label: 年卡
+    price: 49.99
+    unit: year
+    display_name: Darkroom+ 年卡

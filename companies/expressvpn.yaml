@@ -1,0 +1,38 @@
+companies:
+  expressvpn:
+    zh: ExpressVPN
+    en: ExpressVPN
+    zh_sort: expressvpn
+    en_sort: expressvpn
+presets:
+- key: expressvpn
+  name: ExpressVPN
+  company: expressvpn
+  category: security
+  icon: lock
+  color: '#00205B'
+  url: https://www.expressvpn.com/order
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.99
+  supports_stacked_tiers: false
+  aliases:
+  - Express VPN
+  plans:
+  - label: Basic 2-Year
+    price: 83.72
+    unit: year
+    display_name: ExpressVPN Basic 2-Year Plan
+  - label: Advanced 2-Year
+    price: 125.72
+    unit: year
+    display_name: ExpressVPN Advanced 2-Year Plan
+  - label: Express Pro 2-Year
+    price: 209.72
+    unit: year
+    display_name: ExpressVPN Express Pro 2-Year Plan
+  - label: VIP 2-Year
+    price: 237.72
+    unit: year
+    display_name: ExpressVPN VIP 2-Year Plan

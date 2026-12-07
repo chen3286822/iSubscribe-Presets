@@ -1,0 +1,27 @@
+companies:
+  eight_sleep:
+    zh: Eight Sleep
+    en: Eight Sleep
+    zh_sort: eight_sleep
+    en_sort: eight_sleep
+presets:
+- key: eight_sleep_autopilot
+  name: Eight Sleep Autopilot
+  company: eight_sleep
+  category: fitness
+  icon: fitness
+  color: '#111111'
+  url: https://www.eightsleep.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Autopilot
+  - Eight Sleep Membership
+  plans:
+  - label: 月付
+    price: 15.0
+    unit: month
+    display_name: Eight Sleep Autopilot 月卡

@@ -26,3 +26,32 @@ presets:
   - label: Pro+
     price: 39.0
     display_name: GitHub Copilot Pro+
+- key: github_pro
+  name: GitHub Pro
+  company: github
+  category: tools
+  icon: code
+  color: '#24292E'
+  url: https://github.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - GitHub
+  - GitHub Free
+  - GitHub Pro
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: GitHub Free
+  - label: Team
+    price: 4.0
+    unit: month
+    display_name: GitHub Team
+  - label: Enterprise
+    price: 21.0
+    unit: month
+    display_name: GitHub Enterprise

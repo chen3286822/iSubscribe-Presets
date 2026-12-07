@@ -1,0 +1,30 @@
+companies:
+  stratechery:
+    zh: Stratechery
+    en: Stratechery
+    zh_sort: stratechery
+    en_sort: stratechery
+presets:
+- key: stratechery_plus
+  name: Stratechery Plus
+  company: stratechery
+  category: music-reading
+  icon: doc
+  color: '#1D365D'
+  url: https://stratechery.com/membership/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Stratechery
+  plans:
+  - label: Monthly
+    price: 15.0
+    unit: month
+    display_name: Stratechery Plus Monthly
+  - label: Annual
+    price: 150.0
+    unit: year
+    display_name: Stratechery Plus Annual

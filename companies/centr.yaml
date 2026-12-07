@@ -1,0 +1,36 @@
+companies:
+  centr:
+    zh: Centr
+    en: Centr
+    zh_sort: centr
+    en_sort: centr
+presets:
+- key: centr_by_chris_hemsworth
+  name: Centr by Chris Hemsworth
+  company: centr
+  category: fitness
+  icon: fitness
+  color: '#111111'
+  url: https://centr.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Centr
+  - Chris Hemsworth Fitness
+  plans:
+  - label: Monthly
+    price: 10.0
+    unit: month
+    display_name: Centr Monthly Subscription
+  - label: 3-Month
+    price: 25.0
+    unit: month
+    count: 3
+    display_name: Centr 3-Month Subscription
+  - label: Annual
+    price: 120.0
+    unit: year
+    display_name: Centr Annual Subscription

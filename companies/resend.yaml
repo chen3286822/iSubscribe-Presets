@@ -1,0 +1,34 @@
+companies:
+  resend:
+    zh: Resend
+    en: Resend
+    zh_sort: resend
+    en_sort: resend
+presets:
+- key: resend
+  name: Resend
+  company: resend
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://resend.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Resend Email
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Resend Free
+  - label: Pro
+    price: 20.0
+    unit: month
+    display_name: Resend Pro
+  - label: Scale
+    price: 100.0
+    unit: month
+    display_name: Resend Scale

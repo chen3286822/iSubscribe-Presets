@@ -1,0 +1,30 @@
+companies:
+  tidal:
+    zh: Tidal
+    en: Tidal
+    zh_sort: t
+    en_sort: t
+presets:
+- key: tidal
+  name: Tidal
+  company: tidal
+  category: music-reading
+  icon: music
+  color: '#000000'
+  url: https://tidal.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - tidal hi-fi
+  plans:
+  - label: Individual
+    price: 10.99
+    unit: month
+    display_name: Tidal Individual
+  - label: Family
+    price: 16.99
+    unit: month
+    display_name: Tidal Family

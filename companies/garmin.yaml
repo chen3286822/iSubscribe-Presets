@@ -1,0 +1,54 @@
+companies:
+  garmin:
+    zh: 佳明
+    en: Garmin
+    zh_sort: jiaming
+    en_sort: garmin
+presets:
+- key: garmin_inreach
+  name: Garmin inReach
+  company: garmin
+  category: network
+  icon: globe
+  color: '#000000'
+  url: https://www.garmin.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.95
+  supports_stacked_tiers: false
+  aliases:
+  - garmin inreach
+  - inreach subscription
+  plans:
+  - label: Safety Plan
+    price: 14.95
+    unit: month
+    display_name: Garmin inReach Safety 计划月卡
+  - label: Recreation Plan
+    price: 34.95
+    unit: month
+    display_name: Garmin inReach Recreation 计划月卡
+  - label: Expedition Plan
+    price: 64.95
+    unit: month
+    display_name: Garmin inReach Expedition 计划月卡
+- key: garmin_connect_plus
+  name: Garmin Connect+
+  company: garmin
+  category: fitness
+  icon: fitness
+  color: '#007CC3'
+  url: https://www.garmin.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Garmin Connect Plus
+  plans:
+  - label: Annual
+    price: 49.99
+    unit: year
+    display_name: Garmin Connect+ Annual

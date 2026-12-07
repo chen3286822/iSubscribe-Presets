@@ -1,0 +1,30 @@
+companies:
+  orbstack:
+    zh: OrbStack
+    en: OrbStack
+    zh_sort: orbstack
+    en_sort: orbstack
+presets:
+- key: orbstack_pro
+  name: OrbStack Pro
+  company: orbstack
+  category: tools
+  icon: bolt
+  color: '#4A90E2'
+  url: https://orbstack.dev/
+  currency: USD
+  unit: year
+  count: 1
+  price: 96.0
+  supports_stacked_tiers: false
+  aliases:
+  - orbstack
+  plans:
+  - label: Monthly
+    price: 9.0
+    unit: month
+    display_name: OrbStack Pro Monthly
+  - label: Annual
+    price: 96.0
+    unit: year
+    display_name: OrbStack Pro Annual

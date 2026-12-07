@@ -1,0 +1,31 @@
+companies:
+  mullvad:
+    zh: Mullvad
+    en: Mullvad
+    zh_sort: mullvad
+    en_sort: mullvad
+presets:
+- key: mullvad_vpn
+  name: Mullvad VPN
+  company: mullvad
+  category: security
+  icon: credit_card
+  color: '#0062FF'
+  url: https://mullvad.net/en/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Mullvad
+  - Mullvad VPN
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Mullvad VPN Monthly
+  - label: 1-Year
+    price: 60.0
+    unit: year
+    display_name: Mullvad VPN 1-Year

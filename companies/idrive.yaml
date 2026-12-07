@@ -1,0 +1,34 @@
+companies:
+  idrive:
+    zh: IDrive
+    en: IDrive
+    zh_sort: idrive
+    en_sort: idrive
+presets:
+- key: idrive
+  name: IDrive Personal
+  company: idrive
+  category: cloud
+  icon: cloud
+  color: '#0066CC'
+  url: https://www.idrive.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - idrive
+  plans:
+  - label: 5 TB
+    price: 11.99
+    unit: month
+    display_name: IDrive Personal 5 TB
+  - label: 10 TB
+    price: 17.99
+    unit: month
+    display_name: IDrive Personal 10 TB
+  - label: 20 TB
+    price: 29.99
+    unit: month
+    display_name: IDrive Personal 20 TB

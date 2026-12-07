@@ -1,0 +1,35 @@
+companies:
+  sling_tv:
+    zh: Sling TV
+    en: Sling TV
+    zh_sort: s
+    en_sort: sling tv
+presets:
+- key: sling_tv
+  name: Sling TV
+  company: sling_tv
+  category: entertainment
+  icon: tv
+  color: '#EB6E00'
+  url: https://www.sling.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 40.0
+  supports_stacked_tiers: false
+  aliases:
+  - Sling
+  - SlingTV
+  plans:
+  - label: Sling Orange
+    price: 40.0
+    unit: month
+    display_name: Sling TV Sling Orange
+  - label: Sling Blue
+    price: 40.0
+    unit: month
+    display_name: Sling TV Sling Blue
+  - label: Sling Orange & Blue
+    price: 55.0
+    unit: month
+    display_name: Sling TV Sling Orange & Blue

@@ -1,0 +1,32 @@
+companies:
+  square_enix:
+    zh: 史克威尔艾尼克斯
+    en: Square Enix
+    zh_sort: shikeweier
+    en_sort: square enix
+presets:
+- key: final_fantasy_xiv
+  name: Final Fantasy XIV
+  company: square_enix
+  category: gaming
+  icon: game
+  color: '#F46A25'
+  url: https://www.finalfantasyxiv.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - ffxiv
+  - final fantasy 14
+  - 最终幻想14
+  plans:
+  - label: Entry
+    price: 12.99
+    unit: month
+    display_name: Final Fantasy XIV Entry Tier
+  - label: Standard
+    price: 14.99
+    unit: month
+    display_name: Final Fantasy XIV Standard Tier

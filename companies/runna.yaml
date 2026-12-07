@@ -1,0 +1,31 @@
+companies:
+  runna:
+    zh: Runna
+    en: Runna
+    zh_sort: runna
+    en_sort: runna
+presets:
+- key: runna
+  name: Runna Premium
+  company: runna
+  category: fitness
+  icon: fitness
+  color: '#00BCD4'
+  url: https://www.runna.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.99
+  supports_stacked_tiers: false
+  aliases:
+  - Runna App
+  - Runna Premium
+  plans:
+  - label: Monthly
+    price: 15.99
+    unit: month
+    display_name: Runna Premium Monthly
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: Runna Premium Annual

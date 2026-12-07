@@ -1,0 +1,31 @@
+companies:
+  running_with_crayons:
+    zh: Running with Crayons
+    en: Running with Crayons
+    zh_sort: running_with_crayons
+    en_sort: running_with_crayons
+presets:
+- key: alfred_powerpack
+  name: Alfred Powerpack
+  company: running_with_crayons
+  category: tools
+  icon: search
+  color: '#536DFE'
+  url: https://www.alfredapp.com/
+  currency: GBP
+  unit: once
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - Alfred
+  - Alfred Powerpack Single
+  plans:
+  - label: Single License
+    price: 39.0
+    unit: once
+    display_name: Alfred Powerpack Single License
+  - label: Mega Supporter
+    price: 59.0
+    unit: once
+    display_name: Alfred Powerpack Mega Supporter

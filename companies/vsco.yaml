@@ -1,0 +1,27 @@
+companies:
+  vsco:
+    zh: VSCO
+    en: VSCO
+    zh_sort: vsco
+    en_sort: vsco
+presets:
+- key: vsco_membership
+  name: VSCO Membership
+  company: vsco
+  category: entertainment
+  icon: palette
+  color: '#000000'
+  url: https://vsco.co/
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - VSCO
+  - VSCO会员
+  plans:
+  - label: Annual
+    price: 29.99
+    unit: year
+    display_name: VSCO Membership 年卡

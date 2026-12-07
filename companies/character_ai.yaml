@@ -1,0 +1,27 @@
+companies:
+  character_ai:
+    zh: Character.AI+
+    en: Character.AI+
+    zh_sort: character_ai
+    en_sort: character_ai
+presets:
+- key: character_ai
+  name: Character.AI+
+  company: character_ai
+  category: ai
+  icon: sparkles
+  color: '#EA580C'
+  url: https://character.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Character AI Plus
+  - c.ai+
+  plans:
+  - label: Plus会员
+    price: 9.99
+    unit: month
+    display_name: Character.AI+ 会员

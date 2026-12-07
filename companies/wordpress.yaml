@@ -1,0 +1,38 @@
+companies:
+  wordpress:
+    zh: WordPress.com
+    en: WordPress.com
+    zh_sort: w
+    en_sort: w
+presets:
+- key: wordpress_com
+  name: WordPress.com
+  company: wordpress
+  category: tools
+  icon: globe
+  color: '#21759B'
+  url: https://wordpress.com/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 48.0
+  supports_stacked_tiers: false
+  aliases:
+  - WordPress
+  plans:
+  - label: Personal
+    price: 48.0
+    unit: year
+    display_name: WordPress.com Personal 年卡
+  - label: Premium
+    price: 96.0
+    unit: year
+    display_name: WordPress.com Premium 年卡
+  - label: Business
+    price: 300.0
+    unit: year
+    display_name: WordPress.com Business 年卡
+  - label: Ecommerce
+    price: 540.0
+    unit: year
+    display_name: WordPress.com Ecommerce 年卡

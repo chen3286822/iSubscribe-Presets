@@ -1,0 +1,31 @@
+companies:
+  keeper_security:
+    zh: Keeper Security
+    en: Keeper Security
+    zh_sort: keeper_security
+    en_sort: keeper_security
+presets:
+- key: keeper_security
+  name: Keeper Security
+  company: keeper_security
+  category: security
+  icon: lock
+  color: '#002B49'
+  url: https://www.keepersecurity.com/pricing/personal-and-family.html
+  currency: USD
+  unit: year
+  count: 1
+  price: 34.99
+  supports_stacked_tiers: false
+  aliases:
+  - Keeper
+  - Keeper Security
+  plans:
+  - label: Personal
+    price: 34.99
+    unit: year
+    display_name: Keeper Personal
+  - label: Family
+    price: 74.99
+    unit: year
+    display_name: Keeper Family

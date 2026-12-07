@@ -1,0 +1,30 @@
+companies:
+  shipt:
+    zh: Shipt
+    en: Shipt
+    zh_sort: shipt
+    en_sort: shipt
+presets:
+- key: shipt
+  name: Shipt Membership
+  company: shipt
+  category: shopping
+  icon: bag
+  color: '#004733'
+  url: https://www.shipt.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Shipt Annual
+  plans:
+  - label: Monthly
+    price: 10.99
+    unit: month
+    display_name: Shipt Monthly Membership
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Shipt Annual Membership

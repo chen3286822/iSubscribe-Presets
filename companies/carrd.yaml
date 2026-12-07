@@ -1,0 +1,35 @@
+companies:
+  carrd:
+    zh: Carrd
+    en: Carrd
+    zh_sort: c
+    en_sort: c
+presets:
+- key: carrd_pro
+  name: Carrd Pro
+  company: carrd
+  category: tools
+  icon: globe
+  color: '#222222'
+  url: https://carrd.co
+  currency: USD
+  unit: year
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Carrd Pro Lite
+  - Carrd Pro Standard
+  plans:
+  - label: Pro Lite
+    price: 9.0
+    unit: year
+    display_name: Carrd Pro Lite 年卡
+  - label: Pro Standard
+    price: 19.0
+    unit: year
+    display_name: Carrd Pro Standard 年卡
+  - label: Pro Plus
+    price: 49.0
+    unit: year
+    display_name: Carrd Pro Plus 年卡

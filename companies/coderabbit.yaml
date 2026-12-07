@@ -1,0 +1,34 @@
+companies:
+  coderabbit:
+    zh: CodeRabbit
+    en: CodeRabbit
+    zh_sort: coderabbit
+    en_sort: coderabbit
+presets:
+- key: coderabbit
+  name: CodeRabbit
+  company: coderabbit
+  category: ai
+  icon: brain
+  color: '#5B21B6'
+  url: https://www.coderabbit.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 24.0
+  supports_stacked_tiers: false
+  aliases:
+  - CodeRabbit
+  plans:
+  - label: Essentials
+    price: 24.0
+    unit: month
+    display_name: CodeRabbit Essentials
+  - label: Team
+    price: 48.0
+    unit: month
+    display_name: CodeRabbit Team
+  - label: Advanced
+    price: 72.0
+    unit: month
+    display_name: CodeRabbit Advanced

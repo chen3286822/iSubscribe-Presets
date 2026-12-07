@@ -1,0 +1,27 @@
+companies:
+  shadow:
+    zh: Shadow
+    en: Shadow
+    zh_sort: shadow
+    en_sort: shadow
+presets:
+- key: shadow_pc
+  name: Shadow PC
+  company: shadow
+  category: gaming
+  icon: game
+  color: '#121212'
+  url: https://shadow.tech
+  currency: USD
+  unit: month
+  count: 1
+  price: 32.99
+  supports_stacked_tiers: false
+  aliases:
+  - Shadow
+  - Shadow Tech
+  plans:
+  - label: Monthly
+    price: 32.99
+    unit: month
+    display_name: Shadow PC Monthly

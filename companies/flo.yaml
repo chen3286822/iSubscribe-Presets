@@ -1,0 +1,31 @@
+companies:
+  flo:
+    zh: Flo
+    en: Flo
+    zh_sort: flo
+    en_sort: flo
+presets:
+- key: flo_premium
+  name: Flo Premium
+  company: flo
+  category: fitness
+  icon: fitness
+  color: '#FF597A'
+  url: https://flo.health/
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Flo
+  - Flo Premium
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Flo Premium Monthly
+  - label: Annual
+    price: 49.99
+    unit: year
+    display_name: Flo Premium Annual

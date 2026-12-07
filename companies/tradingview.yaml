@@ -1,0 +1,31 @@
+companies:
+  tradingview:
+    zh: TradingView
+    en: TradingView
+    zh_sort: tradingview
+    en_sort: tradingview
+presets:
+- key: tradingview
+  name: TradingView
+  company: tradingview
+  category: tools
+  icon: credit_card
+  color: '#2962FF'
+  url: https://www.tradingview.com/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 155.4
+  supports_stacked_tiers: false
+  aliases:
+  - TradingView Essential
+  - TradingView Plus
+  plans:
+  - label: Essential
+    price: 155.4
+    unit: year
+    display_name: TradingView Essential Annual
+  - label: Plus
+    price: 359.4
+    unit: year
+    display_name: TradingView Plus Annual

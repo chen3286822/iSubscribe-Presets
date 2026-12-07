@@ -1,0 +1,30 @@
+companies:
+  ideogram:
+    zh: Ideogram
+    en: Ideogram
+    zh_sort: ideogram
+    en_sort: ideogram
+presets:
+- key: ideogram
+  name: Ideogram
+  company: ideogram
+  category: ai
+  icon: sparkles
+  color: '#2563EB'
+  url: https://ideogram.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.0
+  supports_stacked_tiers: false
+  aliases:
+  - Ideogram AI
+  plans:
+  - label: Basic Monthly
+    price: 8.0
+    unit: month
+    display_name: Ideogram Basic Monthly
+  - label: Plus Monthly
+    price: 20.0
+    unit: month
+    display_name: Ideogram Plus Monthly

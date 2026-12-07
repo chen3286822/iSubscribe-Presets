@@ -1,0 +1,27 @@
+companies:
+  ginger_labs:
+    zh: 姜饼实验室
+    en: Ginger Labs
+    zh_sort: jiangbing
+    en_sort: ginger labs
+presets:
+- key: notability
+  name: Notability
+  company: ginger_labs
+  category: tools
+  icon: doc
+  color: '#FFC72C'
+  url: https://notability.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Notability Plus
+  - Notability Subscription
+  plans:
+  - label: Annual
+    price: 14.99
+    unit: year
+    display_name: Notability Annual Subscription

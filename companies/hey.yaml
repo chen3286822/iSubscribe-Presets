@@ -1,0 +1,31 @@
+companies:
+  hey:
+    zh: HEY
+    en: HEY
+    zh_sort: hey
+    en_sort: hey
+presets:
+- key: hey
+  name: HEY Email
+  company: hey
+  category: cloud
+  icon: globe
+  color: '#2D3748'
+  url: https://www.hey.com/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - hey
+  - hey email
+  plans:
+  - label: HEY for You
+    price: 99.0
+    unit: year
+    display_name: HEY for You 年卡
+  - label: HEY for Domains
+    price: 12.0
+    unit: month
+    display_name: HEY for Domains 月卡

@@ -1,0 +1,26 @@
+companies:
+  internxt:
+    zh: Internxt
+    en: Internxt
+    zh_sort: internxt
+    en_sort: internxt
+presets:
+- key: internxt
+  name: Internxt Cloud
+  company: internxt
+  category: cloud
+  icon: cloud
+  color: '#000000'
+  url: https://internxt.com/pricing
+  currency: EUR
+  unit: year
+  count: 1
+  price: 9.95
+  supports_stacked_tiers: false
+  aliases:
+  - Internxt Drive
+  plans:
+  - label: 1TB Annual
+    price: 9.95
+    unit: year
+    display_name: Internxt 1TB 年卡

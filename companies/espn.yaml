@@ -1,0 +1,31 @@
+companies:
+  espn:
+    zh: ESPN
+    en: ESPN
+    zh_sort: e
+    en_sort: espn
+presets:
+- key: espn_plus
+  name: ESPN+
+  company: espn
+  category: entertainment
+  icon: play
+  color: '#CC0000'
+  url: https://plus.espn.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - ESPN Plus
+  - ESPN+
+  plans:
+  - label: Monthly
+    price: 10.99
+    unit: month
+    display_name: ESPN+ Monthly
+  - label: Annual
+    price: 109.99
+    unit: year
+    display_name: ESPN+ Annual

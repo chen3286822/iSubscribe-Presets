@@ -1,0 +1,30 @@
+companies:
+  kofi:
+    zh: Ko-fi
+    en: Ko-fi
+    zh_sort: kofi
+    en_sort: kofi
+presets:
+- key: kofi_gold
+  name: Ko-fi Gold
+  company: kofi
+  category: social
+  icon: bag
+  color: '#29ABE0'
+  url: https://ko-fi.com/gold
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - Ko-fi Gold
+  plans:
+  - label: Monthly
+    price: 6.0
+    unit: month
+    display_name: Ko-fi Gold Monthly
+  - label: Annual
+    price: 60.0
+    unit: year
+    display_name: Ko-fi Gold Annual

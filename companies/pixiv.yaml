@@ -1,0 +1,31 @@
+companies:
+  pixiv:
+    zh: Pixiv
+    en: Pixiv
+    zh_sort: p
+    en_sort: pixiv
+presets:
+- key: pixiv_premium
+  name: Pixiv Premium
+  company: pixiv
+  category: entertainment
+  icon: palette
+  color: '#0096FA'
+  url: https://www.pixiv.net
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Pixiv プレミアム
+  - P站高级会员
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Pixiv Premium Monthly
+  - label: Annual
+    price: 49.99
+    unit: year
+    display_name: Pixiv Premium Annual

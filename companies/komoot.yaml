@@ -1,0 +1,26 @@
+companies:
+  komoot:
+    zh: Komoot
+    en: Komoot
+    zh_sort: komoot
+    en_sort: komoot
+presets:
+- key: komoot_premium
+  name: Komoot Premium
+  company: komoot
+  category: fitness
+  icon: globe
+  color: '#76B900'
+  url: https://www.komoot.com
+  currency: EUR
+  unit: year
+  count: 1
+  price: 59.99
+  supports_stacked_tiers: false
+  aliases:
+  - komoot
+  plans:
+  - label: Annual
+    price: 59.99
+    unit: year
+    display_name: Komoot Premium Annual

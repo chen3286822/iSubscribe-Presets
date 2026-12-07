@@ -84,3 +84,88 @@ presets:
   - label: 学生版
     price: 6.0
     display_name: Apple Music 学生版
+- key: apple_tv_plus
+  name: Apple TV+
+  company: apple
+  category: entertainment
+  icon: tv
+  color: '#000000'
+  url: https://www.apple.com/apple-tv-plus/
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Apple TV
+  - AppleTV+
+  plans:
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: Apple TV+ Monthly
+  - label: Apple TV and Peacock Bundle
+    price: 17.99
+    unit: month
+    display_name: Apple TV+ and Peacock Bundle
+- key: apple_news_plus
+  name: Apple News+
+  company: apple
+  category: music-reading
+  icon: doc
+  color: '#FF2D55'
+  url: https://www.apple.com/apple-news/
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - Apple News Plus
+  plans:
+  - label: Monthly
+    price: 12.99
+    unit: month
+    display_name: Apple News+ Monthly
+- key: apple_arcade
+  name: Apple Arcade
+  company: apple
+  category: gaming
+  icon: game
+  color: '#000000'
+  url: https://www.apple.com/apple-arcade/
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.99
+  supports_stacked_tiers: false
+  aliases:
+  - Apple Arcade
+  plans:
+  - label: Monthly
+    price: 6.99
+    unit: month
+    display_name: Apple Arcade Monthly
+- key: apple_fitness_plus
+  name: Apple Fitness+
+  company: apple
+  category: fitness
+  icon: fitness
+  color: '#FA243C'
+  url: https://www.apple.com/apple-fitness-plus/
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Apple Fitness Plus
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Apple Fitness+ Monthly
+  - label: Annual
+    price: 79.99
+    unit: year
+    display_name: Apple Fitness+ Annual

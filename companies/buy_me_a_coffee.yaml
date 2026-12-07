@@ -1,0 +1,21 @@
+companies:
+  buy_me_a_coffee:
+    zh: Buy Me a Coffee
+    en: Buy Me a Coffee
+    zh_sort: buy_me_a_coffee
+    en_sort: buy_me_a_coffee
+presets:
+- key: buy_me_a_coffee
+  name: Buy Me a Coffee
+  company: buy_me_a_coffee
+  category: social
+  icon: bag
+  color: '#FFDD00'
+  url: https://www.buymeacoffee.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Buy Me a Coffee

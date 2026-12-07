@@ -1,0 +1,27 @@
+companies:
+  hetzner:
+    zh: Hetzner
+    en: Hetzner
+    zh_sort: hetzner
+    en_sort: hetzner
+presets:
+- key: hetzner_cloud
+  name: Hetzner Cloud
+  company: hetzner
+  category: cloud
+  icon: server
+  color: '#D50C2D'
+  url: https://www.hetzner.com/cloud
+  currency: EUR
+  unit: month
+  count: 1
+  price: 3.79
+  supports_stacked_tiers: false
+  aliases:
+  - Hetzner
+  - Hetzner Cloud Hosting
+  plans:
+  - label: CX22
+    price: 3.79
+    unit: month
+    display_name: Hetzner Cloud CX22

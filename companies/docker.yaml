@@ -1,0 +1,30 @@
+companies:
+  docker:
+    zh: Docker
+    en: Docker
+    zh_sort: docker
+    en_sort: docker
+presets:
+- key: docker_pro
+  name: Docker Pro
+  company: docker
+  category: tools
+  icon: server
+  color: '#2496ED'
+  url: https://www.docker.com/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 90.0
+  supports_stacked_tiers: false
+  aliases:
+  - docker
+  plans:
+  - label: Monthly
+    price: 9.0
+    unit: month
+    display_name: Docker Pro Monthly
+  - label: Annual
+    price: 90.0
+    unit: year
+    display_name: Docker Pro Annual

@@ -1,0 +1,30 @@
+companies:
+  copilot_money:
+    zh: Copilot Money
+    en: Copilot Money
+    zh_sort: copilot_money
+    en_sort: copilot_money
+presets:
+- key: copilot_money
+  name: Copilot Money
+  company: copilot_money
+  category: tools
+  icon: credit_card
+  color: '#101820'
+  url: https://copilot.money
+  currency: USD
+  unit: year
+  count: 1
+  price: 95.0
+  supports_stacked_tiers: false
+  aliases:
+  - Copilot
+  plans:
+  - label: Annual Plan
+    price: 95.0
+    unit: year
+    display_name: Copilot Money Annual Plan
+  - label: Monthly Plan
+    price: 13.0
+    unit: month
+    display_name: Copilot Money Monthly Plan

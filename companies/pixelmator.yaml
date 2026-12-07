@@ -1,0 +1,34 @@
+companies:
+  pixelmator:
+    zh: Pixelmator
+    en: Pixelmator
+    zh_sort: pixelmator
+    en_sort: pixelmator
+presets:
+- key: photomator
+  name: Photomator
+  company: pixelmator
+  category: tools
+  icon: palette
+  color: '#336699'
+  url: https://www.pixelmator.com/photomator/
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Photomator Pro
+  plans:
+  - label: 月卡
+    price: 7.99
+    unit: month
+    display_name: Photomator 月卡
+  - label: 年卡
+    price: 39.99
+    unit: year
+    display_name: Photomator 年卡
+  - label: 终身买断
+    price: 99.99
+    unit: once
+    display_name: Photomator 终身买断

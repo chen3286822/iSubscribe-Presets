@@ -1,0 +1,31 @@
+companies:
+  plausible:
+    zh: Plausible Analytics
+    en: Plausible Analytics
+    zh_sort: plausible
+    en_sort: plausible
+presets:
+- key: plausible
+  name: Plausible Analytics
+  company: plausible
+  category: tools
+  icon: search
+  color: '#5851DB'
+  url: https://plausible.io/#pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - plausible
+  - plausible analytics
+  plans:
+  - label: Monthly
+    price: 9.0
+    unit: month
+    display_name: Plausible Analytics Monthly
+  - label: Yearly
+    price: 90.0
+    unit: year
+    display_name: Plausible Analytics Yearly

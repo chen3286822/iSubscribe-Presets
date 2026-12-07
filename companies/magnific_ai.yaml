@@ -1,0 +1,30 @@
+companies:
+  magnific_ai:
+    zh: Magnific AI
+    en: Magnific AI
+    zh_sort: magnific
+    en_sort: magnific_ai
+presets:
+- key: magnific_ai
+  name: Magnific AI
+  company: magnific_ai
+  category: ai
+  icon: sparkles
+  color: '#EC4899'
+  url: https://magnific.ai/
+  currency: USD
+  unit: month
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - Magnific
+  plans:
+  - label: Pro Monthly
+    price: 39.0
+    unit: month
+    display_name: Magnific AI Pro Monthly
+  - label: Premium Monthly
+    price: 99.0
+    unit: month
+    display_name: Magnific AI Premium Monthly

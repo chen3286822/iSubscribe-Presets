@@ -1,0 +1,26 @@
+companies:
+  arq_backup:
+    zh: Arq Backup
+    en: Arq Backup
+    zh_sort: arq backup
+    en_sort: arq backup
+presets:
+- key: arq_backup
+  name: Arq Backup
+  company: arq_backup
+  category: cloud
+  icon: cloud
+  color: '#333333'
+  url: https://arqbackup.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 59.99
+  supports_stacked_tiers: false
+  aliases:
+  - arq
+  plans:
+  - label: Standard
+    price: 59.99
+    unit: once
+    display_name: Arq Backup License

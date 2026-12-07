@@ -1,0 +1,31 @@
+companies:
+  instapaper:
+    zh: Instapaper
+    en: Instapaper
+    zh_sort: instapaper
+    en_sort: instapaper
+presets:
+- key: instapaper_premium
+  name: Instapaper Premium
+  company: instapaper
+  category: music-reading
+  icon: doc
+  color: '#3366CC'
+  url: https://www.instapaper.com/premium
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Instapaper
+  - Instapaper Premium
+  plans:
+  - label: Annual
+    price: 29.99
+    unit: year
+    display_name: Instapaper Premium Annual
+  - label: Monthly
+    price: 2.99
+    unit: month
+    display_name: Instapaper Premium Monthly

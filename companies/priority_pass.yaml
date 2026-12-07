@@ -1,0 +1,34 @@
+companies:
+  priority_pass:
+    zh: Priority Pass
+    en: Priority Pass
+    zh_sort: priority_pass
+    en_sort: priority pass
+presets:
+- key: priority_pass
+  name: Priority Pass
+  company: priority_pass
+  category: tools
+  icon: globe
+  color: '#1B365D'
+  url: https://www.prioritypass.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Priority Pass
+  plans:
+  - label: Standard
+    price: 99.0
+    unit: year
+    display_name: Priority Pass Standard
+  - label: Standard Plus
+    price: 329.0
+    unit: year
+    display_name: Priority Pass Standard Plus
+  - label: Prestige
+    price: 469.0
+    unit: year
+    display_name: Priority Pass Prestige

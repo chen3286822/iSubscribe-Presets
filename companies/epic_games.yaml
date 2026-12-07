@@ -1,0 +1,26 @@
+companies:
+  epic_games:
+    zh: Epic Games
+    en: Epic Games
+    zh_sort: epic games
+    en_sort: epic games
+presets:
+- key: fortnite_crew
+  name: Fortnite Crew
+  company: epic_games
+  category: gaming
+  icon: game
+  color: '#2A2A2A'
+  url: https://www.fortnite.com/fortnite-crew
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - Fortnite Subscription
+  plans:
+  - label: Monthly
+    price: 11.99
+    unit: month
+    display_name: Fortnite Crew Monthly

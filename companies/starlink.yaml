@@ -1,0 +1,26 @@
+companies:
+  starlink:
+    zh: Starlink
+    en: Starlink
+    zh_sort: starlink
+    en_sort: starlink
+presets:
+- key: starlink
+  name: Starlink Standard
+  company: starlink
+  category: network
+  icon: wifi
+  color: '#000000'
+  url: https://www.starlink.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 120.0
+  supports_stacked_tiers: false
+  aliases:
+  - Starlink Internet
+  plans:
+  - label: Standard Monthly
+    price: 120.0
+    unit: month
+    display_name: Starlink Standard Monthly Service

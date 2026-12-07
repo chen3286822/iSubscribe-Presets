@@ -1,0 +1,30 @@
+companies:
+  trainerroad:
+    zh: TrainerRoad
+    en: TrainerRoad
+    zh_sort: trainerroad
+    en_sort: trainerroad
+presets:
+- key: trainerroad
+  name: TrainerRoad
+  company: trainerroad
+  category: fitness
+  icon: fitness
+  color: '#E53935'
+  url: https://www.trainerroad.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - TrainerRoad Subscription
+  plans:
+  - label: Monthly
+    price: 20.0
+    unit: month
+    display_name: TrainerRoad Monthly
+  - label: Annual
+    price: 189.0
+    unit: year
+    display_name: TrainerRoad Annual

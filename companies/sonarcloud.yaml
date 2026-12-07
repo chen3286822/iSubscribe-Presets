@@ -1,0 +1,27 @@
+companies:
+  sonarcloud:
+    zh: SonarCloud
+    en: SonarCloud
+    zh_sort: sonarcloud
+    en_sort: sonarcloud
+presets:
+- key: sonarcloud
+  name: SonarCloud
+  company: sonarcloud
+  category: tools
+  icon: code
+  color: '#F3702A'
+  url: https://sonarcloud.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - SonarCloud
+  - SonarSource
+  plans:
+  - label: Developer
+    price: 10.0
+    unit: month
+    display_name: SonarCloud Developer

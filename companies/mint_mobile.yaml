@@ -1,0 +1,38 @@
+companies:
+  mint_mobile:
+    zh: Mint Mobile
+    en: Mint Mobile
+    zh_sort: mint mobile
+    en_sort: mint mobile
+presets:
+- key: mint_mobile
+  name: Mint Mobile
+  company: mint_mobile
+  category: telecom
+  icon: phone
+  color: '#00BDAE'
+  url: https://www.mintmobile.com/plans/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Mint
+  plans:
+  - label: 5GB 3-Month
+    price: 15.0
+    unit: month
+    display_name: Mint Mobile 5GB Plan
+  - label: 15GB 3-Month
+    price: 20.0
+    unit: month
+    display_name: Mint Mobile 15GB Plan
+  - label: 20GB 3-Month
+    price: 25.0
+    unit: month
+    display_name: Mint Mobile 20GB Plan
+  - label: Unlimited 3-Month
+    price: 30.0
+    unit: month
+    display_name: Mint Mobile Unlimited Plan

@@ -1,0 +1,31 @@
+companies:
+  master_dev:
+    zh: Master.dev (原 Frontend Masters)
+    en: Master.dev (formerly Frontend Masters)
+    zh_sort: master
+    en_sort: master
+presets:
+- key: frontend_masters
+  name: Master.dev (Frontend Masters)
+  company: master_dev
+  category: tools
+  icon: code
+  color: '#E72828'
+  url: https://frontendmasters.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - Frontend Masters
+  - Master.dev
+  plans:
+  - label: 月付会员
+    price: 39.0
+    unit: month
+    display_name: Master.dev 月付会员
+  - label: 年付会员
+    price: 390.0
+    unit: year
+    display_name: Master.dev 年付会员

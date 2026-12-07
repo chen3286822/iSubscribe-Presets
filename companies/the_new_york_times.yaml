@@ -1,0 +1,31 @@
+companies:
+  the_new_york_times:
+    zh: 纽约时报
+    en: The New York Times
+    zh_sort: niuyueshibao
+    en_sort: the new york times
+presets:
+- key: the_new_york_times
+  name: The New York Times
+  company: the_new_york_times
+  category: music-reading
+  icon: doc
+  color: '#000000'
+  url: https://www.nytimes.com/subscription
+  currency: USD
+  unit: month
+  count: 1
+  price: 17.0
+  supports_stacked_tiers: false
+  aliases:
+  - NYT
+  - New York Times
+  plans:
+  - label: All Access Monthly
+    price: 25.0
+    unit: month
+    display_name: The New York Times All Access Monthly
+  - label: News Monthly
+    price: 17.0
+    unit: month
+    display_name: The New York Times News Monthly

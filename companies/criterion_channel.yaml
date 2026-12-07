@@ -1,0 +1,31 @@
+companies:
+  criterion_channel:
+    zh: Criterion Channel
+    en: Criterion Channel
+    zh_sort: criterion_channel
+    en_sort: criterion_channel
+presets:
+- key: criterion_channel
+  name: Criterion Channel
+  company: criterion_channel
+  category: entertainment
+  icon: film
+  color: '#990000'
+  url: https://www.criterionchannel.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - criterion
+  - criterion channel
+  plans:
+  - label: Monthly
+    price: 10.99
+    unit: month
+    display_name: Criterion Channel Monthly
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: Criterion Channel Annual

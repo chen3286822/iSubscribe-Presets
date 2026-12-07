@@ -1,0 +1,28 @@
+companies:
+  rise_science:
+    zh: Rise Science
+    en: Rise Science
+    zh_sort: rise_science
+    en_sort: rise science
+presets:
+- key: rise_science
+  name: Rise Science
+  company: rise_science
+  category: fitness
+  icon: fitness
+  color: '#4B39EF'
+  url: https://www.risescience.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 69.99
+  supports_stacked_tiers: false
+  aliases:
+  - Rise
+  - Rise Science
+  - AutoSleep
+  plans:
+  - label: Annual
+    price: 69.99
+    unit: year
+    display_name: Rise Science Annual

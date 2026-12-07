@@ -1,0 +1,39 @@
+companies:
+  suno:
+    zh: Suno AI
+    en: Suno
+    zh_sort: suno
+    en_sort: suno
+presets:
+- key: suno
+  name: Suno Pro
+  company: suno
+  category: ai
+  icon: music
+  color: '#121212'
+  url: https://suno.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Suno
+  - Suno AI
+  plans:
+  - label: Pro Monthly
+    price: 10.0
+    unit: month
+    display_name: Suno Pro Monthly
+  - label: Pro Annual
+    price: 96.0
+    unit: year
+    display_name: Suno Pro Annual
+  - label: Premier Monthly
+    price: 30.0
+    unit: month
+    display_name: Suno Premier Monthly
+  - label: Premier Annual
+    price: 288.0
+    unit: year
+    display_name: Suno Premier Annual

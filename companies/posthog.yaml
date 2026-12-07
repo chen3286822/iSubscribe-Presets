@@ -1,0 +1,26 @@
+companies:
+  posthog:
+    zh: PostHog
+    en: PostHog
+    zh_sort: posthog
+    en_sort: posthog
+presets:
+- key: posthog
+  name: PostHog
+  company: posthog
+  category: tools
+  icon: sparkles
+  color: '#F54E00'
+  url: https://posthog.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - posthog
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: PostHog Free

@@ -1,0 +1,26 @@
+companies:
+  wise:
+    zh: Wise
+    en: Wise
+    zh_sort: wise
+    en_sort: wise
+presets:
+- key: wise
+  name: Wise
+  company: wise
+  category: shopping
+  icon: credit_card
+  color: '#9FE870'
+  url: https://wise.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - TransferWise
+  plans:
+  - label: Card Order
+    price: 9.0
+    unit: once
+    display_name: Wise Physical Card

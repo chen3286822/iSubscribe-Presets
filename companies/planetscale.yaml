@@ -1,0 +1,31 @@
+companies:
+  planetscale:
+    zh: PlanetScale
+    en: PlanetScale
+    zh_sort: planetscale
+    en_sort: planetscale
+presets:
+- key: planetscale
+  name: PlanetScale
+  company: planetscale
+  category: cloud
+  icon: server
+  color: '#000000'
+  url: https://planetscale.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - planetscale
+  - planetscale postgres
+  plans:
+  - label: Single Node
+    price: 5.0
+    unit: month
+    display_name: PlanetScale Single Node Plan
+  - label: Metal
+    price: 50.0
+    unit: month
+    display_name: PlanetScale Metal Plan

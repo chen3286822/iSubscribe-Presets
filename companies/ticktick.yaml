@@ -1,0 +1,27 @@
+companies:
+  ticktick:
+    zh: 滴答清单
+    en: TickTick
+    zh_sort: didaqingdan
+    en_sort: ticktick
+presets:
+- key: ticktick_premium
+  name: TickTick Premium
+  company: ticktick
+  category: tools
+  icon: doc
+  color: '#3399FF'
+  url: https://ticktick.com/upgrade
+  currency: CNY
+  unit: year
+  count: 1
+  price: 139.0
+  supports_stacked_tiers: false
+  aliases:
+  - 滴答清单高级会员
+  - TickTick 高级版
+  plans:
+  - label: 年卡
+    price: 139.0
+    unit: year
+    display_name: TickTick 高级会员 年卡

@@ -1,0 +1,30 @@
+companies:
+  qobuz:
+    zh: Qobuz
+    en: Qobuz
+    zh_sort: q
+    en_sort: q
+presets:
+- key: qobuz
+  name: Qobuz
+  company: qobuz
+  category: music-reading
+  icon: music
+  color: '#1D2833'
+  url: https://www.qobuz.com/us-en/music/streaming/offers
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - qobuz studio
+  plans:
+  - label: Studio Monthly
+    price: 12.99
+    unit: month
+    display_name: Qobuz Studio Monthly
+  - label: Studio Annual
+    price: 129.99
+    unit: year
+    display_name: Qobuz Studio Annual

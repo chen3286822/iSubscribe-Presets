@@ -1,0 +1,30 @@
+companies:
+  the_atlantic:
+    zh: 大西洋月刊
+    en: The Atlantic
+    zh_sort: daxiyangyuekan
+    en_sort: the atlantic
+presets:
+- key: the_atlantic
+  name: The Atlantic
+  company: the_atlantic
+  category: music-reading
+  icon: book
+  color: '#DDF2FA'
+  url: https://www.theatlantic.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 79.99
+  supports_stacked_tiers: false
+  aliases:
+  - Atlantic
+  plans:
+  - label: Digital Annual
+    price: 79.99
+    unit: year
+    display_name: The Atlantic Digital Annual
+  - label: Digital Monthly
+    price: 9.99
+    unit: month
+    display_name: The Atlantic Digital Monthly

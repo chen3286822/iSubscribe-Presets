@@ -1,0 +1,34 @@
+companies:
+  halide:
+    zh: Halide
+    en: Halide
+    zh_sort: halide
+    en_sort: halide
+presets:
+- key: halide_mark_ii
+  name: Halide Mark II
+  company: halide
+  category: tools
+  icon: palette
+  color: '#000000'
+  url: https://halide.cam
+  currency: USD
+  unit: year
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - Halide Membership
+  plans:
+  - label: 月卡
+    price: 2.99
+    unit: month
+    display_name: Halide Mark II 月卡
+  - label: 年卡
+    price: 11.99
+    unit: year
+    display_name: Halide Mark II 年卡
+  - label: 买断
+    price: 59.99
+    unit: once
+    display_name: Halide Mark II 买断制

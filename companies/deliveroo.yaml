@@ -1,0 +1,31 @@
+companies:
+  deliveroo:
+    zh: Deliveroo
+    en: Deliveroo
+    zh_sort: deliveroo
+    en_sort: deliveroo
+presets:
+- key: deliveroo_plus
+  name: Deliveroo Plus
+  company: deliveroo
+  category: dining
+  icon: dining
+  color: '#00CDBC'
+  url: https://deliveroo.com/
+  currency: GBP
+  unit: month
+  count: 1
+  price: 3.49
+  supports_stacked_tiers: false
+  aliases:
+  - Deliveroo Plus
+  - Plus
+  plans:
+  - label: Monthly
+    price: 3.49
+    unit: month
+    display_name: Deliveroo Plus Monthly
+  - label: Annual
+    price: 35.0
+    unit: year
+    display_name: Deliveroo Plus Annual

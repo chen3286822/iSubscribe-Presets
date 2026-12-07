@@ -1,0 +1,27 @@
+companies:
+  porkbun:
+    zh: Porkbun
+    en: Porkbun
+    zh_sort: porkbun
+    en_sort: porkbun
+presets:
+- key: porkbun_domains
+  name: Porkbun Domains
+  company: porkbun
+  category: network
+  icon: globe
+  color: '#F37021'
+  url: https://porkbun.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 10.37
+  supports_stacked_tiers: false
+  aliases:
+  - Porkbun
+  - Porkbun Domains
+  plans:
+  - label: .com Domain Registration
+    price: 10.37
+    unit: year
+    display_name: Porkbun .com Domain Registration

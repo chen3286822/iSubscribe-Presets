@@ -55,3 +55,23 @@ presets:
   - label: Ultimate
     price: 79.0
     display_name: Xbox Game Pass Ultimate
+- key: minecraft_realms_plus
+  name: Minecraft Realms Plus
+  company: microsoft
+  category: gaming
+  icon: game
+  color: '#477236'
+  url: https://www.minecraft.net/realms
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - Realms Plus
+  - Minecraft Realms
+  plans:
+  - label: Monthly
+    price: 7.99
+    unit: month
+    display_name: Minecraft Realms Plus Monthly

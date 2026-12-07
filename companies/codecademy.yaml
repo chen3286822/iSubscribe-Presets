@@ -1,0 +1,39 @@
+companies:
+  codecademy:
+    zh: Codecademy
+    en: Codecademy
+    zh_sort: codecademy
+    en_sort: codecademy
+presets:
+- key: codecademy
+  name: Codecademy
+  company: codecademy
+  category: tools
+  icon: code
+  color: '#1F2937'
+  url: https://www.codecademy.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Codecademy Plus
+  - Codecademy Pro
+  plans:
+  - label: Plus 月付
+    price: 29.99
+    unit: month
+    display_name: Codecademy Plus 月付
+  - label: Plus 年付
+    price: 14.99
+    unit: year
+    display_name: Codecademy Plus 年付
+  - label: Pro 月付
+    price: 39.99
+    unit: month
+    display_name: Codecademy Pro 月付
+  - label: Pro 年付
+    price: 19.99
+    unit: year
+    display_name: Codecademy Pro 年付

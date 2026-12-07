@@ -1,0 +1,31 @@
+companies:
+  paramount:
+    zh: 派拉蒙
+    en: Paramount+
+    zh_sort: pailameng
+    en_sort: paramount
+presets:
+- key: paramount_plus
+  name: Paramount+
+  company: paramount
+  category: entertainment
+  icon: film
+  color: '#0064FF'
+  url: https://www.paramountplus.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.99
+  supports_stacked_tiers: false
+  aliases:
+  - paramount+
+  - paramount plus
+  plans:
+  - label: Essential Monthly
+    price: 8.99
+    unit: month
+    display_name: Paramount+ Essential Monthly
+  - label: Premium Monthly
+    price: 13.99
+    unit: month
+    display_name: Paramount+ Premium Monthly

@@ -1,0 +1,30 @@
+companies:
+  warner_bros_discovery:
+    zh: 华纳兄弟探索
+    en: Warner Bros. Discovery
+    zh_sort: hua na xiong di tan suo
+    en_sort: warner bros. discovery
+presets:
+- key: discovery_plus
+  name: Discovery+
+  company: warner_bros_discovery
+  category: entertainment
+  icon: film
+  color: '#FF6600'
+  url: https://www.discoveryplus.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Discovery Plus
+  plans:
+  - label: Ad-Supported
+    price: 4.99
+    unit: month
+    display_name: Discovery+ Ad-Supported
+  - label: Ad-Free
+    price: 8.99
+    unit: month
+    display_name: Discovery+ Ad-Free

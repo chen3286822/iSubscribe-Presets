@@ -1,0 +1,31 @@
+companies:
+  udio:
+    zh: Udio AI
+    en: Udio
+    zh_sort: udio
+    en_sort: udio
+presets:
+- key: udio
+  name: Udio Pro
+  company: udio
+  category: ai
+  icon: music
+  color: '#000000'
+  url: https://www.udio.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Udio
+  - Udio AI
+  plans:
+  - label: Standard
+    price: 10.0
+    unit: month
+    display_name: Udio Standard Plan
+  - label: Pro
+    price: 30.0
+    unit: month
+    display_name: Udio Pro Plan

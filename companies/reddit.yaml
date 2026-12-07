@@ -1,0 +1,30 @@
+companies:
+  reddit:
+    zh: Reddit
+    en: Reddit
+    zh_sort: reddit
+    en_sort: reddit
+presets:
+- key: reddit_premium
+  name: Reddit Premium
+  company: reddit
+  category: social
+  icon: globe
+  color: '#FF4500'
+  url: https://www.reddit.com/premium
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - 红迪会员
+  plans:
+  - label: 连续包月
+    price: 5.99
+    unit: month
+    display_name: Reddit Premium 连续包月
+  - label: 年卡
+    price: 49.99
+    unit: year
+    display_name: Reddit Premium 年卡

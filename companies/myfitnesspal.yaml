@@ -1,0 +1,26 @@
+companies:
+  myfitnesspal:
+    zh: MyFitnessPal
+    en: MyFitnessPal
+    zh_sort: myfitnesspal
+    en_sort: myfitnesspal
+presets:
+- key: myfitnesspal_premium
+  name: MyFitnessPal Premium
+  company: myfitnesspal
+  category: fitness
+  icon: fitness
+  color: '#0066EE'
+  url: https://www.myfitnesspal.com/premium
+  currency: USD
+  unit: year
+  count: 1
+  price: 79.99
+  supports_stacked_tiers: false
+  aliases:
+  - MyFitnessPal 高级版
+  plans:
+  - label: 年卡
+    price: 79.99
+    unit: year
+    display_name: MyFitnessPal Premium 年卡

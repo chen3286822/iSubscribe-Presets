@@ -1,0 +1,26 @@
+companies:
+  datadog:
+    zh: Datadog
+    en: Datadog
+    zh_sort: datadog
+    en_sort: datadog
+presets:
+- key: datadog
+  name: Datadog
+  company: datadog
+  category: cloud
+  icon: server
+  color: '#632CA6'
+  url: https://www.datadoghq.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - datadog
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Datadog Free

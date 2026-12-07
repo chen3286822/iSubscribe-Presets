@@ -1,0 +1,30 @@
+companies:
+  zapier:
+    zh: Zapier
+    en: Zapier
+    zh_sort: zapier
+    en_sort: zapier
+presets:
+- key: zapier
+  name: Zapier
+  company: zapier
+  category: tools
+  icon: bolt
+  color: '#FF4F00'
+  url: https://zapier.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Zapier
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Zapier Free
+  - label: Professional
+    price: 19.99
+    unit: month
+    display_name: Zapier Professional

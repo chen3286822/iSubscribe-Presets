@@ -1,0 +1,27 @@
+companies:
+  jasper:
+    zh: Jasper
+    en: Jasper
+    zh_sort: jasper
+    en_sort: jasper
+presets:
+- key: jasper
+  name: Jasper AI
+  company: jasper
+  category: ai
+  icon: sparkles
+  color: '#7000FF'
+  url: https://www.jasper.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - Jasper
+  - Jasper.ai
+  plans:
+  - label: Creator
+    price: 39.0
+    unit: month
+    display_name: Jasper Creator 订阅

@@ -1,0 +1,31 @@
+companies:
+  doordash:
+    zh: DoorDash
+    en: DoorDash
+    zh_sort: doordash
+    en_sort: doordash
+presets:
+- key: dashpass
+  name: DashPass
+  company: doordash
+  category: shopping
+  icon: bag
+  color: '#FF3008'
+  url: https://www.doordash.com/dashpass
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - DashPass
+  - DoorDash DashPass
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: DashPass Monthly
+  - label: Annual
+    price: 96.0
+    unit: year
+    display_name: DashPass Annual

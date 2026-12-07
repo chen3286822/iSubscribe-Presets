@@ -1,0 +1,31 @@
+companies:
+  bloomberg:
+    zh: 彭博社
+    en: Bloomberg
+    zh_sort: pengboshe
+    en_sort: bloomberg
+presets:
+- key: bloomberg
+  name: Bloomberg
+  company: bloomberg
+  category: music-reading
+  icon: book
+  color: '#101010'
+  url: https://www.bloomberg.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 35.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bloomberg News
+  - 彭博
+  plans:
+  - label: Digital Monthly
+    price: 35.0
+    unit: month
+    display_name: Bloomberg Digital Monthly
+  - label: Digital Annual
+    price: 290.0
+    unit: year
+    display_name: Bloomberg Digital Annual

@@ -1,0 +1,30 @@
+companies:
+  pandora:
+    zh: Pandora
+    en: Pandora
+    zh_sort: pandora
+    en_sort: pandora
+presets:
+- key: pandora
+  name: Pandora Plus
+  company: pandora
+  category: tools
+  icon: music
+  color: '#3668FF'
+  url: https://www.pandora.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - Pandora Music
+  plans:
+  - label: Plus Monthly
+    price: 5.99
+    unit: month
+    display_name: Pandora Plus Monthly
+  - label: Premium Monthly
+    price: 9.99
+    unit: month
+    display_name: Pandora Premium Monthly

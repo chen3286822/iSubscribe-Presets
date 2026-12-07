@@ -1,0 +1,30 @@
+companies:
+  artlist:
+    zh: Artlist
+    en: Artlist
+    zh_sort: artlist
+    en_sort: artlist
+presets:
+- key: artlist
+  name: Artlist
+  company: artlist
+  category: music-reading
+  icon: music
+  color: '#FF69B4'
+  url: https://artlist.io/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: false
+  aliases:
+  - Artlist
+  plans:
+  - label: Social Creator Annual
+    price: 99.0
+    unit: year
+    display_name: Artlist Social Creator Annual
+  - label: Pro Annual
+    price: 199.0
+    unit: year
+    display_name: Artlist Pro Annual

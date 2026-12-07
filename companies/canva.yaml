@@ -29,3 +29,23 @@ presets:
     price: 360.0
     unit: year
     display_name: Canva 可画中国版会员 年卡
+- key: canva_pro
+  name: Canva Pro
+  company: canva
+  category: tools
+  icon: palette
+  color: '#00C4CC'
+  url: https://www.canva.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - canva
+  - canva pro
+  plans:
+  - label: Pro Monthly
+    price: 15.0
+    unit: month
+    display_name: Canva Pro 月卡

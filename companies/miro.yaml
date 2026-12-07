@@ -1,0 +1,30 @@
+companies:
+  miro:
+    zh: Miro
+    en: Miro
+    zh_sort: miro
+    en_sort: miro
+presets:
+- key: miro
+  name: Miro
+  company: miro
+  category: tools
+  icon: apps
+  color: '#FFD02F'
+  url: https://miro.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.0
+  supports_stacked_tiers: false
+  aliases:
+  - RealtimeBoard
+  plans:
+  - label: Starter
+    price: 8.0
+    unit: month
+    display_name: Miro Starter
+  - label: Business
+    price: 16.0
+    unit: month
+    display_name: Miro Business

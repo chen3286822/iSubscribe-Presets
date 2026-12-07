@@ -1,0 +1,38 @@
+companies:
+  wix:
+    zh: Wix
+    en: Wix
+    zh_sort: w
+    en_sort: w
+presets:
+- key: wix
+  name: Wix
+  company: wix
+  category: tools
+  icon: globe
+  color: '#0C3DF7'
+  url: https://www.wix.com/plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.0
+  supports_stacked_tiers: false
+  aliases:
+  - Wix Website Builder
+  plans:
+  - label: Light
+    price: 16.0
+    unit: month
+    display_name: Wix Light
+  - label: Core
+    price: 29.0
+    unit: month
+    display_name: Wix Core
+  - label: Business
+    price: 36.0
+    unit: month
+    display_name: Wix Business
+  - label: Business Elite
+    price: 159.0
+    unit: month
+    display_name: Wix Business Elite

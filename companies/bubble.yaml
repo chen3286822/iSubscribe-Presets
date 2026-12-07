@@ -1,0 +1,39 @@
+companies:
+  bubble:
+    zh: Bubble
+    en: Bubble
+    zh_sort: bubble
+    en_sort: bubble
+presets:
+- key: bubble
+  name: Bubble.io
+  company: bubble
+  category: tools
+  icon: code
+  color: '#002050'
+  url: https://bubble.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bubble
+  - Bubble.io
+  plans:
+  - label: Starter Monthly
+    price: 29.0
+    unit: month
+    display_name: Bubble.io Starter Monthly
+  - label: Starter Yearly
+    price: 324.0
+    unit: year
+    display_name: Bubble.io Starter Yearly
+  - label: Growth Monthly
+    price: 119.0
+    unit: month
+    display_name: Bubble.io Growth Monthly
+  - label: Growth Yearly
+    price: 1308.0
+    unit: year
+    display_name: Bubble.io Growth Yearly

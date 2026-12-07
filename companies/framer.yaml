@@ -1,0 +1,34 @@
+companies:
+  framer:
+    zh: Framer
+    en: Framer
+    zh_sort: framer
+    en_sort: framer
+presets:
+- key: framer
+  name: Framer
+  company: framer
+  category: tools
+  icon: globe
+  color: '#0055FF'
+  url: https://www.framer.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - framer website
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Framer Free
+  - label: Basic
+    price: 10.0
+    unit: month
+    display_name: Framer Basic
+  - label: Pro
+    price: 30.0
+    unit: month
+    display_name: Framer Pro

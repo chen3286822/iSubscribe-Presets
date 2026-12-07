@@ -1,0 +1,26 @@
+companies:
+  abematv:
+    zh: AbemaTV
+    en: AbemaTV
+    zh_sort: a
+    en_sort: a
+presets:
+- key: abematv
+  name: AbemaTV
+  company: abematv
+  category: entertainment
+  icon: tv
+  color: '#00D8D6'
+  url: https://abema.tv
+  currency: JPY
+  unit: month
+  count: 1
+  price: 960.0
+  supports_stacked_tiers: false
+  aliases:
+  - abema
+  plans:
+  - label: 月额会员
+    price: 960.0
+    unit: month
+    display_name: AbemaTV 月额会员

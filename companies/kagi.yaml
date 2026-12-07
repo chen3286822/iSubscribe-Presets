@@ -1,0 +1,35 @@
+companies:
+  kagi:
+    zh: Kagi
+    en: Kagi
+    zh_sort: kagi
+    en_sort: kagi
+presets:
+- key: kagi_search
+  name: Kagi Search
+  company: kagi
+  category: ai
+  icon: search
+  color: '#000000'
+  url: https://kagi.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Kagi
+  - Kagi Search
+  plans:
+  - label: Starter
+    price: 5.0
+    unit: month
+    display_name: Kagi Search Starter
+  - label: Professional
+    price: 10.0
+    unit: month
+    display_name: Kagi Search Professional
+  - label: Ultimate
+    price: 25.0
+    unit: month
+    display_name: Kagi Search Ultimate

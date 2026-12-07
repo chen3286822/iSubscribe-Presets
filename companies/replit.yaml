@@ -1,0 +1,32 @@
+companies:
+  replit:
+    zh: Replit Core
+    en: Replit Core
+    zh_sort: replit
+    en_sort: replit
+presets:
+- key: replit
+  name: Replit Core
+  company: replit
+  category: ai
+  icon: sparkles
+  color: '#F26B38'
+  url: https://replit.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Replit
+  - Replit Core
+  - Replit Pro
+  plans:
+  - label: Core
+    price: 20.0
+    unit: month
+    display_name: Replit Core
+  - label: Pro
+    price: 100.0
+    unit: month
+    display_name: Replit Pro

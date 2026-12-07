@@ -1,0 +1,30 @@
+companies:
+  civitai:
+    zh: Civitai
+    en: Civitai
+    zh_sort: civitai
+    en_sort: civitai
+presets:
+- key: civitai_membership
+  name: Civitai Membership
+  company: civitai
+  category: ai
+  icon: sparkles
+  color: '#0085FF'
+  url: https://civitai.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Civitai Supporter
+  plans:
+  - label: Monthly
+    price: 10.0
+    unit: month
+    display_name: Civitai Membership Monthly
+  - label: Annual
+    price: 100.0
+    unit: year
+    display_name: Civitai Membership Annual

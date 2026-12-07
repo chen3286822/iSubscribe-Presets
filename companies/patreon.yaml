@@ -1,0 +1,21 @@
+companies:
+  patreon:
+    zh: Patreon
+    en: Patreon
+    zh_sort: patreon
+    en_sort: patreon
+presets:
+- key: patreon
+  name: Patreon
+  company: patreon
+  category: social
+  icon: bag
+  color: '#FF424D'
+  url: https://www.patreon.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Patreon

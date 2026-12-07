@@ -1,0 +1,27 @@
+companies:
+  readdle:
+    zh: Readdle
+    en: Readdle
+    zh_sort: readdle
+    en_sort: readdle
+presets:
+- key: pdf_expert
+  name: PDF Expert
+  company: readdle
+  category: tools
+  icon: doc
+  color: '#0066CC'
+  url: https://pdfexpert.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 79.99
+  supports_stacked_tiers: false
+  aliases:
+  - pdf expert
+  - pdfexpert
+  plans:
+  - label: Yearly
+    price: 79.99
+    unit: year
+    display_name: PDF Expert 年卡

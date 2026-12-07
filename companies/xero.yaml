@@ -1,0 +1,34 @@
+companies:
+  xero:
+    zh: Xero
+    en: Xero
+    zh_sort: xero
+    en_sort: xero
+presets:
+- key: xero
+  name: Xero
+  company: xero
+  category: tools
+  icon: credit_card
+  color: '#13B5EA'
+  url: https://www.xero.com/pricing-plans/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Xero Accounting
+  plans:
+  - label: Early
+    price: 15.0
+    unit: month
+    display_name: Xero Early Plan
+  - label: Growing
+    price: 42.0
+    unit: month
+    display_name: Xero Growing Plan
+  - label: Established
+    price: 78.0
+    unit: month
+    display_name: Xero Established Plan

@@ -1,0 +1,63 @@
+companies:
+  nordsecurity:
+    zh: Nord Security
+    en: Nord Security
+    zh_sort: nord security
+    en_sort: nord security
+presets:
+- key: nordpass
+  name: NordPass
+  company: nordsecurity
+  category: security
+  icon: lock
+  color: '#4662E7'
+  url: https://nordpass.com/plans/
+  currency: USD
+  unit: month
+  count: 1
+  price: 3.99
+  supports_stacked_tiers: false
+  aliases:
+  - NordPass
+  - NordPass Premium
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: NordPass Monthly
+  - label: 1-Year
+    price: 2.99
+    unit: year
+    display_name: NordPass 1-Year
+  - label: 2-Year
+    price: 1.49
+    unit: year
+    display_name: NordPass 2-Year
+- key: nordvpn
+  name: NordVPN
+  company: nordsecurity
+  category: security
+  icon: credit_card
+  color: '#4662E7'
+  url: https://nordvpn.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - NordVPN
+  - Nord VPN
+  plans:
+  - label: Monthly
+    price: 12.99
+    unit: month
+    display_name: NordVPN Monthly
+  - label: 1-Year
+    price: 4.99
+    unit: year
+    display_name: NordVPN 1-Year
+  - label: 2-Year
+    price: 3.69
+    unit: year
+    display_name: NordVPN 2-Year

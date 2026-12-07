@@ -1,0 +1,25 @@
+companies:
+  lemon_squeezy:
+    zh: Lemon Squeezy
+    en: Lemon Squeezy
+    zh_sort: lemon_squeezy
+    en_sort: lemon_squeezy
+presets:
+- key: lemon_squeezy
+  name: Lemon Squeezy
+  company: lemon_squeezy
+  category: tools
+  icon: bag
+  color: '#FFC82C'
+  url: https://www.lemonsqueezy.com/
+  currency: USD
+  unit: once
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Standard
+    price: 0.0
+    unit: once
+    display_name: Lemon Squeezy Standard Plan

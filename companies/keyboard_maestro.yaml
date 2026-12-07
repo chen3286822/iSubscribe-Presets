@@ -1,0 +1,26 @@
+companies:
+  keyboard_maestro:
+    zh: Keyboard Maestro
+    en: Keyboard Maestro
+    zh_sort: keyboard maestro
+    en_sort: keyboard maestro
+presets:
+- key: keyboard_maestro
+  name: Keyboard Maestro
+  company: keyboard_maestro
+  category: tools
+  icon: bolt
+  color: '#1C1C1E'
+  url: https://www.keyboardmaestro.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 36.0
+  supports_stacked_tiers: false
+  aliases:
+  - Keyboard Maestro
+  plans:
+  - label: New License
+    price: 36.0
+    unit: once
+    display_name: Keyboard Maestro New License

@@ -1,0 +1,38 @@
+companies:
+  clickup:
+    zh: ClickUp
+    en: ClickUp
+    zh_sort: clickup
+    en_sort: clickup
+presets:
+- key: clickup
+  name: ClickUp
+  company: clickup
+  category: tools
+  icon: bolt
+  color: '#7B68EE'
+  url: https://clickup.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - ClickUp Pricing
+  plans:
+  - label: Free Forever
+    price: 0.0
+    unit: month
+    display_name: ClickUp Free Forever
+  - label: Core
+    price: 9.0
+    unit: month
+    display_name: ClickUp Core
+  - label: Business
+    price: 17.0
+    unit: month
+    display_name: ClickUp Business
+  - label: Max
+    price: 100.0
+    unit: month
+    display_name: ClickUp Max

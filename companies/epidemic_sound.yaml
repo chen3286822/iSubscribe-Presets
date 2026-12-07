@@ -1,0 +1,30 @@
+companies:
+  epidemic_sound:
+    zh: Epidemic Sound
+    en: Epidemic Sound
+    zh_sort: epidemic sound
+    en_sort: epidemic sound
+presets:
+- key: epidemic_sound
+  name: Epidemic Sound
+  company: epidemic_sound
+  category: music-reading
+  icon: music
+  color: '#000000'
+  url: https://www.epidemicsound.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Epidemic Sound
+  plans:
+  - label: Personal Monthly
+    price: 15.0
+    unit: month
+    display_name: Epidemic Sound Personal Monthly
+  - label: Personal Annual
+    price: 108.0
+    unit: year
+    display_name: Epidemic Sound Personal Annual

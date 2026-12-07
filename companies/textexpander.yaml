@@ -1,0 +1,30 @@
+companies:
+  textexpander:
+    zh: TextExpander
+    en: TextExpander
+    zh_sort: textexpander
+    en_sort: textexpander
+presets:
+- key: textexpander
+  name: TextExpander
+  company: textexpander
+  category: tools
+  icon: code
+  color: '#0052CC'
+  url: https://textexpander.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - TextExpander
+  plans:
+  - label: Pro
+    price: 6.0
+    unit: month
+    display_name: TextExpander Pro
+  - label: Business
+    price: 12.0
+    unit: month
+    display_name: TextExpander Business

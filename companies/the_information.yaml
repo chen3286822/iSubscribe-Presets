@@ -1,0 +1,26 @@
+companies:
+  the_information:
+    zh: The Information
+    en: The Information
+    zh_sort: the_information
+    en_sort: the information
+presets:
+- key: the_information
+  name: The Information
+  company: the_information
+  category: music-reading
+  icon: doc
+  color: '#002B49'
+  url: https://www.theinformation.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 399.0
+  supports_stacked_tiers: false
+  aliases:
+  - The Information Subscription
+  plans:
+  - label: Annual
+    price: 399.0
+    unit: year
+    display_name: The Information Annual

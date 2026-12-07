@@ -1,0 +1,30 @@
+companies:
+  dazn:
+    zh: DAZN
+    en: DAZN
+    zh_sort: d
+    en_sort: dazn
+presets:
+- key: dazn
+  name: DAZN
+  company: dazn
+  category: entertainment
+  icon: play
+  color: '#000000'
+  url: https://www.dazn.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - DAZN
+  plans:
+  - label: Monthly Flex
+    price: 29.99
+    unit: month
+    display_name: DAZN Monthly Flex
+  - label: Annual Annual Saver
+    price: 224.99
+    unit: year
+    display_name: DAZN Annual Saver

@@ -1,0 +1,39 @@
+companies:
+  otter:
+    zh: Otter.ai
+    en: Otter.ai
+    zh_sort: otter
+    en_sort: otter.ai
+presets:
+- key: otter_ai
+  name: Otter.ai Pro
+  company: otter
+  category: ai
+  icon: sparkles
+  color: '#1C2D5A'
+  url: https://otter.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.99
+  supports_stacked_tiers: false
+  aliases:
+  - Otter
+  - Otter.ai
+  plans:
+  - label: Monthly
+    price: 16.99
+    unit: month
+    display_name: Otter.ai Pro Monthly
+  - label: Annual
+    price: 8.49
+    unit: year
+    display_name: Otter.ai Pro Annual
+  - label: Business Monthly
+    price: 30.0
+    unit: month
+    display_name: Otter.ai Business Monthly
+  - label: Business Annual
+    price: 24.0
+    unit: year
+    display_name: Otter.ai Business Annual

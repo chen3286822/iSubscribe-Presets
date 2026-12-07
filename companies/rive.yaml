@@ -1,0 +1,26 @@
+companies:
+  rive:
+    zh: Rive
+    en: Rive
+    zh_sort: rive
+    en_sort: rive
+presets:
+- key: rive
+  name: Rive
+  company: rive
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://rive.app/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Rive Editor
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Rive Free

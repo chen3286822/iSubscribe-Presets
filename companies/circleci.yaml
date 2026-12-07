@@ -1,0 +1,31 @@
+companies:
+  circleci:
+    zh: CircleCI
+    en: CircleCI
+    zh_sort: circleci
+    en_sort: circleci
+presets:
+- key: circleci
+  name: CircleCI
+  company: circleci
+  category: tools
+  icon: code
+  color: '#343434'
+  url: https://circleci.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - CircleCI
+  - Circle CI
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: CircleCI Free
+  - label: Performance
+    price: 15.0
+    unit: month
+    display_name: CircleCI Performance

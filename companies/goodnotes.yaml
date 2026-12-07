@@ -1,0 +1,31 @@
+companies:
+  goodnotes:
+    zh: Goodnotes
+    en: Goodnotes
+    zh_sort: goodnotes
+    en_sort: goodnotes
+presets:
+- key: goodnotes
+  name: Goodnotes
+  company: goodnotes
+  category: tools
+  icon: book
+  color: '#FFC107'
+  url: https://www.goodnotes.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - goodnotes
+  - GoodNotes 6
+  plans:
+  - label: Yearly
+    price: 9.99
+    unit: year
+    display_name: Goodnotes 年卡
+  - label: One-Time
+    price: 29.99
+    unit: once
+    display_name: Goodnotes 买断制

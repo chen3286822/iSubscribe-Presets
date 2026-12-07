@@ -29,3 +29,23 @@ presets:
     price: 99.99
     unit: year
     display_name: Synology C2 Storage Plan II 2TB 年卡
+- key: synology_c2_backup
+  name: Synology C2 Backup
+  company: synology
+  category: cloud
+  icon: cloud
+  color: '#990000'
+  url: https://c2.synology.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 59.99
+  supports_stacked_tiers: false
+  aliases:
+  - c2 backup
+  - synology c2
+  plans:
+  - label: Plan I
+    price: 59.99
+    unit: year
+    display_name: Synology C2 Backup Plan I

@@ -1,0 +1,30 @@
+companies:
+  photoroom:
+    zh: Photoroom
+    en: Photoroom
+    zh_sort: photoroom
+    en_sort: photoroom
+presets:
+- key: photoroom_pro
+  name: Photoroom Pro
+  company: photoroom
+  category: ai
+  icon: sparkles
+  color: '#111111'
+  url: https://www.photoroom.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Photoroom Pro
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Photoroom Pro Monthly
+  - label: Annual
+    price: 59.99
+    unit: year
+    display_name: Photoroom Pro Annual

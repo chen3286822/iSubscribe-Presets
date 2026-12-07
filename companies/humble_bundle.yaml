@@ -1,0 +1,27 @@
+companies:
+  humble_bundle:
+    zh: Humble Bundle
+    en: Humble Bundle
+    zh_sort: humble bundle
+    en_sort: humble bundle
+presets:
+- key: humble_choice
+  name: Humble Choice
+  company: humble_bundle
+  category: gaming
+  icon: game
+  color: '#CC2929'
+  url: https://www.humblebundle.com/membership
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Humble Choice
+  - Humble Monthly
+  plans:
+  - label: 每月方案
+    price: 14.99
+    unit: month
+    display_name: Humble Choice 每月方案

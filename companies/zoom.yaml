@@ -1,0 +1,30 @@
+companies:
+  zoom:
+    zh: Zoom
+    en: Zoom
+    zh_sort: zoom
+    en_sort: zoom
+presets:
+- key: zoom
+  name: Zoom
+  company: zoom
+  category: tools
+  icon: credit_card
+  color: '#2D8CFF'
+  url: https://zoom.us/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Zoom Workplace
+  plans:
+  - label: 基础版
+    price: 0.0
+    unit: month
+    display_name: Zoom 基础版
+  - label: 专业版
+    price: 14.99
+    unit: month
+    display_name: Zoom 专业版 月卡

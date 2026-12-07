@@ -1,0 +1,26 @@
+companies:
+  godaddy:
+    zh: GoDaddy
+    en: GoDaddy
+    zh_sort: godaddy
+    en_sort: godaddy
+presets:
+- key: godaddy
+  name: GoDaddy
+  company: godaddy
+  category: network
+  icon: globe
+  color: '#1B1B1B'
+  url: https://www.godaddy.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 21.99
+  supports_stacked_tiers: false
+  aliases:
+  - GoDaddy Domains
+  plans:
+  - label: .com Domain Registration
+    price: 21.99
+    unit: year
+    display_name: GoDaddy .com Domain Registration

@@ -1,0 +1,31 @@
+companies:
+  medium:
+    zh: Medium
+    en: Medium
+    zh_sort: medium
+    en_sort: medium
+presets:
+- key: medium_membership
+  name: Medium Membership
+  company: medium
+  category: music-reading
+  icon: doc
+  color: '#000000'
+  url: https://medium.com/membership
+  currency: USD
+  unit: year
+  count: 1
+  price: 50.0
+  supports_stacked_tiers: false
+  aliases:
+  - Medium
+  - Medium Member
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Medium Membership Monthly
+  - label: Annual
+    price: 50.0
+    unit: year
+    display_name: Medium Membership Annual

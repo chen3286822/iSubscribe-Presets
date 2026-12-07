@@ -1,0 +1,27 @@
+companies:
+  zendesk:
+    zh: Zendesk
+    en: Zendesk
+    zh_sort: zendesk
+    en_sort: zendesk
+presets:
+- key: zendesk
+  name: Zendesk
+  company: zendesk
+  category: tools
+  icon: sparkles
+  color: '#03363D'
+  url: https://www.zendesk.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Zendesk Support
+  - Zendesk Suite
+  plans:
+  - label: Standard
+    price: 19.0
+    unit: month
+    display_name: Zendesk Suite Team

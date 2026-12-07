@@ -1,0 +1,26 @@
+companies:
+  zerotier:
+    zh: ZeroTier
+    en: ZeroTier
+    zh_sort: zerotier
+    en_sort: zerotier
+presets:
+- key: zerotier
+  name: ZeroTier
+  company: zerotier
+  category: network
+  icon: wifi
+  color: '#FF8C00'
+  url: https://www.zerotier.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - ZeroTier
+  plans:
+  - label: Professional
+    price: 5.0
+    unit: month
+    display_name: ZeroTier Professional

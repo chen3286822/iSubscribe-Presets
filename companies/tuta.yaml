@@ -1,0 +1,31 @@
+companies:
+  tuta:
+    zh: Tuta
+    en: Tuta
+    zh_sort: tuta
+    en_sort: tuta
+presets:
+- key: tuta
+  name: Tuta Mail
+  company: tuta
+  category: cloud
+  icon: lock
+  color: '#5A2D82'
+  url: https://tuta.com/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 3.0
+  supports_stacked_tiers: false
+  aliases:
+  - tutanota
+  - tuta
+  plans:
+  - label: Revolutionary
+    price: 3.0
+    unit: month
+    display_name: Tuta Revolutionary 月卡
+  - label: Legend
+    price: 8.0
+    unit: month
+    display_name: Tuta Legend 月卡

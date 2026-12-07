@@ -1,0 +1,31 @@
+companies:
+  oura:
+    zh: Oura
+    en: Oura
+    zh_sort: oura
+    en_sort: oura
+presets:
+- key: oura_membership
+  name: Oura Membership
+  company: oura
+  category: fitness
+  icon: fitness
+  color: '#000000'
+  url: https://ouraring.com/membership
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - Oura会员
+  - Oura Ring Membership
+  plans:
+  - label: 月付
+    price: 5.99
+    unit: month
+    display_name: Oura Membership 月卡
+  - label: 年付
+    price: 69.99
+    unit: year
+    display_name: Oura Membership 年卡

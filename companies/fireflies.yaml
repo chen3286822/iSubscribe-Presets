@@ -1,0 +1,39 @@
+companies:
+  fireflies:
+    zh: Fireflies.ai
+    en: Fireflies.ai
+    zh_sort: fireflies
+    en_sort: fireflies.ai
+presets:
+- key: fireflies_ai
+  name: Fireflies.ai Pro
+  company: fireflies
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://fireflies.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - Fireflies
+  - Fireflies.ai
+  plans:
+  - label: Pro Monthly
+    price: 18.0
+    unit: month
+    display_name: Fireflies.ai Pro Monthly
+  - label: Pro Annual
+    price: 10.0
+    unit: year
+    display_name: Fireflies.ai Pro Annual
+  - label: Business Monthly
+    price: 29.0
+    unit: month
+    display_name: Fireflies.ai Business Monthly
+  - label: Business Annual
+    price: 19.0
+    unit: year
+    display_name: Fireflies.ai Business Annual

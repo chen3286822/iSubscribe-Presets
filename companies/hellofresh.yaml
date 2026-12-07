@@ -1,0 +1,26 @@
+companies:
+  hellofresh:
+    zh: HelloFresh
+    en: HelloFresh
+    zh_sort: hellofresh
+    en_sort: hellofresh
+presets:
+- key: hellofresh
+  name: HelloFresh Plan
+  company: hellofresh
+  category: dining
+  icon: dining
+  color: '#94C11F'
+  url: https://www.hellofresh.com
+  currency: USD
+  unit: week
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - HelloFresh
+  plans:
+  - label: Weekly Box
+    price: 60.0
+    unit: week
+    display_name: HelloFresh Weekly Box

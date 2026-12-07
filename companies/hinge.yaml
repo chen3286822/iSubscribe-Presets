@@ -1,0 +1,34 @@
+companies:
+  hinge:
+    zh: Hinge
+    en: Hinge
+    zh_sort: hinge
+    en_sort: hinge
+presets:
+- key: hingex
+  name: HingeX
+  company: hinge
+  category: social
+  icon: social
+  color: '#3A1F5D'
+  url: https://hinge.co
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - HingeX
+  plans:
+  - label: 1 Month
+    price: 49.99
+    unit: month
+    display_name: HingeX 1 Month
+  - label: 3 Months
+    price: 33.33
+    unit: month
+    display_name: HingeX 3 Months
+  - label: 6 Months
+    price: 24.99
+    unit: month
+    display_name: HingeX 6 Months

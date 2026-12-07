@@ -1,0 +1,26 @@
+companies:
+  procreate:
+    zh: Procreate
+    en: Procreate
+    zh_sort: procreate
+    en_sort: procreate
+presets:
+- key: procreate_dreams
+  name: Procreate Dreams
+  company: procreate
+  category: tools
+  icon: film
+  color: '#171717'
+  url: https://procreate.com/dreams
+  currency: USD
+  unit: once
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Procreate Dreams
+  plans:
+  - label: One-time
+    price: 19.99
+    unit: once
+    display_name: Procreate Dreams 买断

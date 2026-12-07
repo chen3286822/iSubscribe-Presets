@@ -1,0 +1,30 @@
+companies:
+  waking_up:
+    zh: Waking Up
+    en: Waking Up
+    zh_sort: waking up
+    en_sort: waking up
+presets:
+- key: waking_up
+  name: Waking Up
+  company: waking_up
+  category: fitness
+  icon: brain
+  color: '#1A1A1A'
+  url: https://wakingup.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Waking Up Sam Harris
+  plans:
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: Waking Up Monthly
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Waking Up Annual

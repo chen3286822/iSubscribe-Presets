@@ -1,0 +1,26 @@
+companies:
+  wired:
+    zh: 连线
+    en: Wired
+    zh_sort: lianxian
+    en_sort: wired
+presets:
+- key: wired
+  name: Wired
+  company: wired
+  category: music-reading
+  icon: doc
+  color: '#000000'
+  url: https://www.wired.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Wired Magazine
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Wired Monthly

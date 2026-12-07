@@ -1,0 +1,31 @@
+companies:
+  hevy:
+    zh: Hevy
+    en: Hevy
+    zh_sort: hevy
+    en_sort: hevy
+presets:
+- key: hevy_pro
+  name: Hevy Pro
+  company: hevy
+  category: fitness
+  icon: fitness
+  color: '#2196F3'
+  url: https://www.hevy.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 3.99
+  supports_stacked_tiers: false
+  aliases:
+  - Hevy Workout Tracker
+  - Hevy Pro
+  plans:
+  - label: Monthly
+    price: 3.99
+    unit: month
+    display_name: Hevy Pro Monthly
+  - label: Annual
+    price: 23.99
+    unit: year
+    display_name: Hevy Pro Annual

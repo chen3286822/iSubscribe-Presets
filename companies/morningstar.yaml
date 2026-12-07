@@ -1,0 +1,26 @@
+companies:
+  morningstar:
+    zh: 晨星
+    en: Morningstar
+    zh_sort: chenxing
+    en_sort: morningstar
+presets:
+- key: morningstar_investor
+  name: Morningstar Investor
+  company: morningstar
+  category: tools
+  icon: search
+  color: '#E55100'
+  url: https://www.morningstar.com/subscriptions
+  currency: USD
+  unit: year
+  count: 1
+  price: 249.0
+  supports_stacked_tiers: false
+  aliases:
+  - Morningstar Premium
+  plans:
+  - label: Annual
+    price: 249.0
+    unit: year
+    display_name: Morningstar Investor Annual

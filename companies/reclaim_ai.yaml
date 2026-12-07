@@ -1,0 +1,26 @@
+companies:
+  reclaim_ai:
+    zh: Reclaim.ai
+    en: Reclaim.ai
+    zh_sort: reclaim
+    en_sort: reclaim
+presets:
+- key: reclaim_ai
+  name: Reclaim.ai
+  company: reclaim_ai
+  category: ai
+  icon: sparkles
+  color: '#3B82F6'
+  url: https://reclaim.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Reclaim
+  plans:
+  - label: Monthly
+    price: 10.0
+    unit: month
+    display_name: Reclaim.ai Monthly Plan

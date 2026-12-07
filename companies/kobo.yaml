@@ -1,0 +1,26 @@
+companies:
+  kobo:
+    zh: 乐天Kobo
+    en: Rakuten Kobo
+    zh_sort: letiankobo
+    en_sort: rakuten kobo
+presets:
+- key: kobo_plus
+  name: Kobo Plus
+  company: kobo
+  category: music-reading
+  icon: book
+  color: '#BF1E2E'
+  url: https://www.kobo.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Kobo Plus
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Kobo Plus Monthly

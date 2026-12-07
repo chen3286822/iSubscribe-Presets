@@ -30,3 +30,78 @@ presets:
   - label: Duo
     price: 14.99
     display_name: Proton Duo
+- key: proton_drive
+  name: Proton Drive
+  company: proton
+  category: cloud
+  icon: lock
+  color: '#6D4AFF'
+  url: https://proton.me/drive/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 3.99
+  supports_stacked_tiers: false
+  aliases:
+  - Proton Drive Plus
+  plans:
+  - label: Drive Plus
+    price: 3.99
+    unit: month
+    display_name: Proton Drive Plus
+- key: proton_vpn
+  name: Proton VPN
+  company: proton
+  category: security
+  icon: credit_card
+  color: '#6D4AFF'
+  url: https://protonvpn.com/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - ProtonVPN
+  - Proton VPN Plus
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Proton VPN Monthly
+  - label: 1-Year
+    price: 5.99
+    unit: year
+    display_name: Proton VPN 1-Year
+  - label: 2-Year
+    price: 4.99
+    unit: year
+    display_name: Proton VPN 2-Year
+- key: proton_pass
+  name: Proton Pass
+  company: proton
+  category: security
+  icon: lock
+  color: '#6D4AFF'
+  url: https://proton.me/pass/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - ProtonPass
+  - Proton Pass Plus
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Proton Pass Monthly
+  - label: 1-Year
+    price: 2.49
+    unit: year
+    display_name: Proton Pass 1-Year
+  - label: 2-Year
+    price: 1.99
+    unit: year
+    display_name: Proton Pass 2-Year

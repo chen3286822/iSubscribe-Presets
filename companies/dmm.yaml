@@ -1,0 +1,31 @@
+companies:
+  dmm:
+    zh: DMM
+    en: DMM
+    zh_sort: dmm
+    en_sort: dmm
+presets:
+- key: dmm_premium
+  name: DMM Premium
+  company: dmm
+  category: entertainment
+  icon: play
+  color: '#0099FF'
+  url: https://www.dmm.com/rental/
+  currency: JPY
+  unit: month
+  count: 1
+  price: 550.0
+  supports_stacked_tiers: false
+  aliases:
+  - DMM Premium
+  - DMM TV
+  plans:
+  - label: Monthly
+    price: 550.0
+    unit: month
+    display_name: DMM Premium Monthly
+  - label: Annual
+    price: 5500.0
+    unit: year
+    display_name: DMM Premium Annual

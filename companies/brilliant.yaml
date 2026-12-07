@@ -1,0 +1,38 @@
+companies:
+  brilliant:
+    zh: Brilliant
+    en: Brilliant
+    zh_sort: brilliant
+    en_sort: brilliant
+presets:
+- key: brilliant
+  name: Brilliant Premium
+  company: brilliant
+  category: music-reading
+  icon: sparkles
+  color: '#022539'
+  url: https://brilliant.org/premium/
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Brilliant.org
+  plans:
+  - label: Individual Monthly
+    price: 20.0
+    unit: month
+    display_name: Brilliant Individual Monthly
+  - label: Individual Annual
+    price: 192.0
+    unit: year
+    display_name: Brilliant Individual Annual
+  - label: Family Monthly
+    price: 40.0
+    unit: month
+    display_name: Brilliant Family Monthly
+  - label: Family Annual
+    price: 384.0
+    unit: year
+    display_name: Brilliant Family Annual

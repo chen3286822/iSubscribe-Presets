@@ -1,0 +1,34 @@
+companies:
+  sketch:
+    zh: Sketch
+    en: Sketch
+    zh_sort: sketch
+    en_sort: sketch
+presets:
+- key: sketch
+  name: Sketch
+  company: sketch
+  category: tools
+  icon: palette
+  color: '#FDAD00'
+  url: https://www.sketch.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.0
+  supports_stacked_tiers: false
+  aliases:
+  - sketch app
+  plans:
+  - label: Standard
+    price: 12.0
+    unit: month
+    display_name: Sketch Standard
+  - label: Professional
+    price: 24.0
+    unit: month
+    display_name: Sketch Professional
+  - label: Enterprise
+    price: 44.0
+    unit: month
+    display_name: Sketch Enterprise

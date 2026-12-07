@@ -1,0 +1,26 @@
+companies:
+  ia_writer:
+    zh: iA Writer
+    en: iA Writer
+    zh_sort: ia_writer
+    en_sort: ia_writer
+presets:
+- key: ia_writer
+  name: iA Writer
+  company: ia_writer
+  category: tools
+  icon: doc
+  color: '#2563EB'
+  url: https://ia.net/writer
+  currency: USD
+  unit: once
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - iA Writer
+  plans:
+  - label: 买断制
+    price: 49.99
+    unit: once
+    display_name: iA Writer 买断制

@@ -1,0 +1,31 @@
+companies:
+  sleep_cycle:
+    zh: Sleep Cycle
+    en: Sleep Cycle
+    zh_sort: sleep_cycle
+    en_sort: sleep cycle
+presets:
+- key: sleep_cycle_premium
+  name: Sleep Cycle Premium
+  company: sleep_cycle
+  category: fitness
+  icon: fitness
+  color: '#002B49'
+  url: https://www.sleepcycle.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Sleep Cycle
+  - Sleep Cycle Premium
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Sleep Cycle Premium Monthly
+  - label: Annual
+    price: 39.99
+    unit: year
+    display_name: Sleep Cycle Premium Annual

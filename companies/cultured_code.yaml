@@ -1,0 +1,26 @@
+companies:
+  cultured_code:
+    zh: Cultured Code
+    en: Cultured Code
+    zh_sort: cultured_code
+    en_sort: cultured_code
+presets:
+- key: things_cloud
+  name: Things Cloud
+  company: cultured_code
+  category: tools
+  icon: doc
+  color: '#007AFF'
+  url: https://culturedcode.com/things/
+  currency: USD
+  unit: once
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Things 3 Cloud
+  plans:
+  - label: 一次性买断
+    price: 9.99
+    unit: once
+    display_name: Things Cloud 同步服务

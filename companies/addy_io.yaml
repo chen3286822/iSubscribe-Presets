@@ -1,0 +1,30 @@
+companies:
+  addy_io:
+    zh: Addy.io
+    en: Addy.io
+    zh_sort: addy_io
+    en_sort: addy_io
+presets:
+- key: addy_io
+  name: Addy.io
+  company: addy_io
+  category: security
+  icon: lock
+  color: '#6366F1'
+  url: https://addy.io
+  currency: USD
+  unit: year
+  count: 1
+  price: 12.0
+  supports_stacked_tiers: false
+  aliases:
+  - anonaddy
+  plans:
+  - label: Monthly
+    price: 1.49
+    unit: month
+    display_name: Addy.io Monthly
+  - label: Annual
+    price: 12.0
+    unit: year
+    display_name: Addy.io Annual

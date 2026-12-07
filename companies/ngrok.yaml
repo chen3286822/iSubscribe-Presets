@@ -1,0 +1,30 @@
+companies:
+  ngrok:
+    zh: ngrok
+    en: ngrok
+    zh_sort: ngrok
+    en_sort: ngrok
+presets:
+- key: ngrok
+  name: ngrok
+  company: ngrok
+  category: network
+  icon: globe
+  color: '#1F1E37'
+  url: https://ngrok.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - ngrok
+  plans:
+  - label: Hobbyist
+    price: 10.0
+    unit: month
+    display_name: ngrok Hobbyist
+  - label: Pay-as-you-go
+    price: 20.0
+    unit: month
+    display_name: ngrok Pay-as-you-go

@@ -1,0 +1,27 @@
+companies:
+  streamlabs:
+    zh: Streamlabs
+    en: Streamlabs
+    zh_sort: streamlabs
+    en_sort: streamlabs
+presets:
+- key: streamlabs_ultra
+  name: Streamlabs Ultra
+  company: streamlabs
+  category: entertainment
+  icon: play
+  color: '#312244'
+  url: https://streamlabs.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Streamlabs
+  - Ultra
+  plans:
+  - label: Monthly
+    price: 19.0
+    unit: month
+    display_name: Streamlabs Ultra Monthly

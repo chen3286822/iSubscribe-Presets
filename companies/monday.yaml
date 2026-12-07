@@ -1,0 +1,35 @@
+companies:
+  monday:
+    zh: monday.com
+    en: monday.com
+    zh_sort: monday
+    en_sort: monday
+presets:
+- key: monday
+  name: monday.com
+  company: monday
+  category: tools
+  icon: apps
+  color: '#FF3D57'
+  url: https://monday.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - monday.com
+  - Monday
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: monday.com Free
+  - label: Basic
+    price: 9.0
+    unit: month
+    display_name: monday.com Basic
+  - label: Standard
+    price: 12.0
+    unit: month
+    display_name: monday.com Standard

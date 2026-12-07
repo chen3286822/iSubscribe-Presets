@@ -1,0 +1,27 @@
+companies:
+  linode:
+    zh: Linode (Akamai)
+    en: Linode (Akamai)
+    zh_sort: linode
+    en_sort: linode
+presets:
+- key: linode
+  name: Linode
+  company: linode
+  category: cloud
+  icon: server
+  color: '#00A95C'
+  url: https://www.linode.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Akamai Linode
+  - Linode Cloud
+  plans:
+  - label: Nanode 1GB
+    price: 5.0
+    unit: month
+    display_name: Linode Nanode 1GB
