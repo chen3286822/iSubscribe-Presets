@@ -53,7 +53,7 @@ presets:
   name: Proton VPN
   company: proton
   category: security
-  icon: credit_card
+  icon: lock
   color: '#6D4AFF'
   url: https://protonvpn.com/pricing
   currency: EUR
@@ -70,13 +70,14 @@ presets:
     unit: month
     display_name: Proton VPN Monthly
   - label: 1-Year
-    price: 5.99
+    price: 71.88
     unit: year
     display_name: Proton VPN 1-Year
   - label: 2-Year
-    price: 4.99
+    price: 119.76
     unit: year
     display_name: Proton VPN 2-Year
+    count: 2
 - key: proton_pass
   name: Proton Pass
   company: proton
@@ -98,10 +99,11 @@ presets:
     unit: month
     display_name: Proton Pass Monthly
   - label: 1-Year
-    price: 2.49
+    price: 29.88
     unit: year
     display_name: Proton Pass 1-Year
   - label: 2-Year
-    price: 1.99
+    price: 47.76
     unit: year
     display_name: Proton Pass 2-Year
+    count: 2

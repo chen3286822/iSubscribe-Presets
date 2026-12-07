@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 2.19
+  price: 11.95
   supports_stacked_tiers: false
   aliases:
   - PIA VPN
@@ -28,3 +28,4 @@ presets:
     price: 79.15
     unit: year
     display_name: PIA VPN 3-Year Plan
+    count: 3

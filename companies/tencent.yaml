@@ -415,7 +415,7 @@ presets:
   color: '#1E3F66'
   url: https://pvp.qq.com/
   currency: CNY
-  unit: month
+  unit: once
   count: 1
   price: 38.8
   supports_stacked_tiers: false
@@ -439,7 +439,7 @@ presets:
   color: '#2A3439'
   url: https://gp.qq.com/
   currency: CNY
-  unit: month
+  unit: once
   count: 1
   price: 60.0
   supports_stacked_tiers: false

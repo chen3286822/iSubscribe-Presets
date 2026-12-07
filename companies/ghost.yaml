@@ -13,22 +13,22 @@ presets:
   color: '#007AFF'
   url: https://ghost.org/pricing/
   currency: USD
-  unit: month
+  unit: year
   count: 1
-  price: 18.0
+  price: 216.0
   supports_stacked_tiers: false
   aliases:
   - ghost
   plans:
   - label: Starter Yearly
-    price: 18.0
+    price: 216.0
     unit: year
     display_name: Ghost Starter Yearly
   - label: Publisher Yearly
-    price: 29.0
+    price: 348.0
     unit: year
     display_name: Ghost Publisher Yearly
   - label: Business Yearly
-    price: 199.0
+    price: 2388.0
     unit: year
     display_name: Ghost Business Yearly

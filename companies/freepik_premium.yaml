@@ -1,7 +1,7 @@
 companies:
   freepik_premium:
-    zh: Freepik Premium
-    en: Freepik Premium
+    zh: Freepik
+    en: Freepik
     zh_sort: freepik_premium
     en_sort: freepik_premium
 presets:
@@ -13,15 +13,15 @@ presets:
   color: '#1273DE'
   url: https://www.freepik.com/pricing
   currency: USD
-  unit: month
+  unit: year
   count: 1
-  price: 14.5
+  price: 174.0
   supports_stacked_tiers: false
   aliases:
   - Freepik
   - Freepik Premium
   plans:
   - label: Annual Plan
-    price: 14.5
+    price: 174.0
     unit: year
     display_name: Freepik Premium Annual Plan

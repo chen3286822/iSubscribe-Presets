@@ -25,6 +25,6 @@ presets:
     unit: month
     display_name: Kit Creator Monthly
   - label: Creator Yearly
-    price: 25.0
+    price: 300.0
     unit: year
     display_name: Kit Creator Yearly

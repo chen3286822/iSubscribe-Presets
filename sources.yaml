@@ -447,7 +447,7 @@ sources:
   country: cn
   region_note: CN CNY standard plans
 - key: ningmeng_jizhang
-  pricing_url: https://qian.netease.com/
+  pricing_url: https://www.lemonpiggy.com
   app_store_id: '1614624894'
   country: cn
   region_note: CN CNY standard plans
@@ -460,7 +460,7 @@ sources:
   pricing_url: https://www.metro.cn/
   region_note: CN CNY standard plans
 - key: dingdong_green_card
-  pricing_url: https://www.dingdongmcc.com/
+  pricing_url: https://www.100.me
   region_note: CN CNY standard plans
 - key: pupu_vip
   pricing_url: https://www.pupu.cn/
@@ -535,7 +535,7 @@ sources:
   pricing_url: https://www.heytea.com
   region_note: CN CNY standard plans
 - key: nayuki_membership
-  pricing_url: https://www.nayuki.com
+  pricing_url: https://www.naixuecha.com
   region_note: CN CNY standard plans
 - key: mxbc_sweet_card
   pricing_url: https://www.mxbc.com
@@ -543,7 +543,7 @@ sources:
   country: cn
   region_note: CN CNY standard plans
 - key: tastings_vip
-  pricing_url: https://www.tastings.cn
+  pricing_url: https://www.tasiting.com
   region_note: CN CNY standard plans
 - key: dominos_vip
   pricing_url: https://www.dominos.com.cn
@@ -551,7 +551,7 @@ sources:
   country: cn
   region_note: CN CNY standard plans
 - key: laoxiangji_monthly
-  pricing_url: https://www.lxj.com
+  pricing_url: https://www.lxjchina.cn
   region_note: CN CNY standard plans
 - key: yoshinoya_vip
   pricing_url: https://www.yoshinoya.com.cn
@@ -638,7 +638,7 @@ sources:
   country: cn
   region_note: CN CNY standard plans
 - key: china_broadnet_5g
-  pricing_url: https://www.10999.com.cn
+  pricing_url: https://www.10099.com.cn
   app_store_id: '583700738'
   country: cn
   region_note: CN CNY standard plans
@@ -688,7 +688,7 @@ sources:
   country: cn
   region_note: CN CNY standard plans
 - key: bubei_words
-  pricing_url: https://bubei.com/
+  pricing_url: https://www.bbdc.cn
   app_store_id: '698570469'
   country: cn
   region_note: CN CNY standard plans
@@ -993,11 +993,6 @@ sources:
   app_store_id: '6502848368'
   country: us
   region_note: US USD standard plans
-- key: pocket_premium
-  pricing_url: https://getpocket.com/premium
-  app_store_id: '6761221765'
-  country: us
-  region_note: US USD standard plans
 - key: instapaper_premium
   pricing_url: https://www.instapaper.com/premium
   region_note: US USD standard plans
@@ -1020,7 +1015,7 @@ sources:
   pricing_url: https://ticktick.com/upgrade
   app_store_id: '626144601'
   country: us
-  region_note: US CNY standard plans
+  region_note: US USD standard plans
 - key: things_cloud
   pricing_url: https://culturedcode.com/things/
   app_store_id: '6499209395'
@@ -1490,11 +1485,6 @@ sources:
 - key: cloudflare_pro
   pricing_url: https://www.cloudflare.com/plans/
   app_store_id: '6443476492'
-  country: us
-  region_note: US USD standard plans
-- key: cloudflare_domains
-  pricing_url: https://www.cloudflare.com/products/registrar/
-  app_store_id: '6743181258'
   country: us
   region_note: US USD standard plans
 - key: render

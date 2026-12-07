@@ -25,10 +25,12 @@ presets:
     unit: month
     display_name: HingeX 1 Month
   - label: 3 Months
-    price: 33.33
+    price: 99.99
     unit: month
     display_name: HingeX 3 Months
+    count: 3
   - label: 6 Months
-    price: 24.99
+    price: 149.94
     unit: month
     display_name: HingeX 6 Months
+    count: 6

@@ -1,7 +1,7 @@
 companies:
   tastings:
     zh: 塔斯汀
-    en: Tastings
+    en: Tastien
     zh_sort: tasting
     en_sort: tastings
 presets:
@@ -11,7 +11,7 @@ presets:
   category: dining
   icon: dining
   color: '#D32F2F'
-  url: https://www.tastings.cn
+  url: https://www.tasiting.com
   currency: CNY
   unit: month
   count: 1

@@ -37,10 +37,14 @@ presets:
   - Lightroom
   - LR
   plans:
-  - label: Annual
+  - label: Annual (Paid Monthly)
     price: 9.99
+    unit: month
+    display_name: Adobe Lightroom Annual (Paid Monthly)
+  - label: Annual (Prepaid)
+    price: 119.88
     unit: year
-    display_name: Adobe Lightroom Annual Plan
+    display_name: Adobe Lightroom Annual (Prepaid)
 - key: adobe_acrobat_pro
   name: Adobe Acrobat Pro
   company: adobe
@@ -57,10 +61,14 @@ presets:
   - Acrobat Pro
   - Adobe PDF
   plans:
-  - label: Annual
+  - label: Annual (Paid Monthly)
     price: 19.99
+    unit: month
+    display_name: Adobe Acrobat Pro Annual (Paid Monthly)
+  - label: Annual (Prepaid)
+    price: 239.88
     unit: year
-    display_name: Adobe Acrobat Pro Annual Plan
+    display_name: Adobe Acrobat Pro Annual (Prepaid)
 - key: adobe_express
   name: Adobe Express
   company: adobe

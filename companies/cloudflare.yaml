@@ -20,6 +20,8 @@ presets:
   - cloudflare
   - cf
   - 域名
+  - Cloudflare Domains
+  - Cloudflare Registrar
 - key: cloudflare_pro
   name: Cloudflare Pro
   company: cloudflare
@@ -41,26 +43,6 @@ presets:
     unit: month
     display_name: Cloudflare Pro Monthly
   - label: Annual
-    price: 20.0
+    price: 240.0
     unit: year
     display_name: Cloudflare Pro Annual
-- key: cloudflare_domains
-  name: Cloudflare Domains
-  company: cloudflare
-  category: network
-  icon: globe
-  color: '#F38020'
-  url: https://www.cloudflare.com/products/registrar/
-  currency: USD
-  unit: year
-  count: 1
-  price: 10.0
-  supports_stacked_tiers: false
-  aliases:
-  - Cloudflare Registrar
-  - Cloudflare Domains
-  plans:
-  - label: Annual
-    price: 10.0
-    unit: year
-    display_name: Cloudflare Domains Annual

@@ -9,13 +9,13 @@ presets:
   name: Spline
   company: spline
   category: tools
-  icon: credit_card
+  icon: palette
   color: '#000000'
   url: https://spline.design/pricing
   currency: USD
-  unit: month
+  unit: year
   count: 1
-  price: 6.0
+  price: 72.0
   supports_stacked_tiers: false
   aliases:
   - Spline 3D

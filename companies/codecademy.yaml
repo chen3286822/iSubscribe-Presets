@@ -26,7 +26,7 @@ presets:
     unit: month
     display_name: Codecademy Plus 月付
   - label: Plus 年付
-    price: 14.99
+    price: 179.88
     unit: year
     display_name: Codecademy Plus 年付
   - label: Pro 月付
@@ -34,6 +34,6 @@ presets:
     unit: month
     display_name: Codecademy Pro 月付
   - label: Pro 年付
-    price: 19.99
+    price: 239.88
     unit: year
     display_name: Codecademy Pro 年付

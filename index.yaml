@@ -263,6 +263,7 @@ includes:
 - companies/laoxiangji.yaml
 - companies/leigod.yaml
 - companies/lemon_squeezy.yaml
+- companies/lemonpiggy.yaml
 - companies/lenovo.yaml
 - companies/leoao.yaml
 - companies/leonardo_ai.yaml
@@ -376,7 +377,6 @@ includes:
 - companies/planetscale.yaml
 - companies/plausible.yaml
 - companies/plex.yaml
-- companies/pocket.yaml
 - companies/pocket_casts.yaml
 - companies/pocketsmith.yaml
 - companies/poe.yaml
@@ -495,7 +495,6 @@ includes:
 - companies/the_information.yaml
 - companies/the_new_york_times.yaml
 - companies/the_new_yorker.yaml
-- companies/ticktick.yaml
 - companies/tidal.yaml
 - companies/tinder.yaml
 - companies/todoist.yaml
@@ -521,7 +520,6 @@ includes:
 - companies/unext.yaml
 - companies/upstash.yaml
 - companies/upyun.yaml
-- companies/v0.yaml
 - companies/vercel.yaml
 - companies/vimeo.yaml
 - companies/vip.yaml

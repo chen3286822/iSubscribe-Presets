@@ -13,19 +13,19 @@ presets:
   color: '#EA580C'
   url: https://n8n.io/pricing/
   currency: EUR
-  unit: month
+  unit: year
   count: 1
-  price: 20.0
+  price: 240.0
   supports_stacked_tiers: false
   aliases:
   - n8n
   - n8n Cloud
   plans:
   - label: Starter
-    price: 20.0
+    price: 240.0
     unit: year
     display_name: n8n Starter Annual
   - label: Pro
-    price: 50.0
+    price: 600.0
     unit: year
     display_name: n8n Pro Annual

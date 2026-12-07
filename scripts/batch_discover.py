@@ -258,7 +258,7 @@ def call_llm_batch(
         "Rules:\n"
         "1. Only reuse an existing company_key from existing_companies if the service is TRULY owned by that parent company. NEVER force an unrelated brand into an existing company, and NEVER put branded services into 'generic'.\n"
         "2. For region='cn', prefer CNY and Mainland China official list pricing; for region='global', prefer USD/HKD/EUR standard list pricing. Do NOT include temporary first-month promo/trial discount plans.\n"
-        "3. Include realistic standard plans[] (up to 4 common tiers). Whenever a plan's billing cycle differs from the outer preset unit (e.g., an annual plan inside a monthly preset), you MUST explicitly set `unit: \"year\"` (or `\"month\"`) on that plan!\n"
+        "3. Include realistic standard plans[] (up to 4 common tiers). Whenever a plan's billing cycle differs from the outer preset unit (e.g., an annual plan inside a monthly preset), you MUST explicitly set `unit: \"year\"` (or `\"month\"`) on that plan! Furthermore, `price` on any `year`, multi-month, or multi-year plan MUST be the actual total charge per billing period (e.g., $180.0 with `unit: \"year\"`, NEVER a monthly-equivalent marketing price like $15/mo billed annually), and multi-month/multi-year plans (e.g., 3 Months, 6 Months, 2-Year, 3-Year) MUST include explicit `count` (`3`, `6`, `2`, `3`). When paid tiers exist, the outer preset `price` MUST be the primary paid tier's price (never 0.0 Free tier).\n"
         "4. Every plan's `display_name` MUST include the brand/service name (e.g. '小宇宙播客会员 年卡', NEVER bare '连续包月' or 'VIP年卡').\n"
         "5. Set `supports_stacked_tiers: false` unless the service genuinely has >=2 stacked hierarchical membership tiers (e.g. SVIP containing VIP) AND you provide those tiers in `tiers[]`.\n"
         "6. Return STRICT JSON ONLY matching:\n"
@@ -318,8 +318,9 @@ def call_llm_batch(
 
     payload = json.dumps(body_obj).encode("utf-8")
     last_exc: Exception | None = None
-    body: dict[str, Any] | None = None
+    parsed: Any = None
     backoff_delays = [6, 14, 28]
+    json_retries = 0
     for attempt in range(4):
         req = urllib.request.Request(
             endpoint,
@@ -333,6 +334,10 @@ def call_llm_batch(
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
+            content = body["choices"][0]["message"]["content"].strip()
+            if content.startswith("```"):
+                content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.DOTALL)
+            parsed = json.loads(content)
             break
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:350]
@@ -351,14 +356,19 @@ def call_llm_batch(
                 time.sleep(wait_s)
                 continue
             raise
+        except json.JSONDecodeError as exc:
+            last_exc = exc
+            if json_retries < 2 and attempt < 3:
+                json_retries += 1
+                wait_s = 3.0 + random.uniform(0.5, 1.5)
+                print(f"  Retrying batch after JSONDecodeError ({exc}) in {wait_s:.1f}s...")
+                time.sleep(wait_s)
+                continue
+            raise
 
-    if body is None:
+    if parsed is None:
         raise last_exc or RuntimeError("Empty LLM response")
 
-    content = body["choices"][0]["message"]["content"].strip()
-    if content.startswith("```"):
-        content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.DOTALL)
-    parsed = json.loads(content)
     if isinstance(parsed, dict) and isinstance(parsed.get("items"), list):
         return [x for x in parsed["items"] if isinstance(x, dict)]
     if isinstance(parsed, dict) and "preset" in parsed:
@@ -465,18 +475,23 @@ def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
 
         raw_dn = str(pl.get("display_name") or pl.get("displayName") or "").strip()
         hint_text = f"{label} {raw_dn}"
+        has_annual = bool(ANNUAL_HINT_RE.search(hint_text))
+        has_monthly = bool(MONTHLY_HINT_RE.search(hint_text))
+        explicit_unit = str(pl.get("unit") or "").strip().lower()
         if SEMIANNUAL_HINT_RE.search(hint_text):
             p_out["unit"] = "month"
             p_out["count"] = 6
         elif QUARTERLY_HINT_RE.search(hint_text):
             p_out["unit"] = "month"
             p_out["count"] = 3
-        elif ANNUAL_HINT_RE.search(hint_text):
+        elif has_annual and has_monthly:
+            p_out["unit"] = explicit_unit if explicit_unit in {"month", "year"} else out["unit"]
+        elif has_annual:
             p_out["unit"] = "year"
-        elif MONTHLY_HINT_RE.search(hint_text):
+        elif has_monthly:
             p_out["unit"] = "month"
-        elif pl.get("unit") in {"day", "week", "month", "year", "once"}:
-            p_out["unit"] = pl["unit"]
+        elif explicit_unit in {"day", "week", "month", "year", "once"}:
+            p_out["unit"] = explicit_unit
         else:
             p_out["unit"] = out["unit"]
 

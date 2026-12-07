@@ -14,25 +14,29 @@ presets:
   url: https://www.mintmobile.com/plans/
   currency: USD
   unit: month
-  count: 1
-  price: 15.0
+  count: 3
+  price: 45.0
   supports_stacked_tiers: false
   aliases:
   - Mint
   plans:
   - label: 5GB 3-Month
-    price: 15.0
+    price: 45.0
     unit: month
     display_name: Mint Mobile 5GB Plan
+    count: 3
   - label: 15GB 3-Month
-    price: 20.0
+    price: 60.0
     unit: month
     display_name: Mint Mobile 15GB Plan
+    count: 3
   - label: 20GB 3-Month
-    price: 25.0
+    price: 75.0
     unit: month
     display_name: Mint Mobile 20GB Plan
+    count: 3
   - label: Unlimited 3-Month
-    price: 30.0
+    price: 90.0
     unit: month
     display_name: Mint Mobile Unlimited Plan
+    count: 3

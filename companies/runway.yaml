@@ -21,15 +21,19 @@ presets:
   - RunwayML
   - Runway Gen
   plans:
+  - label: Standard Monthly
+    price: 15.0
+    unit: month
+    display_name: Runway Standard 月付
   - label: Standard
-    price: 12.0
+    price: 144.0
     unit: year
     display_name: Runway Standard (年付)
   - label: Pro
-    price: 28.0
+    price: 336.0
     unit: year
     display_name: Runway Pro (年付)
   - label: Max
-    price: 76.0
+    price: 912.0
     unit: year
     display_name: Runway Max (年付)

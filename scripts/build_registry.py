@@ -179,6 +179,8 @@ def validate_preset_item(
                 eff_count = 1
             dn = str(plan.get("display_name") or plan.get("displayName") or "").strip()
             hint_text = f"{label} {dn}"
+            has_annual = bool(ANNUAL_HINT_RE.search(hint_text))
+            has_monthly = bool(MONTHLY_HINT_RE.search(hint_text))
             if SEMIANNUAL_HINT_RE.search(hint_text):
                 if eff_unit != "month" or eff_count != 6:
                     errors.append(
@@ -189,11 +191,16 @@ def validate_preset_item(
                     errors.append(
                         f"{source_label} ({key}): plans[{idx}] '{label}' indicates quarterly billing but effective cycle is '{eff_count} {eff_unit}'"
                     )
-            elif ANNUAL_HINT_RE.search(hint_text) and eff_unit != "year":
+            elif has_annual and has_monthly:
+                if eff_unit not in {"month", "year"}:
+                    errors.append(
+                        f"{source_label} ({key}): plans[{idx}] '{label}' indicates monthly/annual billing but effective unit is '{eff_unit}'"
+                    )
+            elif has_annual and eff_unit != "year":
                 errors.append(
                     f"{source_label} ({key}): plans[{idx}] '{label}' indicates annual billing but effective unit is '{eff_unit}'"
                 )
-            elif MONTHLY_HINT_RE.search(hint_text) and eff_unit != "month":
+            elif has_monthly and eff_unit != "month":
                 errors.append(
                     f"{source_label} ({key}): plans[{idx}] '{label}' indicates monthly billing but effective unit is '{eff_unit}'"
                 )

@@ -13,9 +13,9 @@ presets:
   color: '#00205B'
   url: https://www.expressvpn.com/order
   currency: USD
-  unit: month
-  count: 1
-  price: 2.99
+  unit: year
+  count: 2
+  price: 83.72
   supports_stacked_tiers: false
   aliases:
   - Express VPN
@@ -24,15 +24,19 @@ presets:
     price: 83.72
     unit: year
     display_name: ExpressVPN Basic 2-Year Plan
+    count: 2
   - label: Advanced 2-Year
     price: 125.72
     unit: year
     display_name: ExpressVPN Advanced 2-Year Plan
+    count: 2
   - label: Express Pro 2-Year
     price: 209.72
     unit: year
     display_name: ExpressVPN Express Pro 2-Year Plan
+    count: 2
   - label: VIP 2-Year
     price: 237.72
     unit: year
     display_name: ExpressVPN VIP 2-Year Plan
+    count: 2

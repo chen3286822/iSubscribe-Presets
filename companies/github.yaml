@@ -36,7 +36,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 0.0
+  price: 4.0
   supports_stacked_tiers: false
   aliases:
   - GitHub
@@ -47,6 +47,10 @@ presets:
     price: 0.0
     unit: month
     display_name: GitHub Free
+  - label: Pro
+    price: 4.0
+    unit: month
+    display_name: GitHub Pro
   - label: Team
     price: 4.0
     unit: month

@@ -32,6 +32,7 @@ presets:
     price: 79.99
     unit: month
     display_name: Bumble Premium 3 Months
+    count: 3
   - label: Lifetime
     price: 229.99
     unit: once

@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 2.19
+  price: 12.99
   supports_stacked_tiers: false
   aliases:
   - CyberGhost
@@ -28,3 +28,4 @@ presets:
     price: 52.56
     unit: year
     display_name: CyberGhost VPN 2-Year Plan
+    count: 2

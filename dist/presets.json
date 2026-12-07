@@ -948,8 +948,8 @@
       "en_sort": "fit2cloud"
     },
     "flaticon_premium": {
-      "zh": "Flaticon Premium",
-      "en": "Flaticon Premium",
+      "zh": "Flaticon",
+      "en": "Flaticon",
       "zh_sort": "flaticon_premium",
       "en_sort": "flaticon_premium"
     },
@@ -1026,8 +1026,8 @@
       "en_sort": "freeletics"
     },
     "freepik_premium": {
-      "zh": "Freepik Premium",
-      "en": "Freepik Premium",
+      "zh": "Freepik",
+      "en": "Freepik",
       "zh_sort": "freepik_premium",
       "en_sort": "freepik_premium"
     },
@@ -1582,6 +1582,12 @@
       "en": "Lemon Squeezy",
       "zh_sort": "lemon_squeezy",
       "en_sort": "lemon_squeezy"
+    },
+    "lemonpiggy": {
+      "zh": "柠檬记账",
+      "en": "LemonPiggy",
+      "zh_sort": "ningmengjizhang",
+      "en_sort": "lemonpiggy"
     },
     "lenovo": {
       "zh": "联想",
@@ -2267,12 +2273,6 @@
       "zh_sort": "plex",
       "en_sort": "plex"
     },
-    "pocket": {
-      "zh": "Pocket",
-      "en": "Pocket",
-      "zh_sort": "pocket",
-      "en_sort": "pocket"
-    },
     "pocket_casts": {
       "zh": "Pocket Casts",
       "en": "Pocket Casts",
@@ -2490,8 +2490,8 @@
       "en_sort": "replicate"
     },
     "replit": {
-      "zh": "Replit Core",
-      "en": "Replit Core",
+      "zh": "Replit",
+      "en": "Replit",
       "zh_sort": "replit",
       "en_sort": "replit"
     },
@@ -2923,7 +2923,7 @@
     },
     "tastings": {
       "zh": "塔斯汀",
-      "en": "Tastings",
+      "en": "Tastien",
       "zh_sort": "tasting",
       "en_sort": "tastings"
     },
@@ -2986,12 +2986,6 @@
       "en": "The New Yorker",
       "zh_sort": "niuyueke",
       "en_sort": "the new yorker"
-    },
-    "ticktick": {
-      "zh": "滴答清单",
-      "en": "TickTick",
-      "zh_sort": "didaqingdan",
-      "en_sort": "ticktick"
     },
     "tidal": {
       "zh": "Tidal",
@@ -3142,12 +3136,6 @@
       "en": "Upyun",
       "zh_sort": "youpaiyun",
       "en_sort": "upyun"
-    },
-    "v0": {
-      "zh": "v0 by Vercel",
-      "en": "v0 by Vercel",
-      "zh_sort": "v0",
-      "en_sort": "v0"
     },
     "vercel": {
       "zh": "Vercel",
@@ -3740,10 +3728,16 @@
       ],
       "plans": [
         {
-          "label": "Annual",
+          "label": "Annual (Paid Monthly)",
           "price": 9.99,
+          "unit": "month",
+          "display_name": "Adobe Lightroom Annual (Paid Monthly)"
+        },
+        {
+          "label": "Annual (Prepaid)",
+          "price": 119.88,
           "unit": "year",
-          "display_name": "Adobe Lightroom Annual Plan"
+          "display_name": "Adobe Lightroom Annual (Prepaid)"
         }
       ]
     },
@@ -3766,10 +3760,16 @@
       ],
       "plans": [
         {
-          "label": "Annual",
+          "label": "Annual (Paid Monthly)",
           "price": 19.99,
+          "unit": "month",
+          "display_name": "Adobe Acrobat Pro Annual (Paid Monthly)"
+        },
+        {
+          "label": "Annual (Prepaid)",
+          "price": 239.88,
           "unit": "year",
-          "display_name": "Adobe Acrobat Pro Annual Plan"
+          "display_name": "Adobe Acrobat Pro Annual (Prepaid)"
         }
       ]
     },
@@ -3909,7 +3909,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 15.0,
+      "price": 24.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Akiflow"
@@ -3923,7 +3923,7 @@
         },
         {
           "label": "Annual",
-          "price": 15.0,
+          "price": 180.0,
           "unit": "year",
           "display_name": "Akiflow Annual"
         }
@@ -4647,7 +4647,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 49.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "amplitude"
@@ -5063,7 +5063,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 8.48,
       "supports_stacked_tiers": false,
       "aliases": [
         "Jira Software",
@@ -5095,7 +5095,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 5.78,
       "supports_stacked_tiers": false,
       "aliases": [
         "Atlassian Confluence"
@@ -5281,7 +5281,7 @@
       "category": "music-reading",
       "icon": "book",
       "color": "#2ECC71",
-      "url": "https://bubei.com/",
+      "url": "https://www.bbdc.cn",
       "currency": "CNY",
       "unit": "year",
       "count": 1,
@@ -5646,9 +5646,9 @@
       "color": "#00C16E",
       "url": "https://www.beautiful.ai/pricing",
       "currency": "USD",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 14.5,
+      "price": 144.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Beautiful AI"
@@ -5656,7 +5656,7 @@
       "plans": [
         {
           "label": "Pro Annual",
-          "price": 14.5,
+          "price": 144.0,
           "unit": "year",
           "display_name": "Beautiful.ai Pro Annual"
         }
@@ -5860,7 +5860,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 3.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Bitbucket",
@@ -6329,7 +6329,8 @@
           "label": "3 Months",
           "price": 79.99,
           "unit": "month",
-          "display_name": "Bumble Premium 3 Months"
+          "display_name": "Bumble Premium 3 Months",
+          "count": 3
         },
         {
           "label": "Lifetime",
@@ -7374,7 +7375,7 @@
       "category": "telecom",
       "icon": "phone",
       "color": "#E60012",
-      "url": "https://www.10999.com.cn",
+      "url": "https://www.10099.com.cn",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -7929,7 +7930,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 9.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "ClickUp Pricing"
@@ -7976,7 +7977,9 @@
       "aliases": [
         "cloudflare",
         "cf",
-        "域名"
+        "域名",
+        "Cloudflare Domains",
+        "Cloudflare Registrar"
       ]
     },
     {
@@ -8005,35 +8008,9 @@
         },
         {
           "label": "Annual",
-          "price": 20.0,
+          "price": 240.0,
           "unit": "year",
           "display_name": "Cloudflare Pro Annual"
-        }
-      ]
-    },
-    {
-      "key": "cloudflare_domains",
-      "name": "Cloudflare Domains",
-      "company": "cloudflare",
-      "category": "network",
-      "icon": "globe",
-      "color": "#F38020",
-      "url": "https://www.cloudflare.com/products/registrar/",
-      "currency": "USD",
-      "unit": "year",
-      "count": 1,
-      "price": 10.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "Cloudflare Registrar",
-        "Cloudflare Domains"
-      ],
-      "plans": [
-        {
-          "label": "Annual",
-          "price": 10.0,
-          "unit": "year",
-          "display_name": "Cloudflare Domains Annual"
         }
       ]
     },
@@ -8126,7 +8103,7 @@
         },
         {
           "label": "Plus 年付",
-          "price": 14.99,
+          "price": 179.88,
           "unit": "year",
           "display_name": "Codecademy Plus 年付"
         },
@@ -8138,7 +8115,7 @@
         },
         {
           "label": "Pro 年付",
-          "price": 19.99,
+          "price": 239.88,
           "unit": "year",
           "display_name": "Codecademy Pro 年付"
         }
@@ -8647,7 +8624,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 2.19,
+      "price": 12.99,
       "supports_stacked_tiers": false,
       "aliases": [
         "CyberGhost"
@@ -8663,7 +8640,8 @@
           "label": "2-Year",
           "price": 52.56,
           "unit": "year",
-          "display_name": "CyberGhost VPN 2-Year Plan"
+          "display_name": "CyberGhost VPN 2-Year Plan",
+          "count": 2
         }
       ]
     },
@@ -8878,9 +8856,9 @@
       "color": "#0F2B46",
       "url": "https://www.deepl.com/pro",
       "currency": "EUR",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 7.49,
+      "price": 89.88,
       "supports_stacked_tiers": false,
       "aliases": [
         "deepl",
@@ -8889,19 +8867,19 @@
       "plans": [
         {
           "label": "Individual 个人版（年付）",
-          "price": 7.49,
+          "price": 89.88,
           "unit": "year",
           "display_name": "DeepL Pro Individual 个人版（年付）"
         },
         {
           "label": "Team 团队版（年付）",
-          "price": 24.99,
+          "price": 299.88,
           "unit": "year",
           "display_name": "DeepL Pro Team 团队版（年付）"
         },
         {
           "label": "Business 商业版（年付）",
-          "price": 49.99,
+          "price": 599.88,
           "unit": "year",
           "display_name": "DeepL Pro Business 商业版（年付）"
         }
@@ -9057,7 +9035,7 @@
         },
         {
           "label": "Hobbyist Annual",
-          "price": 16.0,
+          "price": 192.0,
           "unit": "year",
           "display_name": "Descript Hobbyist 年卡"
         }
@@ -9122,6 +9100,38 @@
       ]
     },
     {
+      "key": "ticktick_premium",
+      "name": "TickTick Premium",
+      "company": "dida365",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#3399FF",
+      "url": "https://ticktick.com/upgrade",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 35.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "滴答清单高级会员",
+        "TickTick 高级版"
+      ],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 3.99,
+          "unit": "month",
+          "display_name": "TickTick Premium Monthly"
+        },
+        {
+          "label": "Annual",
+          "price": 35.99,
+          "unit": "year",
+          "display_name": "TickTick Premium Annual"
+        }
+      ]
+    },
+    {
       "key": "digitalocean",
       "name": "DigitalOcean",
       "company": "digitalocean",
@@ -9154,7 +9164,7 @@
       "category": "shopping",
       "icon": "bag",
       "color": "#39B54A",
-      "url": "https://www.dingdongmcc.com/",
+      "url": "https://www.100.me",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -9931,9 +9941,9 @@
       "color": "#00205B",
       "url": "https://www.expressvpn.com/order",
       "currency": "USD",
-      "unit": "month",
-      "count": 1,
-      "price": 2.99,
+      "unit": "year",
+      "count": 2,
+      "price": 83.72,
       "supports_stacked_tiers": false,
       "aliases": [
         "Express VPN"
@@ -9943,25 +9953,29 @@
           "label": "Basic 2-Year",
           "price": 83.72,
           "unit": "year",
-          "display_name": "ExpressVPN Basic 2-Year Plan"
+          "display_name": "ExpressVPN Basic 2-Year Plan",
+          "count": 2
         },
         {
           "label": "Advanced 2-Year",
           "price": 125.72,
           "unit": "year",
-          "display_name": "ExpressVPN Advanced 2-Year Plan"
+          "display_name": "ExpressVPN Advanced 2-Year Plan",
+          "count": 2
         },
         {
           "label": "Express Pro 2-Year",
           "price": 209.72,
           "unit": "year",
-          "display_name": "ExpressVPN Express Pro 2-Year Plan"
+          "display_name": "ExpressVPN Express Pro 2-Year Plan",
+          "count": 2
         },
         {
           "label": "VIP 2-Year",
           "price": 237.72,
           "unit": "year",
-          "display_name": "ExpressVPN VIP 2-Year Plan"
+          "display_name": "ExpressVPN VIP 2-Year Plan",
+          "count": 2
         }
       ]
     },
@@ -10283,7 +10297,7 @@
         },
         {
           "label": "Pro Annual",
-          "price": 10.0,
+          "price": 120.0,
           "unit": "year",
           "display_name": "Fireflies.ai Pro Annual"
         },
@@ -10295,7 +10309,7 @@
         },
         {
           "label": "Business Annual",
-          "price": 19.0,
+          "price": 228.0,
           "unit": "year",
           "display_name": "Fireflies.ai Business Annual"
         }
@@ -10312,7 +10326,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 9.99,
+      "price": 14.99,
       "supports_stacked_tiers": false,
       "aliases": [
         "Flaticon",
@@ -10327,7 +10341,7 @@
         },
         {
           "label": "Annual",
-          "price": 9.99,
+          "price": 119.88,
           "unit": "year",
           "display_name": "Flaticon Premium Annual"
         }
@@ -10756,9 +10770,9 @@
       "color": "#1273DE",
       "url": "https://www.freepik.com/pricing",
       "currency": "USD",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 14.5,
+      "price": 174.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Freepik",
@@ -10767,7 +10781,7 @@
       "plans": [
         {
           "label": "Annual Plan",
-          "price": 14.5,
+          "price": 174.0,
           "unit": "year",
           "display_name": "Freepik Premium Annual Plan"
         }
@@ -11114,9 +11128,9 @@
       "color": "#007AFF",
       "url": "https://ghost.org/pricing/",
       "currency": "USD",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 18.0,
+      "price": 216.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "ghost"
@@ -11124,19 +11138,19 @@
       "plans": [
         {
           "label": "Starter Yearly",
-          "price": 18.0,
+          "price": 216.0,
           "unit": "year",
           "display_name": "Ghost Starter Yearly"
         },
         {
           "label": "Publisher Yearly",
-          "price": 29.0,
+          "price": 348.0,
           "unit": "year",
           "display_name": "Ghost Publisher Yearly"
         },
         {
           "label": "Business Yearly",
-          "price": 199.0,
+          "price": 2388.0,
           "unit": "year",
           "display_name": "Ghost Business Yearly"
         }
@@ -11208,7 +11222,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 4.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "GitHub",
@@ -11221,6 +11235,12 @@
           "price": 0.0,
           "unit": "month",
           "display_name": "GitHub Free"
+        },
+        {
+          "label": "Pro",
+          "price": 4.0,
+          "unit": "month",
+          "display_name": "GitHub Pro"
         },
         {
           "label": "Team",
@@ -11247,7 +11267,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 29.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "GitLab",
@@ -12311,15 +12331,17 @@
         },
         {
           "label": "3 Months",
-          "price": 33.33,
+          "price": 99.99,
           "unit": "month",
-          "display_name": "HingeX 3 Months"
+          "display_name": "HingeX 3 Months",
+          "count": 3
         },
         {
           "label": "6 Months",
-          "price": 24.99,
+          "price": 149.94,
           "unit": "month",
-          "display_name": "HingeX 6 Months"
+          "display_name": "HingeX 6 Months",
+          "count": 6
         }
       ]
     },
@@ -12397,7 +12419,7 @@
       "currency": "USD",
       "unit": "year",
       "count": 1,
-      "price": 15.0,
+      "price": 19.99,
       "supports_stacked_tiers": false,
       "aliases": [
         "hover",
@@ -13847,7 +13869,7 @@
         },
         {
           "label": "Creator Yearly",
-          "price": 25.0,
+          "price": 300.0,
           "unit": "year",
           "display_name": "Kit Creator Yearly"
         }
@@ -14143,7 +14165,7 @@
       "category": "dining",
       "icon": "dining",
       "color": "#FF6F00",
-      "url": "https://www.lxj.com",
+      "url": "https://www.lxjchina.cn",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -14171,8 +14193,8 @@
       "color": "#1E88E5",
       "url": "https://www.leigod.com",
       "currency": "CNY",
-      "unit": "once",
-      "count": 1,
+      "unit": "month",
+      "count": 3,
       "price": 99.0,
       "supports_stacked_tiers": false,
       "aliases": [
@@ -14184,7 +14206,8 @@
           "label": "季度卡",
           "price": 99.0,
           "unit": "month",
-          "display_name": "雷神加速器 季度卡"
+          "display_name": "雷神加速器 季度卡",
+          "count": 3
         },
         {
           "label": "半年卡",
@@ -14221,6 +14244,38 @@
           "price": 0.0,
           "unit": "once",
           "display_name": "Lemon Squeezy Standard Plan"
+        }
+      ]
+    },
+    {
+      "key": "ningmeng_jizhang",
+      "name": "柠檬记账VIP",
+      "company": "lemonpiggy",
+      "category": "tools",
+      "icon": "credit_card",
+      "color": "#FFC107",
+      "url": "https://www.lemonpiggy.com",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 68.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "柠檬记账",
+        "柠檬记账会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 6.0,
+          "unit": "month",
+          "display_name": "柠檬记账 连续包月"
+        },
+        {
+          "label": "年卡",
+          "price": 68.0,
+          "unit": "year",
+          "display_name": "柠檬记账 年卡"
         }
       ]
     },
@@ -14916,7 +14971,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 13.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Intuit Mailchimp"
@@ -14959,7 +15014,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 15.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Mailgun Send"
@@ -15181,15 +15236,17 @@
         },
         {
           "label": "3 Months",
-          "price": 23.99,
+          "price": 71.97,
           "unit": "month",
-          "display_name": "Match 3 Months"
+          "display_name": "Match 3 Months",
+          "count": 3
         },
         {
           "label": "6 Months",
-          "price": 19.99,
+          "price": 119.94,
           "unit": "month",
-          "display_name": "Match 6 Months"
+          "display_name": "Match 6 Months",
+          "count": 6
         }
       ]
     },
@@ -15874,8 +15931,8 @@
       "url": "https://www.mintmobile.com/plans/",
       "currency": "USD",
       "unit": "month",
-      "count": 1,
-      "price": 15.0,
+      "count": 3,
+      "price": 45.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Mint"
@@ -15883,27 +15940,31 @@
       "plans": [
         {
           "label": "5GB 3-Month",
-          "price": 15.0,
+          "price": 45.0,
           "unit": "month",
-          "display_name": "Mint Mobile 5GB Plan"
+          "display_name": "Mint Mobile 5GB Plan",
+          "count": 3
         },
         {
           "label": "15GB 3-Month",
-          "price": 20.0,
+          "price": 60.0,
           "unit": "month",
-          "display_name": "Mint Mobile 15GB Plan"
+          "display_name": "Mint Mobile 15GB Plan",
+          "count": 3
         },
         {
           "label": "20GB 3-Month",
-          "price": 25.0,
+          "price": 75.0,
           "unit": "month",
-          "display_name": "Mint Mobile 20GB Plan"
+          "display_name": "Mint Mobile 20GB Plan",
+          "count": 3
         },
         {
           "label": "Unlimited 3-Month",
-          "price": 30.0,
+          "price": 90.0,
           "unit": "month",
-          "display_name": "Mint Mobile Unlimited Plan"
+          "display_name": "Mint Mobile Unlimited Plan",
+          "count": 3
         }
       ]
     },
@@ -15975,7 +16036,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 20.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "mixpanel"
@@ -16425,9 +16486,9 @@
       "color": "#EA580C",
       "url": "https://n8n.io/pricing/",
       "currency": "EUR",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 20.0,
+      "price": 240.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "n8n",
@@ -16436,13 +16497,13 @@
       "plans": [
         {
           "label": "Starter",
-          "price": 20.0,
+          "price": 240.0,
           "unit": "year",
           "display_name": "n8n Starter Annual"
         },
         {
           "label": "Pro",
-          "price": 50.0,
+          "price": 600.0,
           "unit": "year",
           "display_name": "n8n Pro Annual"
         }
@@ -16512,7 +16573,7 @@
       "category": "dining",
       "icon": "dining",
       "color": "#76D7C4",
-      "url": "https://www.nayuki.com",
+      "url": "https://www.naixuecha.com",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -16605,7 +16666,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 15.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "neon",
@@ -16716,38 +16777,6 @@
           "price": 198.0,
           "unit": "year",
           "display_name": "有道云笔记会员 年卡"
-        }
-      ]
-    },
-    {
-      "key": "ningmeng_jizhang",
-      "name": "柠檬记账VIP",
-      "company": "netease",
-      "category": "tools",
-      "icon": "credit_card",
-      "color": "#FFC107",
-      "url": "https://qian.netease.com/",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 68.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "网易有钱VIP",
-        "柠檬记账会员"
-      ],
-      "plans": [
-        {
-          "label": "连续包月",
-          "price": 6.0,
-          "unit": "month",
-          "display_name": "柠檬记账 连续包月"
-        },
-        {
-          "label": "年卡",
-          "price": 68.0,
-          "unit": "year",
-          "display_name": "柠檬记账 年卡"
         }
       ]
     },
@@ -16863,7 +16892,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 9.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Netlify",
@@ -17069,7 +17098,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 3.99,
+      "price": 4.99,
       "supports_stacked_tiers": false,
       "aliases": [
         "NordPass",
@@ -17084,15 +17113,16 @@
         },
         {
           "label": "1-Year",
-          "price": 2.99,
+          "price": 35.88,
           "unit": "year",
           "display_name": "NordPass 1-Year"
         },
         {
           "label": "2-Year",
-          "price": 1.49,
+          "price": 35.76,
           "unit": "year",
-          "display_name": "NordPass 2-Year"
+          "display_name": "NordPass 2-Year",
+          "count": 2
         }
       ]
     },
@@ -17101,7 +17131,7 @@
       "name": "NordVPN",
       "company": "nordsecurity",
       "category": "security",
-      "icon": "credit_card",
+      "icon": "lock",
       "color": "#4662E7",
       "url": "https://nordvpn.com/pricing/",
       "currency": "USD",
@@ -17122,15 +17152,16 @@
         },
         {
           "label": "1-Year",
-          "price": 4.99,
+          "price": 59.88,
           "unit": "year",
           "display_name": "NordVPN 1-Year"
         },
         {
           "label": "2-Year",
-          "price": 3.69,
+          "price": 88.56,
           "unit": "year",
-          "display_name": "NordVPN 2-Year"
+          "display_name": "NordVPN 2-Year",
+          "count": 2
         }
       ]
     },
@@ -17541,7 +17572,7 @@
         },
         {
           "label": "Annual",
-          "price": 8.49,
+          "price": 101.88,
           "unit": "year",
           "display_name": "Otter.ai Pro Annual"
         },
@@ -17553,7 +17584,7 @@
         },
         {
           "label": "Business Annual",
-          "price": 24.0,
+          "price": 288.0,
           "unit": "year",
           "display_name": "Otter.ai Business Annual"
         }
@@ -18240,38 +18271,6 @@
       ]
     },
     {
-      "key": "pocket_premium",
-      "name": "Pocket Premium",
-      "company": "pocket",
-      "category": "music-reading",
-      "icon": "credit_card",
-      "color": "#EF4056",
-      "url": "https://getpocket.com/premium",
-      "currency": "USD",
-      "unit": "year",
-      "count": 1,
-      "price": 44.99,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "Pocket",
-        "Pocket Premium"
-      ],
-      "plans": [
-        {
-          "label": "Annual",
-          "price": 44.99,
-          "unit": "year",
-          "display_name": "Pocket Premium Annual"
-        },
-        {
-          "label": "Monthly",
-          "price": 4.99,
-          "unit": "month",
-          "display_name": "Pocket Premium Monthly"
-        }
-      ]
-    },
-    {
       "key": "pocket_casts_plus",
       "name": "Pocket Casts Plus",
       "company": "pocket_casts",
@@ -18476,7 +18475,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 14.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "postman"
@@ -18513,7 +18512,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 15.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Postmark App"
@@ -18593,7 +18592,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 2.19,
+      "price": 11.95,
       "supports_stacked_tiers": false,
       "aliases": [
         "PIA VPN"
@@ -18609,7 +18608,8 @@
           "label": "3-Year",
           "price": 79.15,
           "unit": "year",
-          "display_name": "PIA VPN 3-Year Plan"
+          "display_name": "PIA VPN 3-Year Plan",
+          "count": 3
         }
       ]
     },
@@ -18735,7 +18735,7 @@
       "name": "Proton VPN",
       "company": "proton",
       "category": "security",
-      "icon": "credit_card",
+      "icon": "lock",
       "color": "#6D4AFF",
       "url": "https://protonvpn.com/pricing",
       "currency": "EUR",
@@ -18756,15 +18756,16 @@
         },
         {
           "label": "1-Year",
-          "price": 5.99,
+          "price": 71.88,
           "unit": "year",
           "display_name": "Proton VPN 1-Year"
         },
         {
           "label": "2-Year",
-          "price": 4.99,
+          "price": 119.76,
           "unit": "year",
-          "display_name": "Proton VPN 2-Year"
+          "display_name": "Proton VPN 2-Year",
+          "count": 2
         }
       ]
     },
@@ -18794,15 +18795,16 @@
         },
         {
           "label": "1-Year",
-          "price": 2.49,
+          "price": 29.88,
           "unit": "year",
           "display_name": "Proton Pass 1-Year"
         },
         {
           "label": "2-Year",
-          "price": 1.99,
+          "price": 47.76,
           "unit": "year",
-          "display_name": "Proton Pass 2-Year"
+          "display_name": "Proton Pass 2-Year",
+          "count": 2
         }
       ]
     },
@@ -19518,7 +19520,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 20.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Resend Email"
@@ -19933,20 +19935,26 @@
       ],
       "plans": [
         {
+          "label": "Standard Monthly",
+          "price": 15.0,
+          "unit": "month",
+          "display_name": "Runway Standard 月付"
+        },
+        {
           "label": "Standard",
-          "price": 12.0,
+          "price": 144.0,
           "unit": "year",
           "display_name": "Runway Standard (年付)"
         },
         {
           "label": "Pro",
-          "price": 28.0,
+          "price": 336.0,
           "unit": "year",
           "display_name": "Runway Pro (年付)"
         },
         {
           "label": "Max",
-          "price": 76.0,
+          "price": 912.0,
           "unit": "year",
           "display_name": "Runway Max (年付)"
         }
@@ -20081,7 +20089,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 19.95,
       "supports_stacked_tiers": false,
       "aliases": [
         "Twilio SendGrid"
@@ -20118,7 +20126,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 26.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "sentry"
@@ -20478,35 +20486,35 @@
       "name": "Slack",
       "company": "slack",
       "category": "tools",
-      "icon": "credit_card",
+      "icon": "social",
       "color": "#4A154B",
       "url": "https://slack.com/pricing",
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 4.38,
+      "price": 8.75,
       "supports_stacked_tiers": false,
       "aliases": [
         "Slack Pro"
       ],
       "plans": [
         {
-          "label": "免费版",
-          "price": 0.0,
-          "unit": "month",
-          "display_name": "Slack 免费版"
-        },
-        {
           "label": "专业套餐（按月付费）",
-          "price": 4.38,
+          "price": 8.75,
           "unit": "month",
           "display_name": "Slack 专业套餐 连续包月"
         },
         {
           "label": "专业套餐（按年付费）",
-          "price": 7.25,
+          "price": 87.0,
           "unit": "year",
           "display_name": "Slack 专业套餐 年卡"
+        },
+        {
+          "label": "免费版",
+          "price": 0.0,
+          "unit": "month",
+          "display_name": "Slack 免费版"
         }
       ]
     },
@@ -20865,13 +20873,13 @@
       "name": "Spline",
       "company": "spline",
       "category": "tools",
-      "icon": "credit_card",
+      "icon": "palette",
       "color": "#000000",
       "url": "https://spline.design/pricing",
       "currency": "USD",
-      "unit": "month",
+      "unit": "year",
       "count": 1,
-      "price": 6.0,
+      "price": 72.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "Spline 3D"
@@ -21305,7 +21313,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 25.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "supabase"
@@ -21397,9 +21405,9 @@
       "color": "#121315",
       "url": "https://surfshark.com/pricing",
       "currency": "USD",
-      "unit": "month",
-      "count": 1,
-      "price": 2.09,
+      "unit": "year",
+      "count": 2,
+      "price": 56.43,
       "supports_stacked_tiers": false,
       "aliases": [
         "Surfshark Starter",
@@ -21410,19 +21418,22 @@
           "label": "Starter 24-Month",
           "price": 56.43,
           "unit": "year",
-          "display_name": "Surfshark Starter 24-Month Plan"
+          "display_name": "Surfshark Starter 24-Month Plan",
+          "count": 2
         },
         {
           "label": "One 24-Month",
           "price": 64.53,
           "unit": "year",
-          "display_name": "Surfshark One 24-Month Plan"
+          "display_name": "Surfshark One 24-Month Plan",
+          "count": 2
         },
         {
           "label": "One+ 24-Month",
           "price": 107.73,
           "unit": "year",
-          "display_name": "Surfshark One+ 24-Month Plan"
+          "display_name": "Surfshark One+ 24-Month Plan",
+          "count": 2
         }
       ]
     },
@@ -21783,7 +21794,7 @@
       "category": "dining",
       "icon": "dining",
       "color": "#D32F2F",
-      "url": "https://www.tastings.cn",
+      "url": "https://www.tasiting.com",
       "currency": "CNY",
       "unit": "month",
       "count": 1,
@@ -22393,7 +22404,7 @@
       "color": "#1E3F66",
       "url": "https://pvp.qq.com/",
       "currency": "CNY",
-      "unit": "month",
+      "unit": "once",
       "count": 1,
       "price": 38.8,
       "supports_stacked_tiers": false,
@@ -22425,7 +22436,7 @@
       "color": "#2A3439",
       "url": "https://gp.qq.com/",
       "currency": "CNY",
-      "unit": "month",
+      "unit": "once",
       "count": 1,
       "price": 60.0,
       "supports_stacked_tiers": false,
@@ -22764,32 +22775,6 @@
       ]
     },
     {
-      "key": "ticktick_premium",
-      "name": "TickTick Premium",
-      "company": "ticktick",
-      "category": "tools",
-      "icon": "doc",
-      "color": "#3399FF",
-      "url": "https://ticktick.com/upgrade",
-      "currency": "CNY",
-      "unit": "year",
-      "count": 1,
-      "price": 139.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "滴答清单高级会员",
-        "TickTick 高级版"
-      ],
-      "plans": [
-        {
-          "label": "年卡",
-          "price": 139.0,
-          "unit": "year",
-          "display_name": "TickTick 高级会员 年卡"
-        }
-      ]
-    },
-    {
       "key": "tidal",
       "name": "Tidal",
       "company": "tidal",
@@ -22845,14 +22830,15 @@
         },
         {
           "label": "6 Months",
-          "price": 12.5,
+          "price": 75.0,
           "unit": "month",
-          "display_name": "Tinder Gold 6 Months"
+          "display_name": "Tinder Gold 6 Months",
+          "count": 6
         },
         {
           "label": "12 Months",
-          "price": 8.33,
-          "unit": "month",
+          "price": 99.96,
+          "unit": "year",
           "display_name": "Tinder Gold 12 Months"
         }
       ]
@@ -23154,7 +23140,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 4.99,
       "supports_stacked_tiers": false,
       "aliases": [
         "turso",
@@ -23496,7 +23482,7 @@
       "currency": "USD",
       "unit": "month",
       "count": 1,
-      "price": 0.0,
+      "price": 10.0,
       "supports_stacked_tiers": false,
       "aliases": [
         "upstash"
@@ -23561,9 +23547,42 @@
       ]
     },
     {
+      "key": "vercel",
+      "name": "Vercel",
+      "company": "vercel",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#000000",
+      "url": "https://vercel.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Vercel",
+        "Vercel Hobby",
+        "Vercel Pro"
+      ],
+      "plans": [
+        {
+          "label": "Hobby",
+          "price": 0.0,
+          "unit": "month",
+          "display_name": "Vercel Hobby"
+        },
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "unit": "month",
+          "display_name": "Vercel Pro"
+        }
+      ]
+    },
+    {
       "key": "v0",
       "name": "v0 by Vercel",
-      "company": "v0",
+      "company": "vercel",
       "category": "ai",
       "icon": "sparkles",
       "color": "#000000",
@@ -23589,39 +23608,6 @@
           "price": 100.0,
           "unit": "month",
           "display_name": "v0 Business"
-        }
-      ]
-    },
-    {
-      "key": "vercel",
-      "name": "Vercel",
-      "company": "vercel",
-      "category": "cloud",
-      "icon": "cloud",
-      "color": "#000000",
-      "url": "https://vercel.com/pricing",
-      "currency": "USD",
-      "unit": "month",
-      "count": 1,
-      "price": 0.0,
-      "supports_stacked_tiers": false,
-      "aliases": [
-        "Vercel",
-        "Vercel Hobby",
-        "Vercel Pro"
-      ],
-      "plans": [
-        {
-          "label": "Hobby",
-          "price": 0.0,
-          "unit": "month",
-          "display_name": "Vercel Hobby"
-        },
-        {
-          "label": "Pro",
-          "price": 20.0,
-          "unit": "month",
-          "display_name": "Vercel Pro"
         }
       ]
     },

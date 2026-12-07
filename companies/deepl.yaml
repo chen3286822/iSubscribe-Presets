@@ -13,23 +13,23 @@ presets:
   color: '#0F2B46'
   url: https://www.deepl.com/pro
   currency: EUR
-  unit: month
+  unit: year
   count: 1
-  price: 7.49
+  price: 89.88
   supports_stacked_tiers: false
   aliases:
   - deepl
   - deepl pro
   plans:
   - label: Individual 个人版（年付）
-    price: 7.49
+    price: 89.88
     unit: year
     display_name: DeepL Pro Individual 个人版（年付）
   - label: Team 团队版（年付）
-    price: 24.99
+    price: 299.88
     unit: year
     display_name: DeepL Pro Team 团队版（年付）
   - label: Business 商业版（年付）
-    price: 49.99
+    price: 599.88
     unit: year
     display_name: DeepL Pro Business 商业版（年付）

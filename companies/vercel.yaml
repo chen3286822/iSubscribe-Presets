@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 0.0
+  price: 20.0
   supports_stacked_tiers: false
   aliases:
   - Vercel
@@ -30,3 +30,27 @@ presets:
     price: 20.0
     unit: month
     display_name: Vercel Pro
+- key: v0
+  name: v0 by Vercel
+  company: vercel
+  category: ai
+  icon: sparkles
+  color: '#000000'
+  url: https://v0.dev/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - v0
+  - v0 by Vercel
+  plans:
+  - label: Plus
+    price: 30.0
+    unit: month
+    display_name: v0 Plus
+  - label: Business
+    price: 100.0
+    unit: month
+    display_name: v0 Business

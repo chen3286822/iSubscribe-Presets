@@ -13,8 +13,8 @@ presets:
   color: '#1E88E5'
   url: https://www.leigod.com
   currency: CNY
-  unit: once
-  count: 1
+  unit: month
+  count: 3
   price: 99.0
   supports_stacked_tiers: false
   aliases:
@@ -25,6 +25,7 @@ presets:
     price: 99.0
     unit: month
     display_name: 雷神加速器 季度卡
+    count: 3
   - label: 半年卡
     price: 169.0
     unit: month

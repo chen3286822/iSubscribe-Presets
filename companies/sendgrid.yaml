@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 0.0
+  price: 19.95
   supports_stacked_tiers: false
   aliases:
   - Twilio SendGrid

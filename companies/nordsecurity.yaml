@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 3.99
+  price: 4.99
   supports_stacked_tiers: false
   aliases:
   - NordPass
@@ -26,18 +26,19 @@ presets:
     unit: month
     display_name: NordPass Monthly
   - label: 1-Year
-    price: 2.99
+    price: 35.88
     unit: year
     display_name: NordPass 1-Year
   - label: 2-Year
-    price: 1.49
+    price: 35.76
     unit: year
     display_name: NordPass 2-Year
+    count: 2
 - key: nordvpn
   name: NordVPN
   company: nordsecurity
   category: security
-  icon: credit_card
+  icon: lock
   color: '#4662E7'
   url: https://nordvpn.com/pricing/
   currency: USD
@@ -54,10 +55,11 @@ presets:
     unit: month
     display_name: NordVPN Monthly
   - label: 1-Year
-    price: 4.99
+    price: 59.88
     unit: year
     display_name: NordVPN 1-Year
   - label: 2-Year
-    price: 3.69
+    price: 88.56
     unit: year
     display_name: NordVPN 2-Year
+    count: 2

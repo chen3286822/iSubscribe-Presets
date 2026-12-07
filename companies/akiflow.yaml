@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 15.0
+  price: 24.0
   supports_stacked_tiers: false
   aliases:
   - Akiflow
@@ -25,6 +25,6 @@ presets:
     unit: month
     display_name: Akiflow Monthly
   - label: Annual
-    price: 15.0
+    price: 180.0
     unit: year
     display_name: Akiflow Annual

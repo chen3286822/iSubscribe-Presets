@@ -25,6 +25,6 @@ presets:
     unit: month
     display_name: Descript Hobbyist 连续包月
   - label: Hobbyist Annual
-    price: 16.0
+    price: 192.0
     unit: year
     display_name: Descript Hobbyist 年卡

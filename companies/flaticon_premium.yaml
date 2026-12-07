@@ -1,7 +1,7 @@
 companies:
   flaticon_premium:
-    zh: Flaticon Premium
-    en: Flaticon Premium
+    zh: Flaticon
+    en: Flaticon
     zh_sort: flaticon_premium
     en_sort: flaticon_premium
 presets:
@@ -15,7 +15,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 9.99
+  price: 14.99
   supports_stacked_tiers: false
   aliases:
   - Flaticon
@@ -26,6 +26,6 @@ presets:
     unit: month
     display_name: Flaticon Premium Monthly
   - label: Annual
-    price: 9.99
+    price: 119.88
     unit: year
     display_name: Flaticon Premium Annual

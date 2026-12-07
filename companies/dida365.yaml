@@ -25,3 +25,27 @@ presets:
     price: 139.0
     unit: year
     display_name: 滴答清单高级会员 年卡
+- key: ticktick_premium
+  name: TickTick Premium
+  company: dida365
+  category: tools
+  icon: doc
+  color: '#3399FF'
+  url: https://ticktick.com/upgrade
+  currency: USD
+  unit: year
+  count: 1
+  price: 35.99
+  supports_stacked_tiers: false
+  aliases:
+  - 滴答清单高级会员
+  - TickTick 高级版
+  plans:
+  - label: Monthly
+    price: 3.99
+    unit: month
+    display_name: TickTick Premium Monthly
+  - label: Annual
+    price: 35.99
+    unit: year
+    display_name: TickTick Premium Annual

@@ -1,0 +1,31 @@
+companies:
+  lemonpiggy:
+    zh: 柠檬记账
+    en: LemonPiggy
+    zh_sort: ningmengjizhang
+    en_sort: lemonpiggy
+presets:
+- key: ningmeng_jizhang
+  name: 柠檬记账VIP
+  company: lemonpiggy
+  category: tools
+  icon: credit_card
+  color: '#FFC107'
+  url: https://www.lemonpiggy.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 68.0
+  supports_stacked_tiers: false
+  aliases:
+  - 柠檬记账
+  - 柠檬记账会员
+  plans:
+  - label: 连续包月
+    price: 6.0
+    unit: month
+    display_name: 柠檬记账 连续包月
+  - label: 年卡
+    price: 68.0
+    unit: year
+    display_name: 柠檬记账 年卡

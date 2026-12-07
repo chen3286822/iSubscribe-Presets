@@ -26,7 +26,7 @@ presets:
     unit: month
     display_name: Otter.ai Pro Monthly
   - label: Annual
-    price: 8.49
+    price: 101.88
     unit: year
     display_name: Otter.ai Pro Annual
   - label: Business Monthly
@@ -34,6 +34,6 @@ presets:
     unit: month
     display_name: Otter.ai Business Monthly
   - label: Business Annual
-    price: 24.0
+    price: 288.0
     unit: year
     display_name: Otter.ai Business Annual

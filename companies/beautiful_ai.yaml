@@ -13,14 +13,14 @@ presets:
   color: '#00C16E'
   url: https://www.beautiful.ai/pricing
   currency: USD
-  unit: month
+  unit: year
   count: 1
-  price: 14.5
+  price: 144.0
   supports_stacked_tiers: false
   aliases:
   - Beautiful AI
   plans:
   - label: Pro Annual
-    price: 14.5
+    price: 144.0
     unit: year
     display_name: Beautiful.ai Pro Annual

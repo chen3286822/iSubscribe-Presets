@@ -72,30 +72,6 @@ presets:
     price: 198.0
     unit: year
     display_name: 有道云笔记会员 年卡
-- key: ningmeng_jizhang
-  name: 柠檬记账VIP
-  company: netease
-  category: tools
-  icon: credit_card
-  color: '#FFC107'
-  url: https://qian.netease.com/
-  currency: CNY
-  unit: year
-  count: 1
-  price: 68.0
-  supports_stacked_tiers: false
-  aliases:
-  - 网易有钱VIP
-  - 柠檬记账会员
-  plans:
-  - label: 连续包月
-    price: 6.0
-    unit: month
-    display_name: 柠檬记账 连续包月
-  - label: 年卡
-    price: 68.0
-    unit: year
-    display_name: 柠檬记账 年卡
 - key: netease_cloud_game
   name: 网易云游戏会员
   company: netease

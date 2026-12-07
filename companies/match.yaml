@@ -25,10 +25,12 @@ presets:
     unit: month
     display_name: Match 1 Month
   - label: 3 Months
-    price: 23.99
+    price: 71.97
     unit: month
     display_name: Match 3 Months
+    count: 3
   - label: 6 Months
-    price: 19.99
+    price: 119.94
     unit: month
     display_name: Match 6 Months
+    count: 6

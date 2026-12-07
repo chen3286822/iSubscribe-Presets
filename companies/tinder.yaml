@@ -25,10 +25,11 @@ presets:
     unit: month
     display_name: Tinder Gold 1 Month
   - label: 6 Months
-    price: 12.5
+    price: 75.0
     unit: month
     display_name: Tinder Gold 6 Months
+    count: 6
   - label: 12 Months
-    price: 8.33
-    unit: month
+    price: 99.96
+    unit: year
     display_name: Tinder Gold 12 Months
