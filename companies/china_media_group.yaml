@@ -1,0 +1,29 @@
+companies:
+  china_media_group:
+    zh: 中央广播电视总台
+    en: CMG
+    zh_sort: zhongyangguangbodianshizongtai
+    en_sort: cmg
+presets:
+- key: yangshipin
+  name: 央视频会员
+  company: china_media_group
+  category: entertainment
+  icon: tv
+  color: '#D32F2F'
+  url: https://www.yangshipin.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 央视频
+  - 央视频TV版会员
+  plans:
+  - label: 连续包月
+    price: 25.0
+    display_name: 连续包月
+  - label: 连续包年
+    price: 238.0
+    display_name: 连续包年

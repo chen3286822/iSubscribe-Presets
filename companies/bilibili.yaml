@@ -38,3 +38,28 @@ presets:
     price: 148.0
     unit: year
     display_name: 哔哩哔哩大会员
+- key: maoer_fm
+  name: 猫耳 FM 会员
+  company: bilibili
+  category: music-reading
+  icon: play
+  color: '#33A6B8'
+  url: https://www.missevan.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: true
+  aliases:
+  - 猫耳FM
+  - Missevan
+  plans:
+  - label: 连续包月
+    price: 18.0
+    display_name: 连续包月
+  - label: VIP月卡
+    price: 25.0
+    display_name: VIP月卡
+  - label: VIP年卡
+    price: 238.0
+    display_name: VIP年卡

@@ -1,0 +1,32 @@
+companies:
+  xiaoyuzhou:
+    zh: 小宇宙
+    en: Xiaoyuzhou
+    zh_sort: xiaoyuzhou
+    en_sort: xiaoyuzhou
+presets:
+- key: xiaoyuzhou
+  name: 小宇宙播客会员
+  company: xiaoyuzhou
+  category: music-reading
+  icon: doc
+  color: '#FF7043'
+  url: https://www.xiaoyuzhoufm.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  aliases:
+  - 小宇宙
+  - 小宇宙会员
+  plans:
+  - label: 连续包月
+    price: 12.0
+    display_name: 连续包月
+  - label: 月卡
+    price: 15.0
+    display_name: 月卡
+  - label: 年卡
+    price: 128.0
+    display_name: 年卡

@@ -63,3 +63,23 @@ presets:
   - label: 皇冠会员
     price: 25.0
     display_name: 百度贴吧 皇冠会员
+- key: wenxin_yiyan
+  name: 文心一言会员
+  company: baidu
+  category: ai
+  icon: sparkles
+  color: '#2932E1'
+  url: https://yiyan.baidu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 文心一言
+  - 文心助手
+  - 百度文心
+  plans:
+  - label: 标准会员
+    price: 59.0
+    display_name: 文心一言标准会员月付

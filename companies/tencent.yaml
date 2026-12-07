@@ -183,3 +183,138 @@ presets:
   - 腾讯云
   - dnspod
   - 域名
+- key: xunfei_xinghuo
+  name: 讯飞星火
+  company: tencent
+  category: ai
+  icon: sparkles
+  color: '#0052D9'
+  url: https://xinghuo.xfyun.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 讯飞星火
+  - 星火大模型
+  plans:
+  - label: 标准会员
+    price: 59.0
+    display_name: 讯飞星火会员月付
+- key: tencent_yuanbao
+  name: 腾讯元宝
+  company: tencent
+  category: ai
+  icon: sparkles
+  color: '#0052D9'
+  url: https://yuanbao.tencent.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 元宝
+  - 腾讯元宝会员
+  plans:
+  - label: 标准版
+    price: 59.0
+    display_name: 腾讯元宝标准月卡
+- key: tencent_sports
+  name: 腾讯体育会员
+  company: tencent
+  category: entertainment
+  icon: play
+  color: '#0052D9'
+  url: https://sports.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 腾讯体育
+  - 腾讯体育VIP
+  plans:
+  - label: 连续包月
+    price: 30.0
+    display_name: 体育会员连续包月
+  - label: 连续包年
+    price: 233.0
+    display_name: 体育会员连续包年
+- key: kuwo_music
+  name: 酷我音乐豪华 VIP
+  company: tencent
+  category: music-reading
+  icon: music
+  color: '#FFC200'
+  url: https://www.kuwo.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: true
+  aliases:
+  - 酷我音乐
+  - Kuwo VIP
+  plans:
+  - label: 连续包月
+    price: 12.0
+    display_name: 连续包月
+  - label: 豪华VIP月卡
+    price: 15.0
+    display_name: 豪华VIP月卡
+  - label: 豪华VIP年卡
+    price: 141.0
+    display_name: 豪华VIP年卡
+- key: bodian_music
+  name: 波点音乐 VIP
+  company: tencent
+  category: music-reading
+  icon: music
+  color: '#121212'
+  url: https://bodian.tencent.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: true
+  aliases:
+  - 波点音乐
+  - Bodian VIP
+  plans:
+  - label: 连续包月
+    price: 15.0
+    display_name: 连续包月
+  - label: VIP月卡
+    price: 18.0
+    display_name: VIP月卡
+  - label: VIP年卡
+    price: 168.0
+    display_name: VIP年卡
+- key: lanren_tingshu
+  name: 懒人听书会员
+  company: tencent
+  category: music-reading
+  icon: book
+  color: '#009688'
+  url: https://www.lrts.me/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: true
+  aliases:
+  - 懒人听书
+  - QQ听书
+  plans:
+  - label: 连续包月
+    price: 15.0
+    display_name: 连续包月
+  - label: VIP月卡
+    price: 20.0
+    display_name: VIP月卡
+  - label: VIP年卡
+    price: 178.0
+    display_name: VIP年卡

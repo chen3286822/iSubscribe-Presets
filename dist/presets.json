@@ -5,6 +5,12 @@
   "updated_at": "2026-12-07",
   "description": "开源可持续更新的消费级订阅与软件会员模板库（单文件全量编译版）",
   "companies": {
+    "115": {
+      "zh": "115网盘",
+      "en": "115",
+      "zh_sort": "yiyao",
+      "en_sort": "115"
+    },
     "1password": {
       "zh": "1Password",
       "en": "1Password",
@@ -70,6 +76,12 @@
       "en": "ByteDance",
       "zh_sort": "zijietiaodong",
       "en_sort": "bytedance"
+    },
+    "china_media_group": {
+      "zh": "中央广播电视总台",
+      "en": "CMG",
+      "zh_sort": "zhongyangguangbodianshizongtai",
+      "en_sort": "cmg"
     },
     "china_mobile": {
       "zh": "中国移动",
@@ -341,6 +353,12 @@
       "zh_sort": "weibo",
       "en_sort": "weibo"
     },
+    "xiaoyuzhou": {
+      "zh": "小宇宙",
+      "en": "Xiaoyuzhou",
+      "zh_sort": "xiaoyuzhou",
+      "en_sort": "xiaoyuzhou"
+    },
     "ximalaya": {
       "zh": "喜马拉雅",
       "en": "Ximalaya",
@@ -361,6 +379,36 @@
     }
   },
   "presets": [
+    {
+      "key": "115_vip",
+      "name": "115 网盘 VIP",
+      "company": "115",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#1296DB",
+      "url": "https://115.com/",
+      "currency": "CNY",
+      "unit": "year",
+      "count": 1,
+      "price": 500.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "115网盘",
+        "115VIP"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 40.0,
+          "display_name": "VIP 连续包月"
+        },
+        {
+          "label": "包年VIP",
+          "price": 500.0,
+          "display_name": "VIP 年卡"
+        }
+      ]
+    },
     {
       "key": "1password",
       "name": "1Password",
@@ -651,6 +699,37 @@
       ]
     },
     {
+      "key": "tongyi_qianwen",
+      "name": "通义千问",
+      "company": "alibaba",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#FF6A00",
+      "url": "https://tongyi.aliyun.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "通义",
+        "Qwen",
+        "通义千问会员"
+      ],
+      "plans": [
+        {
+          "label": "个人版首月",
+          "price": 29.9,
+          "display_name": "个人版首月优惠"
+        },
+        {
+          "label": "个人版",
+          "price": 59.0,
+          "display_name": "个人版月付"
+        }
+      ]
+    },
+    {
       "key": "amazon_prime",
       "name": "Amazon Prime",
       "company": "amazon",
@@ -894,6 +973,32 @@
       ]
     },
     {
+      "key": "wenxin_yiyan",
+      "name": "文心一言会员",
+      "company": "baidu",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#2932E1",
+      "url": "https://yiyan.baidu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "文心一言",
+        "文心助手",
+        "百度文心"
+      ],
+      "plans": [
+        {
+          "label": "标准会员",
+          "price": 59.0,
+          "display_name": "文心一言标准会员月付"
+        }
+      ]
+    },
+    {
       "key": "bilibili",
       "name": "哔哩哔哩",
       "company": "bilibili",
@@ -934,6 +1039,41 @@
           "price": 148.0,
           "unit": "year",
           "display_name": "哔哩哔哩大会员"
+        }
+      ]
+    },
+    {
+      "key": "maoer_fm",
+      "name": "猫耳 FM 会员",
+      "company": "bilibili",
+      "category": "music-reading",
+      "icon": "play",
+      "color": "#33A6B8",
+      "url": "https://www.missevan.com/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "猫耳FM",
+        "Missevan"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 18.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "VIP月卡",
+          "price": 25.0,
+          "display_name": "VIP月卡"
+        },
+        {
+          "label": "VIP年卡",
+          "price": 238.0,
+          "display_name": "VIP年卡"
         }
       ]
     },
@@ -1031,6 +1171,133 @@
       ]
     },
     {
+      "key": "hailuo_ai",
+      "name": "海螺 AI",
+      "company": "bytedance",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#10B981",
+      "url": "https://hailuoai.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "海螺AI",
+        "MiniMax",
+        "海螺视频"
+      ],
+      "plans": [
+        {
+          "label": "基础会员",
+          "price": 59.0,
+          "display_name": "海螺AI基础会员月付"
+        }
+      ]
+    },
+    {
+      "key": "jimeng",
+      "name": "即梦 AI",
+      "company": "bytedance",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#8B5CF6",
+      "url": "https://jimeng.jianying.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 63.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "即梦",
+        "即梦AI",
+        "剪映即梦"
+      ],
+      "plans": [
+        {
+          "label": "基础会员",
+          "price": 63.0,
+          "display_name": "基础会员 (折算月付)"
+        },
+        {
+          "label": "标准会员",
+          "price": 190.0,
+          "display_name": "标准会员 (折算月付)"
+        },
+        {
+          "label": "高级会员",
+          "price": 409.0,
+          "display_name": "高级会员 (折算月付)"
+        },
+        {
+          "label": "超级会员",
+          "price": 1667.0,
+          "display_name": "超级会员 (折算月付)"
+        }
+      ]
+    },
+    {
+      "key": "douyin_lite_drama",
+      "name": "抖音极速/短剧会员",
+      "company": "bytedance",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#FE2C55",
+      "url": "https://www.douyin.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.9,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "抖音短剧会员",
+        "抖音极速版会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 19.9,
+          "display_name": "短剧VIP连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 168.0,
+          "display_name": "短剧VIP连续包年"
+        }
+      ]
+    },
+    {
+      "key": "yangshipin",
+      "name": "央视频会员",
+      "company": "china_media_group",
+      "category": "entertainment",
+      "icon": "tv",
+      "color": "#D32F2F",
+      "url": "https://www.yangshipin.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "央视频",
+        "央视频TV版会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 25.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 238.0,
+          "display_name": "连续包年"
+        }
+      ]
+    },
+    {
       "key": "china_mobile",
       "name": "中国移动",
       "company": "china_mobile",
@@ -1067,6 +1334,101 @@
       ]
     },
     {
+      "key": "migu_video",
+      "name": "咪咕视频钻石会员",
+      "company": "china_mobile",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#0085D0",
+      "url": "https://www.miguvideo.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 40.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "咪咕视频会员",
+        "咪咕钻石会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 40.0,
+          "display_name": "钻石会员连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 388.0,
+          "display_name": "钻石会员连续包年"
+        }
+      ]
+    },
+    {
+      "key": "migu_sports",
+      "name": "咪咕体育通",
+      "company": "china_mobile",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#0085D0",
+      "url": "https://www.miguvideo.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "PP体育",
+        "咪咕体育会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 30.0,
+          "display_name": "体育通连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 318.0,
+          "display_name": "体育通连续包年"
+        }
+      ]
+    },
+    {
+      "key": "migu_music",
+      "name": "咪咕音乐白金会员",
+      "company": "china_mobile",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#FF5722",
+      "url": "https://music.migu.cn/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 12.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "咪咕音乐",
+        "Migu Music"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 8.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "白金会员月卡",
+          "price": 12.0,
+          "display_name": "白金会员月卡"
+        },
+        {
+          "label": "白金会员年卡",
+          "price": 118.0,
+          "display_name": "白金会员年卡"
+        }
+      ]
+    },
+    {
       "key": "china_telecom",
       "name": "中国电信",
       "company": "china_telecom",
@@ -1099,6 +1461,36 @@
           "price": 1299.0,
           "unit": "year",
           "display_name": "中国电信 家庭套餐 (包年)"
+        }
+      ]
+    },
+    {
+      "key": "tianyi_cloud_vip",
+      "name": "天翼云盘会员",
+      "company": "china_telecom",
+      "category": "cloud",
+      "icon": "cloud",
+      "color": "#002D62",
+      "url": "https://cloud.189.cn/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 19.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "天翼云盘",
+        "中国电信云盘"
+      ],
+      "plans": [
+        {
+          "label": "黄金会员月卡",
+          "price": 19.0,
+          "display_name": "黄金会员（月）"
+        },
+        {
+          "label": "黄金会员年卡",
+          "price": 199.0,
+          "display_name": "黄金会员（年）"
         }
       ]
     },
@@ -1321,6 +1713,161 @@
       ]
     },
     {
+      "key": "metaso",
+      "name": "秘塔 AI 搜索",
+      "company": "generic",
+      "category": "ai",
+      "icon": "search",
+      "color": "#4F46E5",
+      "url": "https://metaso.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 49.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "秘塔AI搜索",
+        "秘塔搜索"
+      ],
+      "plans": [
+        {
+          "label": "VIP会员",
+          "price": 49.0,
+          "display_name": "秘塔AI搜索VIP月卡"
+        }
+      ]
+    },
+    {
+      "key": "camscanner",
+      "name": "扫描全能王 CamScanner",
+      "company": "generic",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#1296DB",
+      "url": "https://www.camscanner.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "扫描全能王",
+        "CamScanner"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 30.0,
+          "display_name": "VIP连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 288.0,
+          "display_name": "VIP连续包年"
+        }
+      ]
+    },
+    {
+      "key": "sohu_video",
+      "name": "搜狐视频会员",
+      "company": "generic",
+      "category": "entertainment",
+      "icon": "film",
+      "color": "#FF6600",
+      "url": "https://tv.sohu.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "搜狐视频",
+        "搜狐视频黄金会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 20.0,
+          "display_name": "黄金会员连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 198.0,
+          "display_name": "黄金会员连续包年"
+        }
+      ]
+    },
+    {
+      "key": "qingting_fm",
+      "name": "蜻蜓 FM 会员",
+      "company": "generic",
+      "category": "music-reading",
+      "icon": "doc",
+      "color": "#FF6600",
+      "url": "https://www.qingting.fm/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 25.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "蜻蜓FM",
+        "蜻蜓FM会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 19.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "VIP月卡",
+          "price": 25.0,
+          "display_name": "VIP月卡"
+        },
+        {
+          "label": "VIP年卡",
+          "price": 198.0,
+          "display_name": "VIP年卡"
+        }
+      ]
+    },
+    {
+      "key": "lizhi_podcast",
+      "name": "荔枝播客会员",
+      "company": "generic",
+      "category": "music-reading",
+      "icon": "doc",
+      "color": "#E53935",
+      "url": "https://www.lizhi.fm/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "荔枝播客",
+        "荔枝FM"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 12.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "VIP月卡",
+          "price": 18.0,
+          "display_name": "VIP月卡"
+        },
+        {
+          "label": "VIP年卡",
+          "price": 148.0,
+          "display_name": "VIP年卡"
+        }
+      ]
+    },
+    {
       "key": "copilot",
       "name": "GitHub Copilot",
       "company": "github",
@@ -1515,6 +2062,36 @@
       ]
     },
     {
+      "key": "iqiyi_sports",
+      "name": "爱奇艺体育会员",
+      "company": "iqiyi",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#00C800",
+      "url": "https://sports.iqiyi.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 35.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "爱奇艺体育",
+        "爱奇艺体育黄金VIP"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 35.0,
+          "display_name": "体育会员连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 318.0,
+          "display_name": "体育会员连续包年"
+        }
+      ]
+    },
+    {
       "key": "jd_plus",
       "name": "京东 PLUS 会员",
       "company": "jd",
@@ -1664,6 +2241,31 @@
           "label": "全国通卡",
           "price": 299.0,
           "display_name": "乐刻运动 全国通卡"
+        }
+      ]
+    },
+    {
+      "key": "zhipu_qingyan",
+      "name": "智谱清言",
+      "company": "leoao",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#3B82F6",
+      "url": "https://chatglm.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 50.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "智谱清言",
+        "ChatGLM"
+      ],
+      "plans": [
+        {
+          "label": "会员月卡",
+          "price": 50.0,
+          "display_name": "智谱清言会员月付"
         }
       ]
     },
@@ -2615,6 +3217,191 @@
       ]
     },
     {
+      "key": "xunfei_xinghuo",
+      "name": "讯飞星火",
+      "company": "tencent",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#0052D9",
+      "url": "https://xinghuo.xfyun.cn",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "讯飞星火",
+        "星火大模型"
+      ],
+      "plans": [
+        {
+          "label": "标准会员",
+          "price": 59.0,
+          "display_name": "讯飞星火会员月付"
+        }
+      ]
+    },
+    {
+      "key": "tencent_yuanbao",
+      "name": "腾讯元宝",
+      "company": "tencent",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#0052D9",
+      "url": "https://yuanbao.tencent.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 59.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "元宝",
+        "腾讯元宝会员"
+      ],
+      "plans": [
+        {
+          "label": "标准版",
+          "price": 59.0,
+          "display_name": "腾讯元宝标准月卡"
+        }
+      ]
+    },
+    {
+      "key": "tencent_sports",
+      "name": "腾讯体育会员",
+      "company": "tencent",
+      "category": "entertainment",
+      "icon": "play",
+      "color": "#0052D9",
+      "url": "https://sports.qq.com",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 30.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "腾讯体育",
+        "腾讯体育VIP"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 30.0,
+          "display_name": "体育会员连续包月"
+        },
+        {
+          "label": "连续包年",
+          "price": 233.0,
+          "display_name": "体育会员连续包年"
+        }
+      ]
+    },
+    {
+      "key": "kuwo_music",
+      "name": "酷我音乐豪华 VIP",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#FFC200",
+      "url": "https://www.kuwo.cn/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "酷我音乐",
+        "Kuwo VIP"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 12.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "豪华VIP月卡",
+          "price": 15.0,
+          "display_name": "豪华VIP月卡"
+        },
+        {
+          "label": "豪华VIP年卡",
+          "price": 141.0,
+          "display_name": "豪华VIP年卡"
+        }
+      ]
+    },
+    {
+      "key": "bodian_music",
+      "name": "波点音乐 VIP",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "music",
+      "color": "#121212",
+      "url": "https://bodian.tencent.com/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 18.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "波点音乐",
+        "Bodian VIP"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 15.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "VIP月卡",
+          "price": 18.0,
+          "display_name": "VIP月卡"
+        },
+        {
+          "label": "VIP年卡",
+          "price": 168.0,
+          "display_name": "VIP年卡"
+        }
+      ]
+    },
+    {
+      "key": "lanren_tingshu",
+      "name": "懒人听书会员",
+      "company": "tencent",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#009688",
+      "url": "https://www.lrts.me/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "懒人听书",
+        "QQ听书"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 15.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "VIP月卡",
+          "price": 20.0,
+          "display_name": "VIP月卡"
+        },
+        {
+          "label": "VIP年卡",
+          "price": 178.0,
+          "display_name": "VIP年卡"
+        }
+      ]
+    },
+    {
       "key": "weibo_vip",
       "name": "微博会员",
       "company": "weibo",
@@ -2652,6 +3439,41 @@
           "label": "SVIP",
           "price": 25.0,
           "display_name": "微博 SVIP"
+        }
+      ]
+    },
+    {
+      "key": "xiaoyuzhou",
+      "name": "小宇宙播客会员",
+      "company": "xiaoyuzhou",
+      "category": "music-reading",
+      "icon": "doc",
+      "color": "#FF7043",
+      "url": "https://www.xiaoyuzhoufm.com/",
+      "currency": "CNY",
+      "unit": "month",
+      "count": 1,
+      "price": 15.0,
+      "supports_stacked_tiers": true,
+      "aliases": [
+        "小宇宙",
+        "小宇宙会员"
+      ],
+      "plans": [
+        {
+          "label": "连续包月",
+          "price": 12.0,
+          "display_name": "连续包月"
+        },
+        {
+          "label": "月卡",
+          "price": 15.0,
+          "display_name": "月卡"
+        },
+        {
+          "label": "年卡",
+          "price": 128.0,
+          "display_name": "年卡"
         }
       ]
     },

@@ -35,3 +35,22 @@ presets:
   - label: 全国通卡
     price: 299.0
     display_name: 乐刻运动 全国通卡
+- key: zhipu_qingyan
+  name: 智谱清言
+  company: leoao
+  category: ai
+  icon: sparkles
+  color: '#3B82F6'
+  url: https://chatglm.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 50.0
+  supports_stacked_tiers: false
+  aliases:
+  - 智谱清言
+  - ChatGLM
+  plans:
+  - label: 会员月卡
+    price: 50.0
+    display_name: 智谱清言会员月付

@@ -187,3 +187,26 @@ presets:
   - ecs
   - 服务器
   - aly
+- key: tongyi_qianwen
+  name: 通义千问
+  company: alibaba
+  category: ai
+  icon: sparkles
+  color: '#FF6A00'
+  url: https://tongyi.aliyun.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 通义
+  - Qwen
+  - 通义千问会员
+  plans:
+  - label: 个人版首月
+    price: 29.9
+    display_name: 个人版首月优惠
+  - label: 个人版
+    price: 59.0
+    display_name: 个人版月付

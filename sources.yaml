@@ -1,102 +1,213 @@
-# 订阅源监控清单：GitHub Actions 每周自动抓取官方定价页或 App Store 内购页，
-# 由 LLM 对比当前 YAML 档位与价格变化并在有变更时自动提 PR。
 sources:
-  # --- 海外 AI 与效率工具 ---
-  - key: chatgpt
-    pricing_url: https://openai.com/chatgpt/pricing/
-    region_note: US USD standard plans (Plus, Pro, Team)
-  - key: claude
-    pricing_url: https://www.anthropic.com/pricing
-    region_note: US USD consumer plans (Pro, Max 5x, Max 20x)
-  - key: gemini
-    pricing_url: https://one.google.com/about/plans
-    region_note: US USD Google AI Pro / Ultra plans
-  - key: google_one
-    pricing_url: https://one.google.com/about/plans
-    region_note: US USD storage plans (100GB, 200GB, 2TB)
-  - key: cursor
-    pricing_url: https://cursor.com/pricing
-    region_note: US USD individual plans (Pro, Pro+, Ultra)
-  - key: copilot
-    pricing_url: https://github.com/features/copilot/plans
-    region_note: US USD individual plans (Pro, Pro+)
-  - key: midjourney
-    pricing_url: https://docs.midjourney.com/docs/plans
-    region_note: US USD monthly plans (Basic, Standard, Pro, Mega)
-  - key: perplexity
-    pricing_url: https://www.perplexity.ai/pro
-    region_note: US USD consumer plans (Pro, Max)
-  - key: notion
-    pricing_url: https://www.notion.com/pricing
-    region_note: US USD plans (Plus, Business)
-  - key: 1password
-    pricing_url: https://1password.com/pricing
-    region_note: US USD annual personal & family plans
-  - key: proton
-    pricing_url: https://proton.me/mail/pricing
-    region_note: EUR monthly plans (Mail Plus, Unlimited, Duo)
-  - key: dropbox
-    pricing_url: https://www.dropbox.com/plans
-    region_note: US USD individual plans (Plus, Essentials)
-  - key: onedrive
-    pricing_url: https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products
-    region_note: China CNY annual Personal & Family plans
-
-  # --- Apple / 流媒体 / 游戏 ---
-  - key: icloud
-    pricing_url: https://support.apple.com/zh-cn/108047
-    region_note: Mainland China CNY monthly iCloud+ storage plans
-  - key: apple_one
-    pricing_url: https://www.apple.com/apple-one/
-    region_note: US USD monthly Apple One plans
-  - key: apple_music
-    pricing_url: https://www.apple.com.cn/apple-music/
-    region_note: Mainland China CNY monthly Apple Music plans
-  - key: netflix
-    pricing_url: https://help.netflix.com/en/node/24926
-    region_note: Hong Kong HKD monthly plans (Standard, Premium)
-  - key: youtube
-    pricing_url: https://www.youtube.com/premium
-    region_note: US USD monthly plans (Individual, Family, Student)
-  - key: spotify
-    pricing_url: https://www.spotify.com/hk-en/premium/
-    region_note: Hong Kong HKD monthly plans
-  - key: ps_plus
-    pricing_url: https://www.playstation.com/zh-hant-hk/ps-plus/
-    region_note: Hong Kong HKD annual Essential / Extra / Deluxe plans
-  - key: xbox_gp
-    pricing_url: https://www.xbox.com/zh-HK/xbox-game-pass
-    region_note: Hong Kong HKD monthly Core / PC / Ultimate plans
-  - key: nintendo
-    pricing_url: https://www.nintendo.com/hk/switch/online/
-    region_note: Hong Kong HKD annual NSO plans
-
-  # --- 国内高频消费会员（App Store 中国区公开内购 + 官网） ---
-  - key: iqiyi
-    app_store_id: "393765873"
-    country: cn
-    region_note: Mainland China CNY standard VIP tiers
-  - key: tencent_video
-    app_store_id: "458318329"
-    country: cn
-    region_note: Mainland China CNY VIP / SVIP tiers
-  - key: bilibili
-    app_store_id: "736536022"
-    country: cn
-    region_note: Mainland China CNY 大会员 / 电视大会员
-  - key: baidu_pan
-    app_store_id: "547166701"
-    country: cn
-    region_note: Mainland China CNY VIP / SVIP
-  - key: wps
-    app_store_id: "599852710"
-    country: cn
-    region_note: Mainland China CNY annual membership tiers
-  - key: netease_music
-    app_store_id: "590338362"
-    country: cn
-    region_note: Mainland China CNY 黑胶 VIP / SVIP
-  - key: qq_music
-    app_store_id: "414603431"
-    country: cn
-    region_note: Mainland China CNY 绿钻 / 超级会员 SVIP
+- key: chatgpt
+  pricing_url: https://openai.com/chatgpt/pricing/
+  region_note: US USD standard plans (Plus, Pro, Team)
+- key: claude
+  pricing_url: https://www.anthropic.com/pricing
+  region_note: US USD consumer plans (Pro, Max 5x, Max 20x)
+- key: gemini
+  pricing_url: https://one.google.com/about/plans
+  region_note: US USD Google AI Pro / Ultra plans
+- key: google_one
+  pricing_url: https://one.google.com/about/plans
+  region_note: US USD storage plans (100GB, 200GB, 2TB)
+- key: cursor
+  pricing_url: https://cursor.com/pricing
+  region_note: US USD individual plans (Pro, Pro+, Ultra)
+- key: copilot
+  pricing_url: https://github.com/features/copilot/plans
+  region_note: US USD individual plans (Pro, Pro+)
+- key: midjourney
+  pricing_url: https://docs.midjourney.com/docs/plans
+  region_note: US USD monthly plans (Basic, Standard, Pro, Mega)
+- key: perplexity
+  pricing_url: https://www.perplexity.ai/pro
+  region_note: US USD consumer plans (Pro, Max)
+- key: notion
+  pricing_url: https://www.notion.com/pricing
+  region_note: US USD plans (Plus, Business)
+- key: 1password
+  pricing_url: https://1password.com/pricing
+  region_note: US USD annual personal & family plans
+- key: proton
+  pricing_url: https://proton.me/mail/pricing
+  region_note: EUR monthly plans (Mail Plus, Unlimited, Duo)
+- key: dropbox
+  pricing_url: https://www.dropbox.com/plans
+  region_note: US USD individual plans (Plus, Essentials)
+- key: onedrive
+  pricing_url: https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products
+  region_note: China CNY annual Personal & Family plans
+- key: icloud
+  pricing_url: https://support.apple.com/zh-cn/108047
+  region_note: Mainland China CNY monthly iCloud+ storage plans
+- key: apple_one
+  pricing_url: https://www.apple.com/apple-one/
+  region_note: US USD monthly Apple One plans
+- key: apple_music
+  pricing_url: https://www.apple.com.cn/apple-music/
+  region_note: Mainland China CNY monthly Apple Music plans
+- key: netflix
+  pricing_url: https://help.netflix.com/en/node/24926
+  region_note: Hong Kong HKD monthly plans (Standard, Premium)
+- key: youtube
+  pricing_url: https://www.youtube.com/premium
+  region_note: US USD monthly plans (Individual, Family, Student)
+- key: spotify
+  pricing_url: https://www.spotify.com/hk-en/premium/
+  region_note: Hong Kong HKD monthly plans
+- key: ps_plus
+  pricing_url: https://www.playstation.com/zh-hant-hk/ps-plus/
+  region_note: Hong Kong HKD annual Essential / Extra / Deluxe plans
+- key: xbox_gp
+  pricing_url: https://www.xbox.com/zh-HK/xbox-game-pass
+  region_note: Hong Kong HKD monthly Core / PC / Ultimate plans
+- key: nintendo
+  pricing_url: https://www.nintendo.com/hk/switch/online/
+  region_note: Hong Kong HKD annual NSO plans
+- key: iqiyi
+  app_store_id: '393765873'
+  country: cn
+  region_note: Mainland China CNY standard VIP tiers
+- key: tencent_video
+  app_store_id: '458318329'
+  country: cn
+  region_note: Mainland China CNY VIP / SVIP tiers
+- key: bilibili
+  app_store_id: '736536022'
+  country: cn
+  region_note: Mainland China CNY 大会员 / 电视大会员
+- key: baidu_pan
+  app_store_id: '547166701'
+  country: cn
+  region_note: Mainland China CNY VIP / SVIP
+- key: wps
+  app_store_id: '599852710'
+  country: cn
+  region_note: Mainland China CNY annual membership tiers
+- key: netease_music
+  app_store_id: '590338362'
+  country: cn
+  region_note: Mainland China CNY 黑胶 VIP / SVIP
+- key: qq_music
+  app_store_id: '414603431'
+  country: cn
+  region_note: Mainland China CNY 绿钻 / 超级会员 SVIP
+- key: tongyi_qianwen
+  pricing_url: https://tongyi.aliyun.com
+  app_store_id: '6466733523'
+  country: cn
+  region_note: CN CNY standard plans
+- key: wenxin_yiyan
+  pricing_url: https://yiyan.baidu.com
+  region_note: CN CNY standard plans
+- key: zhipu_qingyan
+  pricing_url: https://chatglm.cn
+  app_store_id: '6450893458'
+  country: cn
+  region_note: CN CNY standard plans
+- key: xunfei_xinghuo
+  pricing_url: https://xinghuo.xfyun.cn
+  app_store_id: '6449919551'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tencent_yuanbao
+  pricing_url: https://yuanbao.tencent.com
+  app_store_id: '6480446430'
+  country: cn
+  region_note: CN CNY standard plans
+- key: hailuo_ai
+  pricing_url: https://hailuoai.com
+  app_store_id: '6742046771'
+  country: cn
+  region_note: CN CNY standard plans
+- key: metaso
+  pricing_url: https://metaso.cn
+  app_store_id: '6478196963'
+  country: cn
+  region_note: CN CNY standard plans
+- key: jimeng
+  pricing_url: https://jimeng.jianying.com
+  app_store_id: '6503676563'
+  country: cn
+  region_note: CN CNY standard plans
+- key: camscanner
+  pricing_url: https://www.camscanner.com
+  app_store_id: '388627783'
+  country: cn
+  region_note: CN CNY standard plans
+- key: sohu_video
+  pricing_url: https://tv.sohu.com
+  app_store_id: '336141475'
+  country: cn
+  region_note: CN CNY standard plans
+- key: migu_video
+  pricing_url: https://www.miguvideo.com
+  app_store_id: '787130974'
+  country: cn
+  region_note: CN CNY standard plans
+- key: migu_sports
+  pricing_url: https://www.miguvideo.com
+  app_store_id: '787130974'
+  country: cn
+  region_note: CN CNY standard plans
+- key: yangshipin
+  pricing_url: https://www.yangshipin.cn
+  app_store_id: '1479814602'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tencent_sports
+  pricing_url: https://sports.qq.com
+  app_store_id: '570608623'
+  country: cn
+  region_note: CN CNY standard plans
+- key: iqiyi_sports
+  pricing_url: https://sports.iqiyi.com
+  app_store_id: '725215315'
+  country: cn
+  region_note: CN CNY standard plans
+- key: douyin_lite_drama
+  pricing_url: https://www.douyin.com
+  app_store_id: '1477031443'
+  country: cn
+  region_note: CN CNY standard plans
+- key: kuwo_music
+  pricing_url: https://www.kuwo.cn/
+  app_store_id: '588673713'
+  country: cn
+  region_note: CN CNY standard plans
+- key: bodian_music
+  pricing_url: https://bodian.tencent.com/
+  app_store_id: '1575517523'
+  country: cn
+  region_note: CN CNY standard plans
+- key: migu_music
+  pricing_url: https://music.migu.cn/
+  app_store_id: '1639079058'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qingting_fm
+  pricing_url: https://www.qingting.fm/
+  region_note: CN CNY standard plans
+- key: lizhi_podcast
+  pricing_url: https://www.lizhi.fm/
+  region_note: CN CNY standard plans
+- key: xiaoyuzhou
+  pricing_url: https://www.xiaoyuzhoufm.com/
+  region_note: CN CNY standard plans
+- key: lanren_tingshu
+  pricing_url: https://www.lrts.me/
+  region_note: CN CNY standard plans
+- key: maoer_fm
+  pricing_url: https://www.missevan.com/
+  app_store_id: '6773182737'
+  country: cn
+  region_note: CN CNY standard plans
+- key: 115_vip
+  pricing_url: https://115.com/
+  app_store_id: '1503466530'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tianyi_cloud_vip
+  pricing_url: https://cloud.189.cn/
+  region_note: CN CNY standard plans
