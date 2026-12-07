@@ -1,0 +1,34 @@
+companies:
+  huawei:
+    zh: 华为
+    en: Huawei
+    zh_sort: huawei
+    en_sort: huawei
+presets:
+- key: huawei_cloud_space
+  name: 华为云空间
+  company: huawei
+  category: cloud
+  icon: cloud
+  color: '#CF0A2C'
+  url: https://cloud.huawei.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - 华为云空间会员
+  plans:
+  - label: 50GB包月
+    price: 6.0
+    unit: month
+    display_name: 华为云空间 50GB包月
+  - label: 200GB包月
+    price: 21.0
+    unit: month
+    display_name: 华为云空间 200GB包月
+  - label: 2048GB包月
+    price: 68.0
+    unit: month
+    display_name: 华为云空间 2048GB包月

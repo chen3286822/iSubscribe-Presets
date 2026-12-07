@@ -2,7 +2,7 @@
   "schema_version": 2,
   "version": "2026.12.07",
   "updated_at": "2026-12-07",
-  "companies_count": 70,
-  "presets_count": 112,
-  "yaml_sha256": "945698d7a58cf88a0fb64654763d702ee816ecea7568f3e44693e54d879c12eb"
+  "companies_count": 101,
+  "presets_count": 160,
+  "yaml_sha256": "d9cb4181867e2c979519964d632b4379cb138322b89afe4773e8963b1906c8e0"
 }

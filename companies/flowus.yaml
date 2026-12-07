@@ -1,0 +1,31 @@
+companies:
+  flowus:
+    zh: 息流
+    en: FlowUs
+    zh_sort: xiliu
+    en_sort: flowus
+presets:
+- key: flowus
+  name: FlowUs 息流会员
+  company: flowus
+  category: tools
+  icon: doc
+  color: '#2F80ED'
+  url: https://flowus.cn/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 218.0
+  supports_stacked_tiers: false
+  aliases:
+  - FlowUs
+  - 息流文档
+  plans:
+  - label: 月卡
+    price: 25.0
+    unit: month
+    display_name: FlowUs 息流会员 月卡
+  - label: 年卡
+    price: 218.0
+    unit: year
+    display_name: FlowUs 息流会员 年卡

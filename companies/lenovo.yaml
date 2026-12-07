@@ -1,0 +1,30 @@
+companies:
+  lenovo:
+    zh: 联想
+    en: Lenovo
+    zh_sort: lianxiang
+    en_sort: lenovo
+presets:
+- key: lenovo_personal_cloud
+  name: 联想个人云
+  company: lenovo
+  category: cloud
+  icon: cloud
+  color: '#E11400'
+  url: https://www.lenovo.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - 联想个人云会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 联想个人云 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 联想个人云 年卡

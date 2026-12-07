@@ -1,0 +1,31 @@
+companies:
+  tvb:
+    zh: 电视广播有限公司
+    en: TVB
+    zh_sort: tvb
+    en_sort: tvb
+presets:
+- key: maiduidui
+  name: 埋堆堆会员
+  company: tvb
+  category: entertainment
+  icon: tv
+  color: '#002D62'
+  url: https://www.maiduidui.tv
+  currency: CNY
+  unit: month
+  count: 1
+  price: 28.0
+  supports_stacked_tiers: false
+  aliases:
+  - 埋堆堆VIP
+  - 埋堆堆
+  plans:
+  - label: 连续包月
+    price: 28.0
+    unit: month
+    display_name: 埋堆堆会员 连续包月
+  - label: 年卡
+    price: 258.0
+    unit: year
+    display_name: 埋堆堆会员 年卡

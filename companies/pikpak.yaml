@@ -1,0 +1,31 @@
+companies:
+  pikpak:
+    zh: PikPak 会员
+    en: PikPak 会员
+    zh_sort: pikpak
+    en_sort: pikpak
+presets:
+- key: pikpak_vip
+  name: PikPak 会员
+  company: pikpak
+  category: cloud
+  icon: cloud
+  color: '#6366F1'
+  url: https://mypikpak.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - PikPak
+  - PikPak Premium
+  plans:
+  - label: 月卡
+    price: 9.99
+    unit: month
+    display_name: PikPak 会员 月卡
+  - label: 年卡
+    price: 69.99
+    unit: year
+    display_name: PikPak 会员 年卡

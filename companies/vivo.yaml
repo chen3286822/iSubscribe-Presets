@@ -1,0 +1,39 @@
+companies:
+  vivo:
+    zh: vivo
+    en: vivo
+    zh_sort: vivo
+    en_sort: vivo
+presets:
+- key: vivo_cloud
+  name: vivo 云服务会员
+  company: vivo
+  category: cloud
+  icon: cloud
+  color: '#415FFF'
+  url: https://www.vivo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - vivo云空间
+  - vivo云服务
+  plans:
+  - label: 50GB 连续包月
+    price: 6.0
+    unit: month
+    display_name: vivo 云服务 50GB 连续包月
+  - label: 200GB 连续包月
+    price: 18.0
+    unit: month
+    display_name: vivo 云服务 200GB 连续包月
+  - label: 2TB 连续包月
+    price: 68.0
+    unit: month
+    display_name: vivo 云服务 2TB 连续包月
+  - label: 200GB 年卡
+    price: 188.0
+    unit: year
+    display_name: vivo 云服务 200GB 年卡

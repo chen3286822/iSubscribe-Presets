@@ -1,0 +1,28 @@
+companies:
+  fanshu:
+    zh: 帆书
+    en: Fanshu
+    zh_sort: fanshu
+    en_sort: fanshu
+presets:
+- key: fanshu_member
+  name: 帆书（樊登读书）会员
+  company: fanshu
+  category: music-reading
+  icon: book
+  color: '#E63F33'
+  url: https://www.dandeng.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 365.0
+  supports_stacked_tiers: false
+  aliases:
+  - 樊登读书
+  - 帆书
+  - 樊登读书会员
+  plans:
+  - label: 年卡
+    price: 365.0
+    unit: year
+    display_name: 帆书 樊登读书会员 年卡

@@ -1,0 +1,27 @@
+companies:
+  ireader:
+    zh: 掌阅
+    en: iReader
+    zh_sort: zhangyue
+    en_sort: ireader
+presets:
+- key: ireader_member
+  name: 掌阅 iReader 会员
+  company: ireader
+  category: music-reading
+  icon: book
+  color: '#F35735'
+  url: https://www.ireader.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 218.0
+  supports_stacked_tiers: false
+  aliases:
+  - 掌阅会员
+  - iReader会员
+  plans:
+  - label: 年卡
+    price: 218.0
+    unit: year
+    display_name: 掌阅 iReader 会员 年卡

@@ -1,0 +1,28 @@
+companies:
+  lanhu:
+    zh: 蓝湖
+    en: Lanhu
+    zh_sort: l
+    en_sort: lanhu
+presets:
+- key: lanhu
+  name: 蓝湖设计会员
+  company: lanhu
+  category: tools
+  icon: palette
+  color: '#2072DE'
+  url: https://lanhuapp.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: false
+  aliases:
+  - 蓝湖
+  - Lanhu
+  - 蓝湖设计协作平台
+  plans:
+  - label: 年卡
+    price: 199.0
+    unit: year
+    display_name: 蓝湖设计会员 年卡

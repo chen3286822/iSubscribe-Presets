@@ -1,0 +1,35 @@
+companies:
+  xiaomi:
+    zh: 小米
+    en: Xiaomi
+    zh_sort: xiaomi
+    en_sort: xiaomi
+presets:
+- key: xiaomi_cloud
+  name: 小米云服务会员
+  company: xiaomi
+  category: cloud
+  icon: cloud
+  color: '#FF6900'
+  url: https://i.mi.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - 小米云空间
+  - 小米云服务空间
+  plans:
+  - label: 黄金VIP连续包月(50GB)
+    price: 9.0
+    unit: month
+    display_name: 小米云服务黄金VIP 连续包月
+  - label: 白金VIP连续包月(200GB)
+    price: 19.0
+    unit: month
+    display_name: 小米云服务白金VIP 连续包月
+  - label: 钻石VIP连续包月(2048GB)
+    price: 49.0
+    unit: month
+    display_name: 小米云服务钻石VIP 连续包月

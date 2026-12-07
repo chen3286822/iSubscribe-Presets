@@ -1,0 +1,31 @@
+companies:
+  processon:
+    zh: ProcessOn
+    en: ProcessOn
+    zh_sort: p
+    en_sort: processon
+presets:
+- key: processon
+  name: ProcessOn 会员
+  company: processon
+  category: tools
+  icon: doc
+  color: '#2362FB'
+  url: https://www.processon.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 159.0
+  supports_stacked_tiers: false
+  aliases:
+  - ProcessOn
+  - ProcessOn个人版
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: ProcessOn 会员 连续包月
+  - label: 年卡
+    price: 159.0
+    unit: year
+    display_name: ProcessOn 会员 年卡

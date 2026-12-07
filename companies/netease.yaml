@@ -48,3 +48,27 @@ presets:
   - uu
   - 加速器
   - 网易uu
+- key: youdao_note
+  name: 有道云笔记会员
+  company: netease
+  category: tools
+  icon: doc
+  color: '#E53935'
+  url: https://note.youdao.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 有道云笔记
+  - 有道云笔记高级账户
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 有道云笔记会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 有道云笔记会员 年卡

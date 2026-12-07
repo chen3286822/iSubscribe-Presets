@@ -1,0 +1,32 @@
+companies:
+  gitmind:
+    zh: 思乎
+    en: GitMind
+    zh_sort: s
+    en_sort: gitmind
+presets:
+- key: gitmind
+  name: GitMind 思乎会员
+  company: gitmind
+  category: tools
+  icon: doc
+  color: '#3072F6'
+  url: https://gitmind.cn/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: false
+  aliases:
+  - GitMind
+  - 思乎
+  - GitMind思维导图
+  plans:
+  - label: 连续包月
+    price: 29.0
+    unit: month
+    display_name: GitMind 思乎会员 连续包月
+  - label: 年卡
+    price: 199.0
+    unit: year
+    display_name: GitMind 思乎会员 年卡

@@ -1,0 +1,39 @@
+companies:
+  xunlei:
+    zh: 迅雷
+    en: Xunlei
+    zh_sort: xunlei
+    en_sort: xunlei
+presets:
+- key: xunlei_vip
+  name: 迅雷会员
+  company: xunlei
+  category: tools
+  icon: bolt
+  color: '#12B7F5'
+  url: https://vip.xunlei.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 迅雷超级会员
+  - 白金会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 迅雷会员 连续包月
+  - label: 超级会员连续包月
+    price: 40.0
+    unit: month
+    display_name: 迅雷超级会员 连续包月
+  - label: 年卡
+    price: 298.0
+    unit: year
+    display_name: 迅雷会员 年卡
+  - label: 超级会员年卡
+    price: 398.0
+    unit: year
+    display_name: 迅雷超级会员 年卡

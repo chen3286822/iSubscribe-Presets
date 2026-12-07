@@ -1,0 +1,32 @@
+companies:
+  js_design:
+    zh: 即时设计
+    en: Jishisheji
+    zh_sort: j
+    en_sort: jishisheji
+presets:
+- key: js_design
+  name: 即时设计专业版
+  company: js_design
+  category: tools
+  icon: palette
+  color: '#4A31F2'
+  url: https://js.design/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 399.0
+  supports_stacked_tiers: false
+  aliases:
+  - 即时设计
+  - Js Design
+  - 即时设计专业版
+  plans:
+  - label: 连续包月
+    price: 49.0
+    unit: month
+    display_name: 即时设计专业版 连续包月
+  - label: 年卡
+    price: 399.0
+    unit: year
+    display_name: 即时设计专业版 年卡

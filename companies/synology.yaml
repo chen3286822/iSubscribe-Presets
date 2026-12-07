@@ -1,0 +1,31 @@
+companies:
+  synology:
+    zh: 群晖
+    en: Synology
+    zh_sort: qunhui
+    en_sort: synology
+presets:
+- key: synology_c2_storage
+  name: Synology C2 Storage
+  company: synology
+  category: cloud
+  icon: server
+  color: '#B12D35'
+  url: https://c2.synology.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - C2 Storage
+  - 群晖C2云存储
+  plans:
+  - label: Plan I 1TB 年卡
+    price: 49.99
+    unit: year
+    display_name: Synology C2 Storage Plan I 1TB 年卡
+  - label: Plan II 2TB 年卡
+    price: 99.99
+    unit: year
+    display_name: Synology C2 Storage Plan II 2TB 年卡

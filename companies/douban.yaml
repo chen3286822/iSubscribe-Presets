@@ -1,0 +1,28 @@
+companies:
+  douban:
+    zh: 豆瓣
+    en: Douban
+    zh_sort: douban
+    en_sort: douban
+presets:
+- key: douban_time
+  name: 豆瓣时间会员
+  company: douban
+  category: music-reading
+  icon: book
+  color: '#007722'
+  url: https://www.douban.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 豆瓣读书
+  - 豆瓣时间
+  - 豆瓣时间年卡
+  plans:
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 豆瓣时间会员 年卡

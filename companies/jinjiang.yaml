@@ -1,0 +1,37 @@
+companies:
+  jinjiang:
+    zh: 晋江文学城
+    en: Jinjiang Literature City
+    zh_sort: jinjiangwenxuecheng
+    en_sort: jinjiang literature city
+presets:
+- key: jinjiang_vip
+  name: 晋江文学城VIP会员
+  company: jinjiang
+  category: music-reading
+  icon: book
+  color: '#E73828'
+  url: https://www.jjwxc.net/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - 晋江文学城
+  - 晋江VIP
+  - 晋江小说
+  plans:
+  - label: 连续包月
+    price: 10.0
+    unit: month
+    display_name: 晋江文学城VIP会员 连续包月
+  - label: 季卡
+    price: 30.0
+    unit: month
+    count: 3
+    display_name: 晋江文学城VIP会员 季卡
+  - label: 年卡
+    price: 108.0
+    unit: year
+    display_name: 晋江文学城VIP会员 年卡

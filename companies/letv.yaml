@@ -1,0 +1,35 @@
+companies:
+  letv:
+    zh: 乐视视频
+    en: Letv
+    zh_sort: leshi
+    en_sort: letv
+presets:
+- key: letv_vip
+  name: 乐视视频会员
+  company: letv
+  category: entertainment
+  icon: play
+  color: '#FF0000'
+  url: https://www.le.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.9
+  supports_stacked_tiers: false
+  aliases:
+  - 乐视视频
+  - 乐视网
+  plans:
+  - label: 连续包月
+    price: 19.9
+    unit: month
+    display_name: 乐视视频会员 连续包月
+  - label: 季卡
+    price: 58.0
+    unit: month
+    display_name: 乐视视频会员 季卡
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 乐视视频会员 年卡
