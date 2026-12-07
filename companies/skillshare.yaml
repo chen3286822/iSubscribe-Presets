@@ -2,7 +2,7 @@ companies:
   skillshare:
     zh: Skillshare
     en: Skillshare
-    zh_sort: s
+    zh_sort: skillshare
     en_sort: skillshare
 presets:
 - key: skillshare_membership
@@ -24,25 +24,6 @@ presets:
     price: 32.0
     unit: month
     display_name: Skillshare Monthly Membership
-  - label: Annual
-    price: 167.88
-    unit: year
-    display_name: Skillshare Annual Membership
-- key: skillshare
-  name: Skillshare
-  company: skillshare
-  category: ai
-  icon: sparkles
-  color: '#00FF84'
-  url: https://www.skillshare.com
-  currency: USD
-  unit: year
-  count: 1
-  price: 167.88
-  supports_stacked_tiers: false
-  aliases:
-  - skillshare membership
-  plans:
   - label: Annual
     price: 167.88
     unit: year

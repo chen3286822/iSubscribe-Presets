@@ -29,30 +29,6 @@ presets:
     price: 200.0
     unit: month
     display_name: Windsurf Max
-- key: windsurf
-  name: Windsurf Pro
-  company: windsurf
-  category: ai
-  icon: sparkles
-  color: '#10B981'
-  url: https://windsurf.com/pricing
-  currency: USD
-  unit: month
-  count: 1
-  price: 20.0
-  supports_stacked_tiers: false
-  aliases:
-  - Windsurf
-  - Codeium Windsurf
-  plans:
-  - label: Pro
-    price: 20.0
-    unit: month
-    display_name: Windsurf Pro
-  - label: Max
-    price: 200.0
-    unit: month
-    display_name: Windsurf Max
   - label: Teams
     price: 80.0
     unit: month

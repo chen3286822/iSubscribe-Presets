@@ -2252,7 +2252,7 @@ companies:
   shutterstock:
     zh: Shutterstock
     en: Shutterstock
-    zh_sort: s
+    zh_sort: shutterstock
     en_sort: shutterstock
   simplelogin:
     zh: SimpleLogin
@@ -2272,7 +2272,7 @@ companies:
   skillshare:
     zh: Skillshare
     en: Skillshare
-    zh_sort: s
+    zh_sort: skillshare
     en_sort: skillshare
   skylum:
     zh: Skylum
@@ -3317,7 +3317,7 @@ presets:
   currency: USD
   unit: month
   count: 1
-  price: 20.0
+  price: 24.0
   supports_stacked_tiers: false
   aliases:
   - Airtable Team
@@ -4622,6 +4622,7 @@ presets:
   aliases:
   - Bear Notes
   - 熊掌记
+  - Bear Notes Pro
   plans:
   - label: 月付
     price: 2.99
@@ -4631,30 +4632,6 @@ presets:
     price: 29.99
     unit: year
     display_name: Bear Pro 年付
-- key: bear_notes_pro
-  name: Bear Notes Pro
-  company: bear
-  category: tools
-  icon: doc
-  color: '#E0583B'
-  url: https://bear.app
-  currency: USD
-  unit: month
-  count: 1
-  price: 2.99
-  supports_stacked_tiers: false
-  aliases:
-  - Bear Pro
-  - Bear Notes
-  plans:
-  - label: Monthly
-    price: 2.99
-    unit: month
-    display_name: Bear Notes Pro Monthly
-  - label: Annual
-    price: 29.99
-    unit: year
-    display_name: Bear Notes Pro Annual
 - key: beautiful_ai
   name: Beautiful.ai
   company: beautiful_ai
@@ -15856,13 +15833,17 @@ presets:
   aliases:
   - Shutterstock Images
   plans:
-  - label: 10 Images/Month Annual
+  - label: 10 Images/Month
     price: 49.0
-    unit: year
+    unit: month
     display_name: Shutterstock 10 Images/Month Plan
-  - label: 50 Images/Month Annual
-    price: 149.0
+  - label: 10 Images/Month (Annual Prepaid)
+    price: 348.0
     unit: year
+    display_name: Shutterstock 10 Images/Month Annual Prepaid
+  - label: 50 Images/Month
+    price: 149.0
+    unit: month
     display_name: Shutterstock 50 Images/Month Plan
 - key: simplelogin
   name: SimpleLogin Premium
@@ -15957,25 +15938,6 @@ presets:
     price: 32.0
     unit: month
     display_name: Skillshare Monthly Membership
-  - label: Annual
-    price: 167.88
-    unit: year
-    display_name: Skillshare Annual Membership
-- key: skillshare
-  name: Skillshare
-  company: skillshare
-  category: ai
-  icon: sparkles
-  color: '#00FF84'
-  url: https://www.skillshare.com
-  currency: USD
-  unit: year
-  count: 1
-  price: 167.88
-  supports_stacked_tiers: false
-  aliases:
-  - skillshare membership
-  plans:
   - label: Annual
     price: 167.88
     unit: year
@@ -16935,12 +16897,12 @@ presets:
   name: Talkspace Therapy
   company: talkspace
   category: fitness
-  icon: credit_card
+  icon: fitness
   color: '#002B49'
   url: https://www.talkspace.com
   currency: USD
-  unit: week
-  count: 4
+  unit: month
+  count: 1
   price: 260.0
   supports_stacked_tiers: false
   aliases:
@@ -18868,30 +18830,6 @@ presets:
   category: tools
   icon: code
   color: '#2563EB'
-  url: https://windsurf.com/pricing
-  currency: USD
-  unit: month
-  count: 1
-  price: 20.0
-  supports_stacked_tiers: false
-  aliases:
-  - Windsurf
-  - Codeium Windsurf
-  plans:
-  - label: Pro
-    price: 20.0
-    unit: month
-    display_name: Windsurf Pro
-  - label: Max
-    price: 200.0
-    unit: month
-    display_name: Windsurf Max
-- key: windsurf
-  name: Windsurf Pro
-  company: windsurf
-  category: ai
-  icon: sparkles
-  color: '#10B981'
   url: https://windsurf.com/pricing
   currency: USD
   unit: month

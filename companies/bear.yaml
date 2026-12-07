@@ -20,6 +20,7 @@ presets:
   aliases:
   - Bear Notes
   - 熊掌记
+  - Bear Notes Pro
   plans:
   - label: 月付
     price: 2.99
@@ -29,27 +30,3 @@ presets:
     price: 29.99
     unit: year
     display_name: Bear Pro 年付
-- key: bear_notes_pro
-  name: Bear Notes Pro
-  company: bear
-  category: tools
-  icon: doc
-  color: '#E0583B'
-  url: https://bear.app
-  currency: USD
-  unit: month
-  count: 1
-  price: 2.99
-  supports_stacked_tiers: false
-  aliases:
-  - Bear Pro
-  - Bear Notes
-  plans:
-  - label: Monthly
-    price: 2.99
-    unit: month
-    display_name: Bear Notes Pro Monthly
-  - label: Annual
-    price: 29.99
-    unit: year
-    display_name: Bear Notes Pro Annual

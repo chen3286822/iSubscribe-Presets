@@ -2902,11 +2902,6 @@ sources:
 - key: 500px_awesome
   pricing_url: https://500px.com/upgrade
   region_note: US USD standard plans
-- key: windsurf
-  pricing_url: https://windsurf.com/pricing
-  app_store_id: '408487735'
-  country: us
-  region_note: US USD standard plans
 - key: bolt_new
   pricing_url: https://bolt.new
   app_store_id: '1554066006'
@@ -2914,11 +2909,6 @@ sources:
   region_note: US USD standard plans
 - key: devin
   pricing_url: https://cognition.ai
-  region_note: US USD standard plans
-- key: bear_notes_pro
-  pricing_url: https://bear.app
-  app_store_id: '1016366447'
-  country: us
   region_note: US USD standard plans
 - key: omnifocus
   pricing_url: https://www.omnigroup.com/omnifocus
@@ -2953,11 +2943,6 @@ sources:
 - key: startmail
   pricing_url: https://www.startmail.com/pricing
   app_store_id: '6768610897'
-  country: us
-  region_note: US USD standard plans
-- key: skillshare
-  pricing_url: https://www.skillshare.com
-  app_store_id: '916819843'
   country: us
   region_note: US USD standard plans
 - key: udemy_personal_plan

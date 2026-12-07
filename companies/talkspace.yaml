@@ -9,12 +9,12 @@ presets:
   name: Talkspace Therapy
   company: talkspace
   category: fitness
-  icon: credit_card
+  icon: fitness
   color: '#002B49'
   url: https://www.talkspace.com
   currency: USD
-  unit: week
-  count: 4
+  unit: month
+  count: 1
   price: 260.0
   supports_stacked_tiers: false
   aliases:
