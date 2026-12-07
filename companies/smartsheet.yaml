@@ -1,0 +1,31 @@
+companies:
+  smartsheet:
+    zh: Smartsheet
+    en: Smartsheet
+    zh_sort: smartsheet
+    en_sort: smartsheet
+presets:
+- key: smartsheet
+  name: Smartsheet
+  company: smartsheet
+  category: tools
+  icon: doc
+  color: '#153643'
+  url: https://www.smartsheet.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Smartsheet Pro
+  - Smartsheet Business
+  plans:
+  - label: Pro
+    price: 9.0
+    unit: month
+    display_name: Smartsheet Pro Monthly
+  - label: Business
+    price: 19.0
+    unit: month
+    display_name: Smartsheet Business Monthly

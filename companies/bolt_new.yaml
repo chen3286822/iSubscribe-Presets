@@ -1,0 +1,27 @@
+companies:
+  bolt_new:
+    zh: Bolt.new
+    en: Bolt.new
+    zh_sort: bolt
+    en_sort: bolt
+presets:
+- key: bolt_new
+  name: Bolt.new Pro
+  company: bolt_new
+  category: ai
+  icon: code
+  color: '#6366F1'
+  url: https://bolt.new
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bolt
+  - Bolt.new
+  plans:
+  - label: Pro
+    price: 20.0
+    unit: month
+    display_name: Bolt.new Pro

@@ -2902,3 +2902,96 @@ sources:
 - key: 500px_awesome
   pricing_url: https://500px.com/upgrade
   region_note: US USD standard plans
+- key: windsurf
+  pricing_url: https://windsurf.com/pricing
+  app_store_id: '408487735'
+  country: us
+  region_note: US USD standard plans
+- key: bolt_new
+  pricing_url: https://bolt.new
+  app_store_id: '1554066006'
+  country: us
+  region_note: US USD standard plans
+- key: devin
+  pricing_url: https://cognition.ai
+  region_note: US USD standard plans
+- key: bear_notes_pro
+  pricing_url: https://bear.app
+  app_store_id: '1016366447'
+  country: us
+  region_note: US USD standard plans
+- key: omnifocus
+  pricing_url: https://www.omnigroup.com/omnifocus
+  app_store_id: '1542143627'
+  country: us
+  region_note: US USD standard plans
+- key: airtable
+  pricing_url: https://airtable.com/pricing
+  app_store_id: '914172636'
+  country: us
+  region_note: US USD standard plans
+- key: smartsheet
+  pricing_url: https://www.smartsheet.com/pricing
+  app_store_id: '568421135'
+  country: us
+  region_note: US USD standard plans
+- key: adobe_photoshop
+  pricing_url: https://www.adobe.com/products/photoshop.html
+  app_store_id: '1457771281'
+  country: us
+  region_note: US USD standard plans
+- key: shutterstock
+  pricing_url: https://www.shutterstock.com/pricing
+  app_store_id: '473347409'
+  country: us
+  region_note: US USD standard plans
+- key: mailbox_org
+  pricing_url: https://mailbox.org/en/pricing
+  app_store_id: '1108187098'
+  country: us
+  region_note: US EUR standard plans
+- key: startmail
+  pricing_url: https://www.startmail.com/pricing
+  app_store_id: '6768610897'
+  country: us
+  region_note: US USD standard plans
+- key: skillshare
+  pricing_url: https://www.skillshare.com
+  app_store_id: '916819843'
+  country: us
+  region_note: US USD standard plans
+- key: udemy_personal_plan
+  pricing_url: https://www.udemy.com
+  app_store_id: '562413829'
+  country: us
+  region_note: US USD standard plans
+- key: edx
+  pricing_url: https://www.edx.org
+  app_store_id: '945480667'
+  country: us
+  region_note: US USD standard plans
+- key: datacamp
+  pricing_url: https://www.datacamp.com/pricing
+  app_store_id: '1263413087'
+  country: us
+  region_note: US USD standard plans
+- key: windy_premium
+  pricing_url: https://www.windy.com
+  app_store_id: '1161387262'
+  country: us
+  region_note: US USD standard plans
+- key: carrot_weather_premium
+  pricing_url: https://carrotweather.com
+  app_store_id: '961390574'
+  country: us
+  region_note: US USD standard plans
+- key: talkspace
+  pricing_url: https://www.talkspace.com
+  app_store_id: '661829386'
+  country: us
+  region_note: US USD standard plans
+- key: equinox_plus
+  pricing_url: https://www.equinoxplus.com
+  app_store_id: '318815572'
+  country: us
+  region_note: US USD standard plans

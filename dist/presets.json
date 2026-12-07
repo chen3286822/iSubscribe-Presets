@@ -71,6 +71,12 @@
       "zh_sort": "airalo",
       "en_sort": "airalo"
     },
+    "airtable": {
+      "zh": "Airtable",
+      "en": "Airtable",
+      "zh_sort": "airtable",
+      "en_sort": "airtable"
+    },
     "akiflow": {
       "zh": "Akiflow",
       "en": "Akiflow",
@@ -299,6 +305,12 @@
       "zh_sort": "blue apron",
       "en_sort": "blue apron"
     },
+    "bolt_new": {
+      "zh": "Bolt.new",
+      "en": "Bolt.new",
+      "zh_sort": "bolt",
+      "en_sort": "bolt"
+    },
     "boosteroid": {
       "zh": "Boosteroid",
       "en": "Boosteroid",
@@ -400,6 +412,12 @@
       "en": "Carrd",
       "zh_sort": "c",
       "en_sort": "c"
+    },
+    "carrot_weather": {
+      "zh": "Carrot Weather",
+      "en": "Carrot Weather",
+      "zh_sort": "carrot_weather",
+      "en_sort": "carrot_weather"
     },
     "castro": {
       "zh": "Castro",
@@ -551,6 +569,12 @@
       "zh_sort": "gudong",
       "en_sort": "codoon"
     },
+    "cognition": {
+      "zh": "Cognition",
+      "en": "Cognition",
+      "zh_sort": "cognition",
+      "en_sort": "cognition"
+    },
     "control_d": {
       "zh": "Control D",
       "en": "Control D",
@@ -664,6 +688,12 @@
       "en": "Dashlane",
       "zh_sort": "dashlane",
       "en_sort": "dashlane"
+    },
+    "datacamp": {
+      "zh": "DataCamp",
+      "en": "DataCamp",
+      "zh_sort": "datacamp",
+      "en_sort": "datacamp"
     },
     "datadog": {
       "zh": "Datadog",
@@ -821,6 +851,12 @@
       "zh_sort": "yidian",
       "en_sort": "ea"
     },
+    "edx": {
+      "zh": "edX",
+      "en": "edX",
+      "zh_sort": "edx",
+      "en_sort": "edx"
+    },
     "egghead": {
       "zh": "egghead.io",
       "en": "Egghead.io",
@@ -862,6 +898,12 @@
       "en": "Epidemic Sound",
       "zh_sort": "epidemic sound",
       "en_sort": "epidemic sound"
+    },
+    "equinox": {
+      "zh": "Equinox",
+      "en": "Equinox",
+      "zh_sort": "equinox",
+      "en_sort": "equinox"
     },
     "espn": {
       "zh": "ESPN",
@@ -1709,6 +1751,12 @@
       "zh_sort": "magnific",
       "en_sort": "magnific_ai"
     },
+    "mailbox_org": {
+      "zh": "Mailbox.org",
+      "en": "Mailbox.org",
+      "zh_sort": "mailbox",
+      "en_sort": "mailbox"
+    },
     "mailchimp": {
       "zh": "Mailchimp",
       "en": "Mailchimp",
@@ -2098,6 +2146,12 @@
       "en": "Obsidian",
       "zh_sort": "obsidian",
       "en_sort": "obsidian"
+    },
+    "omnifocus": {
+      "zh": "Omni Group",
+      "en": "The Omni Group",
+      "zh_sort": "omnigroup",
+      "en_sort": "omnigroup"
     },
     "omnigroup": {
       "zh": "Omni Group",
@@ -2645,6 +2699,12 @@
       "zh_sort": "shortform",
       "en_sort": "shortform"
     },
+    "shutterstock": {
+      "zh": "Shutterstock",
+      "en": "Shutterstock",
+      "zh_sort": "s",
+      "en_sort": "shutterstock"
+    },
     "simplelogin": {
       "zh": "SimpleLogin",
       "en": "SimpleLogin",
@@ -2698,6 +2758,12 @@
       "en": "Smallpdf",
       "zh_sort": "smallpdf",
       "en_sort": "smallpdf"
+    },
+    "smartsheet": {
+      "zh": "Smartsheet",
+      "en": "Smartsheet",
+      "zh_sort": "smartsheet",
+      "en_sort": "smartsheet"
     },
     "snapchat": {
       "zh": "Snapchat",
@@ -2782,6 +2848,12 @@
       "en": "Starlink",
       "zh_sort": "starlink",
       "en_sort": "starlink"
+    },
+    "startmail": {
+      "zh": "StartMail",
+      "en": "StartMail",
+      "zh_sort": "startmail",
+      "en_sort": "startmail"
     },
     "stratechery": {
       "zh": "Stratechery",
@@ -2896,6 +2968,12 @@
       "en": "Tailscale",
       "zh_sort": "tailscale",
       "en_sort": "tailscale"
+    },
+    "talkspace": {
+      "zh": "Talkspace",
+      "en": "Talkspace",
+      "zh_sort": "talkspace",
+      "en_sort": "talkspace"
     },
     "tally": {
       "zh": "Tally",
@@ -3101,6 +3179,12 @@
       "zh_sort": "yubi",
       "en_sort": "ubisoft"
     },
+    "udemy": {
+      "zh": "Udemy",
+      "en": "Udemy",
+      "zh_sort": "udemy",
+      "en_sort": "udemy"
+    },
     "udio": {
       "zh": "Udio AI",
       "en": "Udio",
@@ -3256,6 +3340,12 @@
       "en": "Windsurf",
       "zh_sort": "windsurf",
       "en_sort": "windsurf"
+    },
+    "windy": {
+      "zh": "Windy",
+      "en": "Windy",
+      "zh_sort": "windy",
+      "en_sort": "windy"
     },
     "wired": {
       "zh": "连线",
@@ -3874,6 +3964,38 @@
       ]
     },
     {
+      "key": "adobe_photoshop",
+      "name": "Adobe Photoshop",
+      "company": "adobe",
+      "category": "tools",
+      "icon": "palette",
+      "color": "#31A8FF",
+      "url": "https://www.adobe.com/products/photoshop.html",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 22.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Photoshop",
+        "PS"
+      ],
+      "plans": [
+        {
+          "label": "Annual Plan, billed monthly",
+          "price": 22.99,
+          "unit": "month",
+          "display_name": "Adobe Photoshop Monthly Subscription"
+        },
+        {
+          "label": "Annual Plan, prepaid",
+          "price": 263.88,
+          "unit": "year",
+          "display_name": "Adobe Photoshop Annual Subscription"
+        }
+      ]
+    },
+    {
       "key": "airalo",
       "name": "Airalo eSIM",
       "company": "airalo",
@@ -3895,6 +4017,38 @@
           "price": 5.0,
           "unit": "once",
           "display_name": "Airalo Local eSIM Package"
+        }
+      ]
+    },
+    {
+      "key": "airtable",
+      "name": "Airtable",
+      "company": "airtable",
+      "category": "tools",
+      "icon": "apps",
+      "color": "#18BFFF",
+      "url": "https://airtable.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Airtable Team",
+        "Airtable Plus"
+      ],
+      "plans": [
+        {
+          "label": "Team Monthly",
+          "price": 24.0,
+          "unit": "month",
+          "display_name": "Airtable Team Monthly"
+        },
+        {
+          "label": "Team Annual",
+          "price": 240.0,
+          "unit": "year",
+          "display_name": "Airtable Team Annual"
         }
       ]
     },
@@ -5638,6 +5792,38 @@
       ]
     },
     {
+      "key": "bear_notes_pro",
+      "name": "Bear Notes Pro",
+      "company": "bear",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#E0583B",
+      "url": "https://bear.app",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 2.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Bear Pro",
+        "Bear Notes"
+      ],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 2.99,
+          "unit": "month",
+          "display_name": "Bear Notes Pro Monthly"
+        },
+        {
+          "label": "Annual",
+          "price": 29.99,
+          "unit": "year",
+          "display_name": "Bear Notes Pro Annual"
+        }
+      ]
+    },
+    {
       "key": "beautiful_ai",
       "name": "Beautiful.ai",
       "company": "beautiful_ai",
@@ -6119,6 +6305,32 @@
           "price": 55.0,
           "unit": "week",
           "display_name": "Blue Apron Weekly Plan"
+        }
+      ]
+    },
+    {
+      "key": "bolt_new",
+      "name": "Bolt.new Pro",
+      "company": "bolt_new",
+      "category": "ai",
+      "icon": "code",
+      "color": "#6366F1",
+      "url": "https://bolt.new",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Bolt",
+        "Bolt.new"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "unit": "month",
+          "display_name": "Bolt.new Pro"
         }
       ]
     },
@@ -7120,6 +7332,44 @@
           "price": 49.0,
           "unit": "year",
           "display_name": "Carrd Pro Plus 年卡"
+        }
+      ]
+    },
+    {
+      "key": "carrot_weather_premium",
+      "name": "CARROT Weather Premium",
+      "company": "carrot_weather",
+      "category": "tools",
+      "icon": "sparkles",
+      "color": "#FF6B00",
+      "url": "https://carrotweather.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 19.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "CARROT Weather",
+        "Carrot Weather Tier Club"
+      ],
+      "plans": [
+        {
+          "label": "Tier 1 Annual",
+          "price": 4.99,
+          "unit": "year",
+          "display_name": "CARROT Weather Tier 1 Annual"
+        },
+        {
+          "label": "Tier 2 Annual",
+          "price": 19.99,
+          "unit": "year",
+          "display_name": "CARROT Weather Tier 2 Annual"
+        },
+        {
+          "label": "Tier 3 Annual",
+          "price": 39.99,
+          "unit": "year",
+          "display_name": "CARROT Weather Tier 3 Annual"
         }
       ]
     },
@@ -8191,6 +8441,32 @@
       ]
     },
     {
+      "key": "devin",
+      "name": "Devin",
+      "company": "cognition",
+      "category": "ai",
+      "icon": "brain",
+      "color": "#111111",
+      "url": "https://cognition.ai",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 500.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Devin AI",
+        "Cognition Devin"
+      ],
+      "plans": [
+        {
+          "label": "Standard",
+          "price": 500.0,
+          "unit": "month",
+          "display_name": "Devin Standard"
+        }
+      ]
+    },
+    {
       "key": "control_d",
       "name": "Control D",
       "company": "control_d",
@@ -8730,6 +9006,37 @@
           "price": 4.99,
           "unit": "month",
           "display_name": "Dashlane Premium"
+        }
+      ]
+    },
+    {
+      "key": "datacamp",
+      "name": "DataCamp",
+      "company": "datacamp",
+      "category": "tools",
+      "icon": "code",
+      "color": "#03EF62",
+      "url": "https://www.datacamp.com/pricing",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 149.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "datacamp"
+      ],
+      "plans": [
+        {
+          "label": "Standard Annual",
+          "price": 149.0,
+          "unit": "year",
+          "display_name": "DataCamp Standard Annual"
+        },
+        {
+          "label": "Premium Annual",
+          "price": 399.0,
+          "unit": "year",
+          "display_name": "DataCamp Premium Annual"
         }
       ]
     },
@@ -9579,6 +9886,32 @@
       ]
     },
     {
+      "key": "edx",
+      "name": "edX",
+      "company": "edx",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#02262B",
+      "url": "https://www.edx.org",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 349.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "edX",
+        "edX All-Access"
+      ],
+      "plans": [
+        {
+          "label": "Annual",
+          "price": 349.0,
+          "unit": "year",
+          "display_name": "edX Annual Subscription"
+        }
+      ]
+    },
+    {
       "key": "egghead_io",
       "name": "Egghead.io",
       "company": "egghead",
@@ -9800,6 +10133,37 @@
           "price": 108.0,
           "unit": "year",
           "display_name": "Epidemic Sound Personal Annual"
+        }
+      ]
+    },
+    {
+      "key": "equinox_plus",
+      "name": "Equinox+",
+      "company": "equinox",
+      "category": "fitness",
+      "icon": "fitness",
+      "color": "#000000",
+      "url": "https://www.equinoxplus.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 40.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Equinox Plus"
+      ],
+      "plans": [
+        {
+          "label": "Monthly Membership",
+          "price": 40.0,
+          "unit": "month",
+          "display_name": "Equinox+ Monthly Membership"
+        },
+        {
+          "label": "Annual Membership",
+          "price": 480.0,
+          "unit": "year",
+          "display_name": "Equinox+ Annual Membership"
         }
       ]
     },
@@ -14961,6 +15325,43 @@
       ]
     },
     {
+      "key": "mailbox_org",
+      "name": "Mailbox.org",
+      "company": "mailbox_org",
+      "category": "security",
+      "icon": "lock",
+      "color": "#1B4F72",
+      "url": "https://mailbox.org/en/pricing",
+      "currency": "EUR",
+      "unit": "month",
+      "count": 1,
+      "price": 3.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "mailbox"
+      ],
+      "plans": [
+        {
+          "label": "Light",
+          "price": 1.0,
+          "unit": "month",
+          "display_name": "Mailbox.org Light"
+        },
+        {
+          "label": "Standard",
+          "price": 3.0,
+          "unit": "month",
+          "display_name": "Mailbox.org Standard"
+        },
+        {
+          "label": "Premium",
+          "price": 9.0,
+          "unit": "month",
+          "display_name": "Mailbox.org Premium"
+        }
+      ]
+    },
+    {
       "key": "mailchimp",
       "name": "Mailchimp",
       "company": "mailchimp",
@@ -17322,6 +17723,38 @@
           "price": 96.0,
           "unit": "year",
           "display_name": "Obsidian Publish 年付"
+        }
+      ]
+    },
+    {
+      "key": "omnifocus",
+      "name": "OmniFocus",
+      "company": "omnifocus",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#303273",
+      "url": "https://www.omnigroup.com/omnifocus",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 9.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "OmniFocus Subscription",
+        "OmniFocus 4"
+      ],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 9.99,
+          "unit": "month",
+          "display_name": "OmniFocus Monthly Subscription"
+        },
+        {
+          "label": "Yearly",
+          "price": 99.99,
+          "unit": "year",
+          "display_name": "OmniFocus Yearly Subscription"
         }
       ]
     },
@@ -20320,6 +20753,37 @@
       ]
     },
     {
+      "key": "shutterstock",
+      "name": "Shutterstock",
+      "company": "shutterstock",
+      "category": "tools",
+      "icon": "search",
+      "color": "#E31937",
+      "url": "https://www.shutterstock.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 49.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Shutterstock Images"
+      ],
+      "plans": [
+        {
+          "label": "10 Images/Month Annual",
+          "price": 49.0,
+          "unit": "year",
+          "display_name": "Shutterstock 10 Images/Month Plan"
+        },
+        {
+          "label": "50 Images/Month Annual",
+          "price": 149.0,
+          "unit": "year",
+          "display_name": "Shutterstock 50 Images/Month Plan"
+        }
+      ]
+    },
+    {
       "key": "simplelogin",
       "name": "SimpleLogin Premium",
       "company": "simplelogin",
@@ -20442,6 +20906,31 @@
           "unit": "month",
           "display_name": "Skillshare Monthly Membership"
         },
+        {
+          "label": "Annual",
+          "price": 167.88,
+          "unit": "year",
+          "display_name": "Skillshare Annual Membership"
+        }
+      ]
+    },
+    {
+      "key": "skillshare",
+      "name": "Skillshare",
+      "company": "skillshare",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#00FF84",
+      "url": "https://www.skillshare.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 167.88,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "skillshare membership"
+      ],
+      "plans": [
         {
           "label": "Annual",
           "price": 167.88,
@@ -20617,6 +21106,38 @@
           "price": 108.0,
           "unit": "year",
           "display_name": "Smallpdf Pro 年卡"
+        }
+      ]
+    },
+    {
+      "key": "smartsheet",
+      "name": "Smartsheet",
+      "company": "smartsheet",
+      "category": "tools",
+      "icon": "doc",
+      "color": "#153643",
+      "url": "https://www.smartsheet.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 9.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Smartsheet Pro",
+        "Smartsheet Business"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 9.0,
+          "unit": "month",
+          "display_name": "Smartsheet Pro Monthly"
+        },
+        {
+          "label": "Business",
+          "price": 19.0,
+          "unit": "month",
+          "display_name": "Smartsheet Business Monthly"
         }
       ]
     },
@@ -21055,6 +21576,35 @@
           "price": 120.0,
           "unit": "month",
           "display_name": "Starlink Standard Monthly Service"
+        }
+      ]
+    },
+    {
+      "key": "startmail",
+      "name": "StartMail",
+      "company": "startmail",
+      "category": "security",
+      "icon": "lock",
+      "color": "#3B82F6",
+      "url": "https://www.startmail.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 5.99,
+      "supports_stacked_tiers": false,
+      "aliases": [],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 5.99,
+          "unit": "month",
+          "display_name": "StartMail Monthly"
+        },
+        {
+          "label": "Yearly",
+          "price": 59.99,
+          "unit": "year",
+          "display_name": "StartMail Yearly"
         }
       ]
     },
@@ -21656,6 +22206,31 @@
         "tailscale",
         "ts",
         "组网"
+      ]
+    },
+    {
+      "key": "talkspace",
+      "name": "Talkspace Therapy",
+      "company": "talkspace",
+      "category": "fitness",
+      "icon": "credit_card",
+      "color": "#002B49",
+      "url": "https://www.talkspace.com",
+      "currency": "USD",
+      "unit": "week",
+      "count": 4,
+      "price": 260.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Talkspace"
+      ],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 260.0,
+          "unit": "month",
+          "display_name": "Talkspace Monthly Plan"
+        }
       ]
     },
     {
@@ -23352,6 +23927,38 @@
       ]
     },
     {
+      "key": "udemy_personal_plan",
+      "name": "Udemy Personal Plan",
+      "company": "udemy",
+      "category": "music-reading",
+      "icon": "book",
+      "color": "#A435F0",
+      "url": "https://www.udemy.com",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 19.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Udemy",
+        "Udemy Personal Plan"
+      ],
+      "plans": [
+        {
+          "label": "Monthly",
+          "price": 19.99,
+          "unit": "month",
+          "display_name": "Udemy Personal Plan Monthly"
+        },
+        {
+          "label": "Annual",
+          "price": 199.99,
+          "unit": "year",
+          "display_name": "Udemy Personal Plan Annual"
+        }
+      ]
+    },
+    {
       "key": "udio",
       "name": "Udio Pro",
       "company": "udio",
@@ -24195,6 +24802,70 @@
           "price": 200.0,
           "unit": "month",
           "display_name": "Windsurf Max"
+        }
+      ]
+    },
+    {
+      "key": "windsurf",
+      "name": "Windsurf Pro",
+      "company": "windsurf",
+      "category": "ai",
+      "icon": "sparkles",
+      "color": "#10B981",
+      "url": "https://windsurf.com/pricing",
+      "currency": "USD",
+      "unit": "month",
+      "count": 1,
+      "price": 20.0,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Windsurf",
+        "Codeium Windsurf"
+      ],
+      "plans": [
+        {
+          "label": "Pro",
+          "price": 20.0,
+          "unit": "month",
+          "display_name": "Windsurf Pro"
+        },
+        {
+          "label": "Max",
+          "price": 200.0,
+          "unit": "month",
+          "display_name": "Windsurf Max"
+        },
+        {
+          "label": "Teams",
+          "price": 80.0,
+          "unit": "month",
+          "display_name": "Windsurf Teams"
+        }
+      ]
+    },
+    {
+      "key": "windy_premium",
+      "name": "Windy Premium",
+      "company": "windy",
+      "category": "tools",
+      "icon": "globe",
+      "color": "#0052CC",
+      "url": "https://www.windy.com",
+      "currency": "USD",
+      "unit": "year",
+      "count": 1,
+      "price": 29.99,
+      "supports_stacked_tiers": false,
+      "aliases": [
+        "Windy",
+        "Windy Premium"
+      ],
+      "plans": [
+        {
+          "label": "Annual",
+          "price": 29.99,
+          "unit": "year",
+          "display_name": "Windy Premium Annual"
         }
       ]
     },

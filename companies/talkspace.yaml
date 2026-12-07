@@ -1,0 +1,26 @@
+companies:
+  talkspace:
+    zh: Talkspace
+    en: Talkspace
+    zh_sort: talkspace
+    en_sort: talkspace
+presets:
+- key: talkspace
+  name: Talkspace Therapy
+  company: talkspace
+  category: fitness
+  icon: credit_card
+  color: '#002B49'
+  url: https://www.talkspace.com
+  currency: USD
+  unit: week
+  count: 4
+  price: 260.0
+  supports_stacked_tiers: false
+  aliases:
+  - Talkspace
+  plans:
+  - label: Monthly
+    price: 260.0
+    unit: month
+    display_name: Talkspace Monthly Plan

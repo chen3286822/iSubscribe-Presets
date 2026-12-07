@@ -1,0 +1,30 @@
+companies:
+  datacamp:
+    zh: DataCamp
+    en: DataCamp
+    zh_sort: datacamp
+    en_sort: datacamp
+presets:
+- key: datacamp
+  name: DataCamp
+  company: datacamp
+  category: tools
+  icon: code
+  color: '#03EF62'
+  url: https://www.datacamp.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - datacamp
+  plans:
+  - label: Standard Annual
+    price: 149.0
+    unit: year
+    display_name: DataCamp Standard Annual
+  - label: Premium Annual
+    price: 399.0
+    unit: year
+    display_name: DataCamp Premium Annual

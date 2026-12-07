@@ -1,0 +1,30 @@
+companies:
+  equinox:
+    zh: Equinox
+    en: Equinox
+    zh_sort: equinox
+    en_sort: equinox
+presets:
+- key: equinox_plus
+  name: Equinox+
+  company: equinox
+  category: fitness
+  icon: fitness
+  color: '#000000'
+  url: https://www.equinoxplus.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 40.0
+  supports_stacked_tiers: false
+  aliases:
+  - Equinox Plus
+  plans:
+  - label: Monthly Membership
+    price: 40.0
+    unit: month
+    display_name: Equinox+ Monthly Membership
+  - label: Annual Membership
+    price: 480.0
+    unit: year
+    display_name: Equinox+ Annual Membership

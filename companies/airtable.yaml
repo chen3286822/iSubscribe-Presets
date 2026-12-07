@@ -1,0 +1,31 @@
+companies:
+  airtable:
+    zh: Airtable
+    en: Airtable
+    zh_sort: airtable
+    en_sort: airtable
+presets:
+- key: airtable
+  name: Airtable
+  company: airtable
+  category: tools
+  icon: apps
+  color: '#18BFFF'
+  url: https://airtable.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - Airtable Team
+  - Airtable Plus
+  plans:
+  - label: Team Monthly
+    price: 24.0
+    unit: month
+    display_name: Airtable Team Monthly
+  - label: Team Annual
+    price: 240.0
+    unit: year
+    display_name: Airtable Team Annual
