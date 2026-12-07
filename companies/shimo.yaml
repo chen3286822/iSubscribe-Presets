@@ -22,7 +22,7 @@ presets:
   - 石墨文档VIP
   plans:
   - label: 连续包月
-    price: 9.9
+    price: 18.0
     unit: month
     display_name: 石墨文档高级版 连续包月
   - label: 年卡

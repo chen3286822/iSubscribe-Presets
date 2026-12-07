@@ -4,6 +4,11 @@ companies:
     en: Baicizhan
     zh_sort: baicizhan
     en_sort: baicizhan
+  bubei:
+    zh: 不背单词
+    en: Bubei
+    zh_sort: bubei
+    en_sort: bubei
 presets:
 - key: baicizhan_vip
   name: 百词斩会员
@@ -31,7 +36,7 @@ presets:
     display_name: 百词斩会员 年卡
 - key: bubei_words
   name: 不背单词会员
-  company: baicizhan
+  company: bubei
   category: music-reading
   icon: book
   color: '#2ECC71'

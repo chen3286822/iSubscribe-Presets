@@ -29,27 +29,3 @@ presets:
     price: 128.0
     unit: year
     display_name: 小红书会员 年卡
-- key: xiaohongshu_member
-  name: 小红书会员
-  company: xiaohongshu
-  category: social
-  icon: social
-  color: '#FF2442'
-  url: https://www.xiaohongshu.com
-  currency: CNY
-  unit: month
-  count: 1
-  price: 19.8
-  supports_stacked_tiers: false
-  aliases:
-  - 小红书薯队长
-  - 小红书会员
-  plans:
-  - label: 连续包月
-    price: 19.8
-    unit: month
-    display_name: 小红书会员 连续包月
-  - label: 年卡
-    price: 198.0
-    unit: year
-    display_name: 小红书会员 年卡

@@ -426,17 +426,9 @@ sources:
   app_store_id: '6443615873'
   country: cn
   region_note: CN CNY standard plans
-- key: video_editor_plugins_cn
-  pricing_url: https://www.ejiayin.net/
-  region_note: CN CNY standard plans
 - key: dida365_pro
   pricing_url: https://dida365.com
   app_store_id: '626144601'
-  country: cn
-  region_note: CN CNY standard plans
-- key: jijiandaiban_vip
-  pricing_url: https://www.dida365.com
-  app_store_id: '993066159'
   country: cn
   region_note: CN CNY standard plans
 - key: flomo_pro
@@ -513,9 +505,6 @@ sources:
   region_note: CN CNY standard plans
 - key: qunar_travel_card
   pricing_url: https://www.qunar.com
-  region_note: CN CNY standard plans
-- key: qingju_bike_monthly
-  pricing_url: https://www.didiglobal.com
   region_note: CN CNY standard plans
 - key: amap_ride
   pricing_url: https://www.autonavi.com/
@@ -595,14 +584,6 @@ sources:
 - key: taptap_vip
   pricing_url: https://www.taptap.cn/
   region_note: CN CNY standard plans
-- key: xiaohongshu_member
-  pricing_url: https://www.xiaohongshu.com
-  app_store_id: '741292507'
-  country: cn
-  region_note: CN CNY standard plans
-- key: qingju_card
-  pricing_url: https://www.didiglobal.com
-  region_note: CN CNY standard plans
 - key: tencent_start_cloud_game
   pricing_url: https://start.qq.com
   app_store_id: '6756707424'
@@ -634,10 +615,7 @@ sources:
   app_store_id: '444934666'
   country: cn
   region_note: CN CNY standard plans
-- key: qq_green_diamond
-  pricing_url: https://y.qq.com/
-  region_note: CN CNY standard plans
-- key: huawei_cloud__l
+- key: huawei_cloud_l
   pricing_url: https://www.huaweicloud.com/
   region_note: CN CNY standard plans
 - key: volcengine_cloud_server
@@ -747,11 +725,6 @@ sources:
 - key: momo_vip
   pricing_url: https://www.immomo.com
   app_store_id: '448165862'
-  country: cn
-  region_note: CN CNY standard plans
-- key: douban_member
-  pricing_url: https://www.douban.com
-  app_store_id: '907002334'
   country: cn
   region_note: CN CNY standard plans
 - key: tencent_docs

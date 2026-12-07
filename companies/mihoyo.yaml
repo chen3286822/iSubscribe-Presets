@@ -4,6 +4,11 @@ companies:
     en: miHoYo
     zh_sort: mihoyo
     en_sort: mihoyo
+  kuro:
+    zh: 库洛游戏
+    en: Kuro Games
+    zh_sort: kuluo
+    en_sort: kuro
 presets:
 - key: genshin_welkin
   name: 原神 月卡 (空月祝福)
@@ -19,7 +24,6 @@ presets:
   aliases:
   - 原神
   - ys
-  - 月卡
   - 空月
   - mihoyo
 - key: hsr_express_pass
@@ -57,7 +61,7 @@ presets:
   - mihoyo
 - key: wuthering_waves_lunars_observer
   name: 鸣潮 月相观测卡
-  company: mihoyo
+  company: kuro
   category: gaming
   icon: game
   color: '#333333'

@@ -124,7 +124,6 @@ includes:
 - companies/descript.yaml
 - companies/dewu.yaml
 - companies/dida365.yaml
-- companies/didi.yaml
 - companies/digitalocean.yaml
 - companies/dingdong.yaml
 - companies/discord.yaml
@@ -499,7 +498,6 @@ includes:
 - companies/ticktick.yaml
 - companies/tidal.yaml
 - companies/tinder.yaml
-- companies/todo_todo.yaml
 - companies/todoist.yaml
 - companies/together_ai.yaml
 - companies/tongcheng.yaml
@@ -525,7 +523,6 @@ includes:
 - companies/upyun.yaml
 - companies/v0.yaml
 - companies/vercel.yaml
-- companies/video_editor_plugins_cn.yaml
 - companies/vimeo.yaml
 - companies/vip.yaml
 - companies/visible.yaml
