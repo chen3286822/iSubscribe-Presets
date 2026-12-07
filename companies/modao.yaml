@@ -1,0 +1,32 @@
+companies:
+  modao:
+    zh: 墨刀
+    en: Mockplus
+    zh_sort: m
+    en_sort: mockplus
+presets:
+- key: modao
+  name: 墨刀个人版
+  company: modao
+  category: tools
+  icon: palette
+  color: '#1877F2'
+  url: https://modao.cc/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 219.0
+  supports_stacked_tiers: false
+  aliases:
+  - 墨刀
+  - Modao
+  - 墨刀个人版
+  plans:
+  - label: 包月
+    price: 29.0
+    unit: month
+    display_name: 墨刀个人版 包月
+  - label: 年卡
+    price: 219.0
+    unit: year
+    display_name: 墨刀个人版 年卡

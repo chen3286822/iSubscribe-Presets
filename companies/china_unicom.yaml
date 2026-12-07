@@ -33,3 +33,27 @@ presets:
     price: 999.0
     unit: year
     display_name: 中国联通 家庭套餐 (包年)
+- key: china_unicom_cloud_disk
+  name: 联通云盘会员
+  company: china_unicom
+  category: cloud
+  icon: cloud
+  color: '#E60012'
+  url: https://pan.wo.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 联通云盘
+  - 沃云盘会员
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: 联通云盘会员 连续包月
+  - label: 年卡
+    price: 158.0
+    unit: year
+    display_name: 联通云盘会员 年卡

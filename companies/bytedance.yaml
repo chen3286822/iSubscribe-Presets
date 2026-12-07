@@ -109,3 +109,193 @@ presets:
     price: 168.0
     unit: year
     display_name: 抖音短剧 VIP 连续包年
+- key: kling_ai
+  name: 可灵 AI
+  company: bytedance
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://klingai.kuaishou.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 66.0
+  supports_stacked_tiers: false
+  aliases:
+  - Kling AI
+  - 可灵AI
+  plans:
+  - label: 黄金会员连续包月
+    price: 66.0
+    unit: month
+    display_name: 可灵 AI 黄金会员连续包月
+  - label: 黄金会员年卡
+    price: 699.0
+    unit: year
+    display_name: 可灵 AI 黄金会员年卡
+- key: coze_cn
+  name: 扣子专业版
+  company: bytedance
+  category: ai
+  icon: brain
+  color: '#3B82F6'
+  url: https://www.coze.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Coze CN
+  - 扣子
+  - Coze专业版
+  plans:
+  - label: 专业版连续包月
+    price: 99.0
+    unit: month
+    display_name: 扣子专业版 连续包月
+  - label: 专业版年卡
+    price: 999.0
+    unit: year
+    display_name: 扣子专业版 年卡
+- key: trae_cn
+  name: Trae CN
+  company: bytedance
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://www.trae.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Trae
+  - Trae IDE
+  plans:
+  - label: 免费版
+    price: 0.0
+    unit: month
+    display_name: Trae CN 免费版
+- key: marscode
+  name: MarsCode
+  company: bytedance
+  category: tools
+  icon: code
+  color: '#3B82F6'
+  url: https://www.marscode.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - 豆包MarsCode
+  - MarsCode编程助手
+  plans:
+  - label: 个人免费版
+    price: 0.0
+    unit: month
+    display_name: MarsCode 个人免费版
+- key: hongguo_danjutu
+  name: 红果短剧会员
+  company: bytedance
+  category: entertainment
+  icon: film
+  color: '#FF2442'
+  url: https://hongguo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - 红果短剧
+  - 红果免费短剧VIP
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 红果短剧会员 连续包月
+  - label: 年卡
+    price: 158.0
+    unit: year
+    display_name: 红果短剧会员 年卡
+- key: xigua_video
+  name: 西瓜视频会员
+  company: bytedance
+  category: entertainment
+  icon: film
+  color: '#F35336'
+  url: https://www.ixigua.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 西瓜视频VIP
+  - 西瓜VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 西瓜视频会员 连续包月
+  - label: 年卡
+    price: 238.0
+    unit: year
+    display_name: 西瓜视频会员 年卡
+- key: fanqie_novel
+  name: 番茄小说会员
+  company: bytedance
+  category: music-reading
+  icon: book
+  color: '#FF4D4F'
+  url: https://fanqienovel.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - 番茄小说
+  - 番茄免费小说
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 番茄小说会员 连续包月
+  - label: 连续包季
+    price: 53.0
+    unit: month
+    count: 3
+    display_name: 番茄小说会员 连续包季
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 番茄小说会员 年卡
+- key: mubu
+  name: 幕布高级版
+  company: bytedance
+  category: tools
+  icon: doc
+  color: '#4A90E2'
+  url: https://mubu.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: false
+  aliases:
+  - 幕布
+  - 幕布高级会员
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 幕布高级版 连续包月
+  - label: 年卡
+    price: 199.0
+    unit: year
+    display_name: 幕布高级版 年卡

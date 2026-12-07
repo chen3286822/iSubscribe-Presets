@@ -1,0 +1,31 @@
+companies:
+  huanxi_media:
+    zh: 欢喜传媒
+    en: Huanxi Media
+    zh_sort: huanxi
+    en_sort: huanxi media
+presets:
+- key: huanxi_streaming
+  name: 欢喜首映会员
+  company: huanxi_media
+  category: entertainment
+  icon: tv
+  color: '#E50914'
+  url: https://www.huanxi.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 欢喜首映VIP
+  - 欢喜首映
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 欢喜首映会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 欢喜首映会员 年卡

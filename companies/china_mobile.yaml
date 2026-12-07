@@ -109,3 +109,27 @@ presets:
     price: 118.0
     unit: year
     display_name: 咪咕音乐白金会员 年卡
+- key: china_mobile_cloud_disk
+  name: 移动云盘会员
+  company: china_mobile
+  category: cloud
+  icon: cloud
+  color: '#0085D0'
+  url: https://yun.cmpassport.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 移动云盘
+  - 彩云会员
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: 移动云盘会员 连续包月
+  - label: 年卡
+    price: 158.0
+    unit: year
+    display_name: 移动云盘会员 年卡

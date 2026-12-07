@@ -1,0 +1,31 @@
+companies:
+  qimao:
+    zh: 七猫
+    en: Qimao
+    zh_sort: qimao
+    en_sort: qimao
+presets:
+- key: qimao_novel
+  name: 七猫免费小说会员
+  company: qimao
+  category: music-reading
+  icon: book
+  color: '#FF7A45'
+  url: https://www.qimao.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 七猫小说
+  - 七猫免费小说
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 七猫免费小说会员 连续包月
+  - label: 年卡
+    price: 168.0
+    unit: year
+    display_name: 七猫免费小说会员 年卡

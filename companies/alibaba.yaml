@@ -208,3 +208,71 @@ presets:
     price: 59.0
     unit: month
     display_name: 通义千问 个人版
+- key: tongyi_lingma
+  name: 通义灵码
+  company: alibaba
+  category: tools
+  icon: code
+  color: '#FF6A00'
+  url: https://lingma.aliyun.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - 通义灵码
+  - Lingma
+  plans:
+  - label: 个人免费版
+    price: 0.0
+    unit: month
+    display_name: 通义灵码 个人免费版
+- key: quark_scanner
+  name: 夸克扫描王会员
+  company: alibaba
+  category: tools
+  icon: search
+  color: '#1F51FF'
+  url: https://pan.quark.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 夸克扫描王
+  - 夸克扫描VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 夸克扫描王会员 连续包月
+  - label: 年卡
+    price: 128.0
+    unit: year
+    display_name: 夸克扫描王会员 年卡
+- key: uc_cloud_disk
+  name: UC 网盘会员
+  company: alibaba
+  category: cloud
+  icon: cloud
+  color: '#FF5000'
+  url: https://uc.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - UC网盘
+  - UC浏览器会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: UC 网盘会员 连续包月
+  - label: 年卡
+    price: 188.0
+    unit: year
+    display_name: UC 网盘会员 年卡

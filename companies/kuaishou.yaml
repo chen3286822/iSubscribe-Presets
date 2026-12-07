@@ -1,0 +1,31 @@
+companies:
+  kuaishou:
+    zh: 快手
+    en: Kuaishou
+    zh_sort: kuaishou
+    en_sort: kuaishou
+presets:
+- key: kuaishou_duanju
+  name: 快手短剧会员
+  company: kuaishou
+  category: entertainment
+  icon: play
+  color: '#FF334B'
+  url: https://www.kuaishou.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 快手短剧
+  - 快手短剧VIP
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 快手短剧会员 连续包月
+  - label: 年卡
+    price: 258.0
+    unit: year
+    display_name: 快手短剧会员 年卡

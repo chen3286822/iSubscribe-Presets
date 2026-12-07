@@ -1,0 +1,27 @@
+companies:
+  yinxiang_biji:
+    zh: 印象笔记
+    en: Evernote China
+    zh_sort: yinxiangbiji
+    en_sort: evernote china
+presets:
+- key: yinxiang_biji_professional
+  name: 印象笔记 专业版
+  company: yinxiang_biji
+  category: tools
+  icon: doc
+  color: '#00A862'
+  url: https://www.yinxiang.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 248.0
+  supports_stacked_tiers: false
+  aliases:
+  - 印象笔记
+  - Evernote
+  plans:
+  - label: 专业版年卡
+    price: 248.0
+    unit: year
+    display_name: 印象笔记 专业版 年卡

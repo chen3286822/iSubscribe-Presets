@@ -1,0 +1,27 @@
+companies:
+  dedao:
+    zh: 得到
+    en: Dedao
+    zh_sort: dedao
+    en_sort: dedao
+presets:
+- key: dedao_member
+  name: 得到 App 会员
+  company: dedao
+  category: music-reading
+  icon: book
+  color: '#FF6B00'
+  url: https://www.dedao.cn/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 365.0
+  supports_stacked_tiers: false
+  aliases:
+  - 得到会员
+  - 得到App
+  plans:
+  - label: 年卡
+    price: 365.0
+    unit: year
+    display_name: 得到 App 会员 年卡

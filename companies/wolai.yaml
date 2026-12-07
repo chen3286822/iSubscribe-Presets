@@ -1,0 +1,31 @@
+companies:
+  wolai:
+    zh: 我来
+    en: Wolai
+    zh_sort: wolai
+    en_sort: wolai
+presets:
+- key: wolai
+  name: Wolai 我来会员
+  company: wolai
+  category: tools
+  icon: doc
+  color: '#00B96B'
+  url: https://www.wolai.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 200.0
+  supports_stacked_tiers: false
+  aliases:
+  - 我来笔记
+  - Wolai云端协作
+  plans:
+  - label: 月卡
+    price: 20.0
+    unit: month
+    display_name: Wolai 我来会员 月卡
+  - label: 年卡
+    price: 200.0
+    unit: year
+    display_name: Wolai 我来会员 年卡

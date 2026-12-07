@@ -83,3 +83,27 @@ presets:
   - label: 标准会员
     price: 59.0
     display_name: 文心一言标准会员月付
+- key: baidu_wenku
+  name: 百度文库会员
+  company: baidu
+  category: tools
+  icon: doc
+  color: '#2932E1'
+  url: https://wenku.baidu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 百度文库
+  - 百度文库VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 百度文库会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 百度文库会员 年卡

@@ -1,0 +1,30 @@
+companies:
+  lanzou:
+    zh: 蓝奏云
+    en: Lanzou
+    zh_sort: lanzouyun
+    en_sort: lanzou
+presets:
+- key: lanzou_vip
+  name: 蓝奏云会员
+  company: lanzou
+  category: cloud
+  icon: cloud
+  color: '#0066FF'
+  url: https://www.lanzou.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 9.9
+  supports_stacked_tiers: false
+  aliases:
+  - 蓝奏云SVIP
+  plans:
+  - label: 月卡
+    price: 9.9
+    unit: month
+    display_name: 蓝奏云会员 月卡
+  - label: 年卡
+    price: 99.0
+    unit: year
+    display_name: 蓝奏云会员 年卡

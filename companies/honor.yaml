@@ -1,0 +1,35 @@
+companies:
+  honor:
+    zh: 荣耀
+    en: Honor
+    zh_sort: rongyao
+    en_sort: honor
+presets:
+- key: honor_cloud_space
+  name: 荣耀云空间会员
+  company: honor
+  category: cloud
+  icon: cloud
+  color: '#002D62'
+  url: https://www.hihonor.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - 荣耀云空间
+  - Honor Cloud Space
+  plans:
+  - label: 50GB 连续包月
+    price: 6.0
+    unit: month
+    display_name: 荣耀云空间 50GB 连续包月
+  - label: 200GB 连续包月
+    price: 21.0
+    unit: month
+    display_name: 荣耀云空间 200GB 连续包月
+  - label: 2048GB 连续包月
+    price: 68.0
+    unit: month
+    display_name: 荣耀云空间 2048GB 连续包月
