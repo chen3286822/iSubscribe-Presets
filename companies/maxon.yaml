@@ -1,0 +1,31 @@
+companies:
+  maxon:
+    zh: Maxon
+    en: Maxon
+    zh_sort: maxon
+    en_sort: maxon
+presets:
+- key: maxon_one
+  name: Maxon One
+  company: maxon
+  category: tools
+  icon: palette
+  color: '#000000'
+  url: https://www.maxon.net
+  currency: USD
+  unit: year
+  count: 1
+  price: 1199.0
+  supports_stacked_tiers: false
+  aliases:
+  - Maxon One
+  - Cinema 4D
+  plans:
+  - label: Monthly
+    price: 149.0
+    unit: month
+    display_name: Maxon One Monthly
+  - label: Annual
+    price: 1199.0
+    unit: year
+    display_name: Maxon One Annual

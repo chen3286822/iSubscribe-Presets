@@ -1,0 +1,35 @@
+companies:
+  flickr:
+    zh: Flickr
+    en: Flickr
+    zh_sort: flickr
+    en_sort: flickr
+presets:
+- key: flickr_pro
+  name: Flickr Pro
+  company: flickr
+  category: tools
+  icon: doc
+  color: '#0063DC'
+  url: https://www.flickr.com/account/upgrade/pro
+  currency: USD
+  unit: year
+  count: 1
+  price: 84.99
+  supports_stacked_tiers: false
+  aliases:
+  - Flickr Pro
+  plans:
+  - label: 月度方案
+    price: 11.99
+    unit: month
+    display_name: Flickr Pro 月度方案
+  - label: 年度方案
+    price: 84.99
+    unit: year
+    display_name: Flickr Pro 年度方案
+  - label: 2年方案
+    price: 151.99
+    unit: year
+    count: 2
+    display_name: Flickr Pro 2年方案

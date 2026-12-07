@@ -1,0 +1,31 @@
+companies:
+  instacart:
+    zh: Instacart
+    en: Instacart
+    zh_sort: instacart
+    en_sort: instacart
+presets:
+- key: instacart_plus
+  name: Instacart+
+  company: instacart
+  category: shopping
+  icon: bag
+  color: '#43B02A'
+  url: https://www.instacart.com/instacart-plus
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Instacart Plus
+  - Instacart Express
+  plans:
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Instacart+ Annual
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Instacart+ Monthly

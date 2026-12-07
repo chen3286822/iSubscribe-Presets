@@ -1,0 +1,34 @@
+companies:
+  carbonite:
+    zh: Carbonite
+    en: Carbonite
+    zh_sort: carbonite
+    en_sort: carbonite
+presets:
+- key: carbonite
+  name: Carbonite Safe
+  company: carbonite
+  category: cloud
+  icon: cloud
+  color: '#0052CC'
+  url: https://www.carbonite.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 57.59
+  supports_stacked_tiers: false
+  aliases:
+  - carbonite
+  plans:
+  - label: Basic
+    price: 57.59
+    unit: year
+    display_name: Carbonite Safe Basic
+  - label: Plus
+    price: 52.6
+    unit: year
+    display_name: Carbonite Safe Plus
+  - label: Prime
+    price: 97.19
+    unit: year
+    display_name: Carbonite Safe Prime

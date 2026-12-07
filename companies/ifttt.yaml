@@ -1,0 +1,39 @@
+companies:
+  ifttt:
+    zh: IFTTT
+    en: IFTTT
+    zh_sort: ifttt
+    en_sort: ifttt
+presets:
+- key: ifttt_pro
+  name: IFTTT Pro
+  company: ifttt
+  category: tools
+  icon: bolt
+  color: '#000000'
+  url: https://ifttt.com/plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.99
+  supports_stacked_tiers: false
+  aliases:
+  - IFTTT
+  - IFTTT Pro
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: IFTTT Free
+  - label: Starter
+    price: 2.99
+    unit: month
+    display_name: IFTTT Starter Monthly
+  - label: Pro
+    price: 7.99
+    unit: month
+    display_name: IFTTT Pro Monthly
+  - label: Pro+
+    price: 19.99
+    unit: month
+    display_name: IFTTT Pro+ Monthly

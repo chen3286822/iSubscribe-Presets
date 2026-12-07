@@ -1,0 +1,30 @@
+companies:
+  kit:
+    zh: Kit
+    en: Kit
+    zh_sort: kit
+    en_sort: kit
+presets:
+- key: kit
+  name: Kit
+  company: kit
+  category: tools
+  icon: doc
+  color: '#FB623F'
+  url: https://kit.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - convertkit
+  plans:
+  - label: Creator Monthly
+    price: 29.0
+    unit: month
+    display_name: Kit Creator Monthly
+  - label: Creator Yearly
+    price: 25.0
+    unit: year
+    display_name: Kit Creator Yearly

@@ -1,0 +1,31 @@
+companies:
+  heygen:
+    zh: HeyGen AI
+    en: HeyGen
+    zh_sort: heygen
+    en_sort: heygen
+presets:
+- key: heygen
+  name: HeyGen Creator
+  company: heygen
+  category: ai
+  icon: tv
+  color: '#6C5CE7'
+  url: https://www.heygen.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - HeyGen
+  - HeyGen AI
+  plans:
+  - label: Creator Monthly
+    price: 29.0
+    unit: month
+    display_name: HeyGen Creator Monthly
+  - label: Pro Monthly
+    price: 49.0
+    unit: month
+    display_name: HeyGen Pro Monthly

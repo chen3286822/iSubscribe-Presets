@@ -1,0 +1,30 @@
+companies:
+  the_economist:
+    zh: 经济学人
+    en: The Economist
+    zh_sort: jingjixueren
+    en_sort: the economist
+presets:
+- key: the_economist
+  name: The Economist
+  company: the_economist
+  category: music-reading
+  icon: doc
+  color: '#E3120B'
+  url: https://subscribenow.economist.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 239.0
+  supports_stacked_tiers: false
+  aliases:
+  - Economist
+  plans:
+  - label: Digital Annual
+    price: 239.0
+    unit: year
+    display_name: The Economist Digital Annual
+  - label: Digital Monthly
+    price: 25.0
+    unit: month
+    display_name: The Economist Digital Monthly

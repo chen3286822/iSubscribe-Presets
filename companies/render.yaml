@@ -1,0 +1,31 @@
+companies:
+  render:
+    zh: Render
+    en: Render
+    zh_sort: render
+    en_sort: render
+presets:
+- key: render
+  name: Render
+  company: render
+  category: cloud
+  icon: server
+  color: '#46E3B7'
+  url: https://render.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Render Pro
+  - Render Team
+  plans:
+  - label: Hobby
+    price: 0.0
+    unit: month
+    display_name: Render Hobby
+  - label: Pro
+    price: 19.0
+    unit: month
+    display_name: Render Pro

@@ -1,0 +1,31 @@
+companies:
+  smallpdf:
+    zh: Smallpdf
+    en: Smallpdf
+    zh_sort: smallpdf
+    en_sort: smallpdf
+presets:
+- key: smallpdf
+  name: Smallpdf Pro
+  company: smallpdf
+  category: tools
+  icon: doc
+  color: '#3B82F6'
+  url: https://smallpdf.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - smallpdf
+  - smallpdf pro
+  plans:
+  - label: Monthly
+    price: 12.0
+    unit: month
+    display_name: Smallpdf Pro 月卡
+  - label: Yearly
+    price: 108.0
+    unit: year
+    display_name: Smallpdf Pro 年卡

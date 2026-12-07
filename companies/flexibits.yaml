@@ -1,0 +1,35 @@
+companies:
+  flexibits:
+    zh: Flexibits
+    en: Flexibits
+    zh_sort: flexibits
+    en_sort: flexibits
+presets:
+- key: fantastical
+  name: Fantastical
+  company: flexibits
+  category: tools
+  icon: doc
+  color: '#E53935'
+  url: https://flexibits.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 56.0
+  supports_stacked_tiers: false
+  aliases:
+  - Flexibits Premium
+  - Fantastical Premium
+  plans:
+  - label: Individual Monthly
+    price: 6.99
+    unit: month
+    display_name: Fantastical Individual Monthly
+  - label: Individual Annual
+    price: 56.0
+    unit: year
+    display_name: Fantastical Individual Annual
+  - label: Family Annual
+    price: 99.99
+    unit: year
+    display_name: Fantastical Family Annual

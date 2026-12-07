@@ -1,0 +1,26 @@
+companies:
+  popclip:
+    zh: PopClip
+    en: PopClip
+    zh_sort: popclip
+    en_sort: popclip
+presets:
+- key: popclip
+  name: PopClip
+  company: popclip
+  category: tools
+  icon: sparkles
+  color: '#007AFF'
+  url: https://www.popclip.app
+  currency: USD
+  unit: once
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - PopClip
+  plans:
+  - label: License
+    price: 15.0
+    unit: once
+    display_name: PopClip License

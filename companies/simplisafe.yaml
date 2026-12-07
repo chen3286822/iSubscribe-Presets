@@ -1,0 +1,31 @@
+companies:
+  simplisafe:
+    zh: 智安
+    en: SimpliSafe
+    zh_sort: zhian
+    en_sort: simplisafe
+presets:
+- key: simplisafe_monitoring
+  name: SimpliSafe Monitoring
+  company: simplisafe
+  category: security
+  icon: lock
+  color: '#0055A5'
+  url: https://simplisafe.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - simplisafe monitoring
+  - simplisafe security
+  plans:
+  - label: Standard Monitoring
+    price: 19.99
+    unit: month
+    display_name: SimpliSafe Standard Monitoring 月卡
+  - label: Interactive Monitoring
+    price: 29.99
+    unit: month
+    display_name: SimpliSafe Interactive Monitoring 月卡

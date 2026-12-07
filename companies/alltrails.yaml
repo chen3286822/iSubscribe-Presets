@@ -1,0 +1,27 @@
+companies:
+  alltrails:
+    zh: AllTrails
+    en: AllTrails
+    zh_sort: alltrails
+    en_sort: alltrails
+presets:
+- key: alltrails_plus
+  name: AllTrails+
+  company: alltrails
+  category: fitness
+  icon: globe
+  color: '#2C5E3B'
+  url: https://www.alltrails.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 35.99
+  supports_stacked_tiers: false
+  aliases:
+  - AllTrails Plus
+  - AllTrails Pro
+  plans:
+  - label: 年卡
+    price: 35.99
+    unit: year
+    display_name: AllTrails+ 年卡

@@ -1,0 +1,31 @@
+companies:
+  nexus_mods:
+    zh: Nexus Mods
+    en: Nexus Mods
+    zh_sort: nexus mods
+    en_sort: nexus mods
+presets:
+- key: nexus_mods_premium
+  name: Nexus Mods Premium
+  company: nexus_mods
+  category: gaming
+  icon: game
+  color: '#DA8E3A'
+  url: https://www.nexusmods.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.99
+  supports_stacked_tiers: false
+  aliases:
+  - Nexus Mods Premium
+  - Nexus Mods会员
+  plans:
+  - label: 月卡
+    price: 6.99
+    unit: month
+    display_name: Nexus Mods Premium 月卡
+  - label: 年卡
+    price: 49.99
+    unit: year
+    display_name: Nexus Mods Premium 年卡

@@ -1,0 +1,31 @@
+companies:
+  perlego:
+    zh: Perlego
+    en: Perlego
+    zh_sort: perlego
+    en_sort: perlego
+presets:
+- key: perlego
+  name: Perlego
+  company: perlego
+  category: music-reading
+  icon: book
+  color: '#383130'
+  url: https://www.perlego.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - Perlego
+  - Perlego Subscription
+  plans:
+  - label: Monthly
+    price: 18.0
+    unit: month
+    display_name: Perlego Monthly
+  - label: Annual
+    price: 108.0
+    unit: year
+    display_name: Perlego Annual

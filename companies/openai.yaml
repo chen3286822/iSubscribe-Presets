@@ -31,3 +31,23 @@ presets:
   - label: Team
     price: 25.0
     display_name: ChatGPT Team
+- key: grok
+  name: Grok
+  company: openai
+  category: ai
+  icon: sparkles
+  color: '#000000'
+  url: https://x.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.0
+  supports_stacked_tiers: false
+  aliases:
+  - Grok AI
+  - xAI Grok
+  plans:
+  - label: 标准版
+    price: 16.0
+    unit: month
+    display_name: Grok 标准版

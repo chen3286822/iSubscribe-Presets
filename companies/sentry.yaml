@@ -1,0 +1,30 @@
+companies:
+  sentry:
+    zh: Sentry
+    en: Sentry
+    zh_sort: sentry
+    en_sort: sentry
+presets:
+- key: sentry
+  name: Sentry
+  company: sentry
+  category: tools
+  icon: code
+  color: '#362D59'
+  url: https://sentry.io/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - sentry
+  plans:
+  - label: Developer
+    price: 0.0
+    unit: month
+    display_name: Sentry Developer
+  - label: Team
+    price: 26.0
+    unit: month
+    display_name: Sentry Team

@@ -1,0 +1,26 @@
+companies:
+  whoop:
+    zh: WHOOP
+    en: WHOOP
+    zh_sort: whoop
+    en_sort: whoop
+presets:
+- key: whoop
+  name: WHOOP
+  company: whoop
+  category: fitness
+  icon: fitness
+  color: '#121212'
+  url: https://www.whoop.com/us/en/membership/
+  currency: USD
+  unit: year
+  count: 1
+  price: 239.0
+  supports_stacked_tiers: false
+  aliases:
+  - WHOOP Membership
+  plans:
+  - label: Annual
+    price: 239.0
+    unit: year
+    display_name: WHOOP Annual Membership

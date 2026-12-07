@@ -1,0 +1,26 @@
+companies:
+  posteo:
+    zh: Posteo
+    en: Posteo
+    zh_sort: posteo
+    en_sort: posteo
+presets:
+- key: posteo
+  name: Posteo
+  company: posteo
+  category: cloud
+  icon: globe
+  color: '#009688'
+  url: https://posteo.de/en
+  currency: EUR
+  unit: month
+  count: 1
+  price: 1.0
+  supports_stacked_tiers: false
+  aliases:
+  - posteo
+  plans:
+  - label: Standard
+    price: 1.0
+    unit: month
+    display_name: Posteo 标准版 月卡

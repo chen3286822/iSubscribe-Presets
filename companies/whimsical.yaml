@@ -1,0 +1,26 @@
+companies:
+  whimsical:
+    zh: Whimsical
+    en: Whimsical
+    zh_sort: whimsical
+    en_sort: whimsical
+presets:
+- key: whimsical
+  name: Whimsical
+  company: whimsical
+  category: tools
+  icon: sparkles
+  color: '#4A154B'
+  url: https://whimsical.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Whimsical Diagrams
+  plans:
+  - label: Pro
+    price: 10.0
+    unit: month
+    display_name: Whimsical Pro

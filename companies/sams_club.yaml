@@ -27,3 +27,27 @@ presets:
   - label: 卓越会员
     price: 680.0
     display_name: 山姆卓越会员
+- key: sams_club_membership
+  name: Sam's Club Membership
+  company: sams_club
+  category: shopping
+  icon: bag
+  color: '#0071CE'
+  url: https://www.samsclub.com/join
+  currency: USD
+  unit: year
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - Sam's Club
+  - 山姆会员
+  plans:
+  - label: Club
+    price: 60.0
+    unit: year
+    display_name: Sam's Club Club Membership
+  - label: Plus
+    price: 120.0
+    unit: year
+    display_name: Sam's Club Plus Membership

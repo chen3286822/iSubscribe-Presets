@@ -1,0 +1,29 @@
+companies:
+  squarespace:
+    zh: Squarespace
+    en: Squarespace
+    zh_sort: squarespace
+    en_sort: squarespace
+presets:
+- key: squarespace
+  name: Squarespace
+  company: squarespace
+  category: tools
+  icon: globe
+  color: '#000000'
+  url: https://www.squarespace.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 23.0
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Personal Monthly
+    price: 23.0
+    unit: month
+    display_name: Squarespace Personal Monthly
+  - label: Business Monthly
+    price: 33.0
+    unit: month
+    display_name: Squarespace Business Monthly

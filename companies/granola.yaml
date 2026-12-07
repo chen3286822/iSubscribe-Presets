@@ -1,0 +1,31 @@
+companies:
+  granola:
+    zh: Granola
+    en: Granola
+    zh_sort: granola
+    en_sort: granola
+presets:
+- key: granola_ai
+  name: Granola AI
+  company: granola
+  category: ai
+  icon: sparkles
+  color: '#FF6B6B'
+  url: https://www.granola.so
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Granola
+  - Granola Notes
+  plans:
+  - label: Monthly
+    price: 10.0
+    unit: month
+    display_name: Granola AI Monthly Plan
+  - label: Annual
+    price: 96.0
+    unit: year
+    display_name: Granola AI Annual Plan

@@ -1,0 +1,34 @@
+companies:
+  postman:
+    zh: Postman
+    en: Postman
+    zh_sort: postman
+    en_sort: postman
+presets:
+- key: postman
+  name: Postman
+  company: postman
+  category: tools
+  icon: code
+  color: '#FF6C37'
+  url: https://www.postman.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - postman
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Postman Free
+  - label: Basic
+    price: 14.0
+    unit: month
+    display_name: Postman Basic
+  - label: Professional
+    price: 29.0
+    unit: month
+    display_name: Postman Professional

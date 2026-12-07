@@ -1,0 +1,31 @@
+companies:
+  snipd:
+    zh: Snipd
+    en: Snipd
+    zh_sort: s
+    en_sort: snipd
+presets:
+- key: snipd_premium
+  name: Snipd Premium
+  company: snipd
+  category: entertainment
+  icon: sparkles
+  color: '#6366F1'
+  url: https://www.snipd.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 69.99
+  supports_stacked_tiers: false
+  aliases:
+  - Snipd AI Podcast
+  - Snipd 播客
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Snipd Premium Monthly
+  - label: Annual
+    price: 69.99
+    unit: year
+    display_name: Snipd Premium Annual

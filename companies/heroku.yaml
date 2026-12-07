@@ -1,0 +1,27 @@
+companies:
+  heroku:
+    zh: Heroku
+    en: Heroku
+    zh_sort: heroku
+    en_sort: heroku
+presets:
+- key: heroku
+  name: Heroku
+  company: heroku
+  category: cloud
+  icon: server
+  color: '#430098'
+  url: https://www.heroku.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.0
+  supports_stacked_tiers: false
+  aliases:
+  - Heroku Cloud
+  - Heroku PaaS
+  plans:
+  - label: Eco & Basic
+    price: 7.0
+    unit: month
+    display_name: Heroku Eco & Basic Plan

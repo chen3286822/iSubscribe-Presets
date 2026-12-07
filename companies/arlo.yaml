@@ -1,0 +1,31 @@
+companies:
+  arlo:
+    zh: 安略
+    en: Arlo
+    zh_sort: anlve
+    en_sort: arlo
+presets:
+- key: arlo_secure
+  name: Arlo Secure
+  company: arlo
+  category: security
+  icon: credit_card
+  color: '#828282'
+  url: https://www.arlo.com/en-us/arlosecure.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - arlo secure
+  - arlo subscription
+  plans:
+  - label: Single Camera
+    price: 7.99
+    unit: month
+    display_name: Arlo Secure 单台相机版 月卡
+  - label: Unlimited Cameras
+    price: 24.99
+    unit: month
+    display_name: Arlo Secure 多台相机无限版 月卡

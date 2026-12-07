@@ -1,0 +1,28 @@
+companies:
+  onx:
+    zh: onX
+    en: onX
+    zh_sort: onx
+    en_sort: onx
+presets:
+- key: onx_maps
+  name: onX Hunt / Offroad
+  company: onx
+  category: tools
+  icon: credit_card
+  color: '#123456'
+  url: https://www.onxmaps.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - onX Hunt
+  - onX Offroad
+  - onXmaps
+  plans:
+  - label: Annual Subscription
+    price: 29.99
+    unit: year
+    display_name: onX Hunt/Offroad Annual Subscription

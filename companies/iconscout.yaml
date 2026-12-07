@@ -1,0 +1,27 @@
+companies:
+  iconscout:
+    zh: Iconscout
+    en: Iconscout
+    zh_sort: iconscout
+    en_sort: iconscout
+presets:
+- key: iconscout
+  name: Iconscout
+  company: iconscout
+  category: shopping
+  icon: bag
+  color: '#3B82F6'
+  url: https://iconscout.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - Iconscout
+  - Iconscout All Access
+  plans:
+  - label: All Access
+    price: 14.99
+    unit: month
+    display_name: Iconscout All Access

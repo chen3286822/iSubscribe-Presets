@@ -1,0 +1,31 @@
+companies:
+  nba:
+    zh: NBA
+    en: NBA
+    zh_sort: n
+    en_sort: nba
+presets:
+- key: nba_league_pass
+  name: NBA League Pass
+  company: nba
+  category: entertainment
+  icon: play
+  color: '#1D428A'
+  url: https://www.nba.com/watch/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - League Pass
+  - NBA League Pass
+  plans:
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: NBA League Pass Monthly
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: NBA League Pass Annual

@@ -1,0 +1,39 @@
+companies:
+  flutterflow:
+    zh: FlutterFlow
+    en: FlutterFlow
+    zh_sort: flutterflow
+    en_sort: flutterflow
+presets:
+- key: flutterflow
+  name: FlutterFlow
+  company: flutterflow
+  category: tools
+  icon: code
+  color: '#1A73E8'
+  url: https://flutterflow.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 39.0
+  supports_stacked_tiers: false
+  aliases:
+  - FlutterFlow
+  - FlutterFlow Studio
+  plans:
+  - label: Basic Monthly
+    price: 39.0
+    unit: month
+    display_name: FlutterFlow Basic Monthly
+  - label: Basic Yearly
+    price: 351.0
+    unit: year
+    display_name: FlutterFlow Basic Yearly
+  - label: Pro Monthly
+    price: 80.0
+    unit: month
+    display_name: FlutterFlow Pro Monthly
+  - label: Pro Yearly
+    price: 720.0
+    unit: year
+    display_name: FlutterFlow Pro Yearly

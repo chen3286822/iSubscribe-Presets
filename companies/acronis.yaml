@@ -1,0 +1,26 @@
+companies:
+  acronis:
+    zh: Acronis
+    en: Acronis
+    zh_sort: acronis
+    en_sort: acronis
+presets:
+- key: acronis_cyber_protect
+  name: Acronis Cyber Protect
+  company: acronis
+  category: security
+  icon: lock
+  color: '#1226AA'
+  url: https://www.acronis.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 85.0
+  supports_stacked_tiers: false
+  aliases:
+  - acronis
+  plans:
+  - label: Advanced
+    price: 85.0
+    unit: year
+    display_name: Acronis Cyber Protect Advanced

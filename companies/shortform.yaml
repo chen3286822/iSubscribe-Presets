@@ -1,0 +1,30 @@
+companies:
+  shortform:
+    zh: Shortform
+    en: Shortform
+    zh_sort: shortform
+    en_sort: shortform
+presets:
+- key: shortform
+  name: Shortform
+  company: shortform
+  category: music-reading
+  icon: doc
+  color: '#2563EB'
+  url: https://www.shortform.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 197.0
+  supports_stacked_tiers: false
+  aliases:
+  - Shortform Book Guides
+  plans:
+  - label: Monthly
+    price: 24.0
+    unit: month
+    display_name: Shortform Monthly
+  - label: Annual
+    price: 197.0
+    unit: year
+    display_name: Shortform Annual

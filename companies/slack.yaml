@@ -1,0 +1,34 @@
+companies:
+  slack:
+    zh: Slack
+    en: Slack
+    zh_sort: slack
+    en_sort: slack
+presets:
+- key: slack
+  name: Slack
+  company: slack
+  category: tools
+  icon: credit_card
+  color: '#4A154B'
+  url: https://slack.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.38
+  supports_stacked_tiers: false
+  aliases:
+  - Slack Pro
+  plans:
+  - label: 免费版
+    price: 0.0
+    unit: month
+    display_name: Slack 免费版
+  - label: 专业套餐（按月付费）
+    price: 4.38
+    unit: month
+    display_name: Slack 专业套餐 连续包月
+  - label: 专业套餐（按年付费）
+    price: 7.25
+    unit: year
+    display_name: Slack 专业套餐 年卡

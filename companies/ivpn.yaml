@@ -1,0 +1,30 @@
+companies:
+  ivpn:
+    zh: IVPN
+    en: IVPN
+    zh_sort: ivpn
+    en_sort: ivpn
+presets:
+- key: ivpn
+  name: IVPN
+  company: ivpn
+  category: security
+  icon: lock
+  color: '#123456'
+  url: https://www.ivpn.net/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - IVPN
+  plans:
+  - label: Standard Monthly
+    price: 10.0
+    unit: month
+    display_name: IVPN Standard Monthly
+  - label: Standard Yearly
+    price: 80.0
+    unit: year
+    display_name: IVPN Standard Yearly

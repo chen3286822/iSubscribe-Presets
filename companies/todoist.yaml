@@ -1,0 +1,31 @@
+companies:
+  todoist:
+    zh: Todoist
+    en: Todoist
+    zh_sort: todoist
+    en_sort: todoist
+presets:
+- key: todoist_pro
+  name: Todoist Pro
+  company: todoist
+  category: tools
+  icon: doc
+  color: '#E44332'
+  url: https://todoist.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - Todoist 专业版
+  - Todoist Pro Plan
+  plans:
+  - label: 按月付费
+    price: 7.0
+    unit: month
+    display_name: Todoist Pro 按月付费
+  - label: 按年收费
+    price: 60.0
+    unit: year
+    display_name: Todoist Pro 按年收费

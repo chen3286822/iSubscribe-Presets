@@ -1,0 +1,34 @@
+companies:
+  macpaw:
+    zh: MacPaw
+    en: MacPaw
+    zh_sort: macpaw
+    en_sort: macpaw
+presets:
+- key: cleanmymac
+  name: CleanMyMac
+  company: macpaw
+  category: tools
+  icon: bolt
+  color: '#FF3B30'
+  url: https://macpaw.com/cleanmymac
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.95
+  supports_stacked_tiers: false
+  aliases:
+  - CleanMyMac X
+  plans:
+  - label: 1 Mac (Annual)
+    price: 39.95
+    unit: year
+    display_name: CleanMyMac 1 Mac Annual
+  - label: 2 Macs (Annual)
+    price: 59.95
+    unit: year
+    display_name: CleanMyMac 2 Macs Annual
+  - label: 5 Macs (Annual)
+    price: 89.95
+    unit: year
+    display_name: CleanMyMac 5 Macs Annual

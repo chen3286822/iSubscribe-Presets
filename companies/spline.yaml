@@ -1,0 +1,34 @@
+companies:
+  spline:
+    zh: Spline
+    en: Spline
+    zh_sort: spline
+    en_sort: spline
+presets:
+- key: spline
+  name: Spline
+  company: spline
+  category: tools
+  icon: credit_card
+  color: '#000000'
+  url: https://spline.design/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - Spline 3D
+  plans:
+  - label: Hobby 按年计费
+    price: 72.0
+    unit: year
+    display_name: Spline Hobby 年卡
+  - label: Pro 按年计费
+    price: 150.0
+    unit: year
+    display_name: Spline Pro 年卡
+  - label: Max 按年计费
+    price: 360.0
+    unit: year
+    display_name: Spline Max 年卡

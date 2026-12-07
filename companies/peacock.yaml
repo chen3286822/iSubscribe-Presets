@@ -1,0 +1,42 @@
+companies:
+  peacock:
+    zh: Peacock
+    en: Peacock
+    zh_sort: peacock
+    en_sort: peacock
+presets:
+- key: peacock
+  name: Peacock
+  company: peacock
+  category: entertainment
+  icon: tv
+  color: '#00AEEF'
+  url: https://www.peacocktv.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.99
+  supports_stacked_tiers: false
+  aliases:
+  - peacock tv
+  plans:
+  - label: Select Monthly
+    price: 8.99
+    unit: month
+    display_name: Peacock Select Monthly
+  - label: Premium Monthly
+    price: 12.99
+    unit: month
+    display_name: Peacock Premium Monthly
+  - label: Premium Plus Monthly
+    price: 19.99
+    unit: month
+    display_name: Peacock Premium Plus Monthly
+  - label: Premium Annual
+    price: 129.99
+    unit: year
+    display_name: Peacock Premium Annual
+  - label: Premium Plus Annual
+    price: 199.99
+    unit: year
+    display_name: Peacock Premium Plus Annual

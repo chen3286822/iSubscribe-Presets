@@ -1,0 +1,26 @@
+companies:
+  gaia_gps:
+    zh: Gaia GPS
+    en: Gaia GPS
+    zh_sort: gaia gps
+    en_sort: gaia gps
+presets:
+- key: gaia_gps_membership
+  name: Gaia GPS Membership
+  company: gaia_gps
+  category: fitness
+  icon: globe
+  color: '#005A9C'
+  url: https://www.gaiagps.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 59.99
+  supports_stacked_tiers: false
+  aliases:
+  - gaiagps
+  plans:
+  - label: Gaia GPS Yearly
+    price: 59.99
+    unit: year
+    display_name: Gaia GPS Yearly Membership

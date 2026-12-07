@@ -1,0 +1,35 @@
+companies:
+  busuu:
+    zh: 博uu
+    en: Busuu
+    zh_sort: boyu
+    en_sort: busuu
+presets:
+- key: busuu
+  name: Busuu Premium
+  company: busuu
+  category: music-reading
+  icon: book
+  color: '#1C2331'
+  url: https://www.busuu.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 13.9
+  supports_stacked_tiers: false
+  aliases:
+  - Busuu
+  - 博uu
+  plans:
+  - label: Premium 月付
+    price: 13.9
+    unit: month
+    display_name: Busuu Premium 月付
+  - label: Premium 年付
+    price: 83.4
+    unit: year
+    display_name: Busuu Premium 年付
+  - label: Premium Plus 年付
+    price: 103.8
+    unit: year
+    display_name: Busuu Premium Plus 年付

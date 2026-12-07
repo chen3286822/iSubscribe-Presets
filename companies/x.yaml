@@ -1,0 +1,47 @@
+companies:
+  x:
+    zh: X (推特)
+    en: X
+    zh_sort: x
+    en_sort: x
+presets:
+- key: x_premium
+  name: X Premium
+  company: x
+  category: social
+  icon: globe
+  color: '#000000'
+  url: https://x.com/i/premium_sign_up
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.0
+  supports_stacked_tiers: false
+  aliases:
+  - Twitter Blue
+  - X高级版
+  plans:
+  - label: Basic 连续包月
+    price: 3.0
+    unit: month
+    display_name: X Basic 连续包月
+  - label: Basic 连续包年
+    price: 32.0
+    unit: year
+    display_name: X Basic 连续包年
+  - label: Premium 连续包月
+    price: 8.0
+    unit: month
+    display_name: X Premium 连续包月
+  - label: Premium 连续包年
+    price: 84.0
+    unit: year
+    display_name: X Premium 连续包年
+  - label: Premium+ 连续包月
+    price: 16.0
+    unit: month
+    display_name: X Premium+ 连续包月
+  - label: Premium+ 连续包年
+    price: 168.0
+    unit: year
+    display_name: X Premium+ 连续包年

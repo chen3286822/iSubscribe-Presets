@@ -1,0 +1,26 @@
+companies:
+  bandcamp:
+    zh: Bandcamp
+    en: Bandcamp
+    zh_sort: bandcamp
+    en_sort: bandcamp
+presets:
+- key: bandcamp_pro
+  name: Bandcamp Pro
+  company: bandcamp
+  category: tools
+  icon: music
+  color: '#629AA9'
+  url: https://bandcamp.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bandcamp Pro
+  plans:
+  - label: Pro
+    price: 10.0
+    unit: month
+    display_name: Bandcamp Pro Monthly

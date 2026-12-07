@@ -1,0 +1,30 @@
+companies:
+  motion:
+    zh: Motion
+    en: Motion
+    zh_sort: motion
+    en_sort: motion
+presets:
+- key: motion
+  name: Motion
+  company: motion
+  category: ai
+  icon: bolt
+  color: '#000000'
+  url: https://www.usemotion.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - UseMotion
+  plans:
+  - label: Pro AI Monthly
+    price: 19.0
+    unit: month
+    display_name: Motion Pro AI Monthly
+  - label: Business AI Monthly
+    price: 29.0
+    unit: month
+    display_name: Motion Business AI Monthly

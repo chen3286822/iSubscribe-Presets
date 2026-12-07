@@ -349,3 +349,27 @@ presets:
     price: 590.0
     unit: year
     display_name: 火山引擎云服务器 年付
+- key: capcut_pro
+  name: CapCut Pro
+  company: bytedance
+  category: entertainment
+  icon: film
+  color: '#000000'
+  url: https://www.capcut.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - 剪映海外版 Pro
+  - CapCut VIP
+  plans:
+  - label: 连续包月
+    price: 7.99
+    unit: month
+    display_name: CapCut Pro 连续包月
+  - label: 年卡
+    price: 74.99
+    unit: year
+    display_name: CapCut Pro 年卡

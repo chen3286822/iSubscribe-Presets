@@ -1,0 +1,36 @@
+companies:
+  exitlag:
+    zh: ExitLag
+    en: ExitLag
+    zh_sort: exitlag
+    en_sort: exitlag
+presets:
+- key: exitlag
+  name: ExitLag
+  company: exitlag
+  category: gaming
+  icon: bolt
+  color: '#FF6B00'
+  url: https://www.exitlag.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.5
+  supports_stacked_tiers: false
+  aliases:
+  - ExitLag
+  - ExitLag加速器
+  plans:
+  - label: 月付
+    price: 6.5
+    unit: month
+    display_name: ExitLag 月付
+  - label: 半年付
+    price: 35.0
+    unit: month
+    count: 6
+    display_name: ExitLag 半年付
+  - label: 年付
+    price: 60.0
+    unit: year
+    display_name: ExitLag 年付

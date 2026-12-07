@@ -1,0 +1,26 @@
+companies:
+  surtees_studios:
+    zh: Surtees Studios
+    en: Surtees Studios
+    zh_sort: surtees_studios
+    en_sort: surtees_studios
+presets:
+- key: bartender
+  name: Bartender
+  company: surtees_studios
+  category: tools
+  icon: apps
+  color: '#000000'
+  url: https://www.macbartender.com/
+  currency: USD
+  unit: once
+  count: 1
+  price: 16.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bartender Mac
+  plans:
+  - label: Single License
+    price: 16.0
+    unit: once
+    display_name: Bartender Single License

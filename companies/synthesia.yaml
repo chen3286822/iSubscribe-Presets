@@ -1,0 +1,26 @@
+companies:
+  synthesia:
+    zh: Synthesia
+    en: Synthesia
+    zh_sort: synthesia
+    en_sort: synthesia
+presets:
+- key: synthesia
+  name: Synthesia
+  company: synthesia
+  category: ai
+  icon: sparkles
+  color: '#121212'
+  url: https://www.synthesia.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Synthesia AI
+  plans:
+  - label: Pro
+    price: 19.0
+    unit: month
+    display_name: Synthesia Pro

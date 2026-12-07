@@ -1,0 +1,26 @@
+companies:
+  tresorit:
+    zh: Tresorit
+    en: Tresorit
+    zh_sort: tresorit
+    en_sort: tresorit
+presets:
+- key: tresorit
+  name: Tresorit SecureCloud
+  company: tresorit
+  category: cloud
+  icon: credit_card
+  color: '#0076FF'
+  url: https://tresorit.com/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Tresorit
+  plans:
+  - label: Professional
+    price: 9.99
+    unit: month
+    display_name: Tresorit Professional

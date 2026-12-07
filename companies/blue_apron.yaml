@@ -1,0 +1,26 @@
+companies:
+  blue_apron:
+    zh: Blue Apron
+    en: Blue Apron
+    zh_sort: blue apron
+    en_sort: blue apron
+presets:
+- key: blue_apron
+  name: Blue Apron Plan
+  company: blue_apron
+  category: dining
+  icon: dining
+  color: '#002B49'
+  url: https://www.blueapron.com
+  currency: USD
+  unit: week
+  count: 1
+  price: 55.0
+  supports_stacked_tiers: false
+  aliases:
+  - Blue Apron
+  plans:
+  - label: Weekly Plan
+    price: 55.0
+    unit: week
+    display_name: Blue Apron Weekly Plan

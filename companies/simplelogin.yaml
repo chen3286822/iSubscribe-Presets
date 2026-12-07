@@ -1,0 +1,30 @@
+companies:
+  simplelogin:
+    zh: SimpleLogin
+    en: SimpleLogin
+    zh_sort: simplelogin
+    en_sort: simplelogin
+presets:
+- key: simplelogin
+  name: SimpleLogin Premium
+  company: simplelogin
+  category: security
+  icon: lock
+  color: '#3B82F6'
+  url: https://simplelogin.io/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 36.0
+  supports_stacked_tiers: false
+  aliases:
+  - SimpleLogin
+  plans:
+  - label: Monthly
+    price: 4.0
+    unit: month
+    display_name: SimpleLogin Premium Monthly
+  - label: Yearly
+    price: 36.0
+    unit: year
+    display_name: SimpleLogin Premium Yearly

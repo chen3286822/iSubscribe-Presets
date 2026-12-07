@@ -1,0 +1,26 @@
+companies:
+  namecheap:
+    zh: Namecheap
+    en: Namecheap
+    zh_sort: namecheap
+    en_sort: namecheap
+presets:
+- key: namecheap
+  name: Namecheap
+  company: namecheap
+  category: network
+  icon: globe
+  color: '#DE3723'
+  url: https://www.namecheap.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 13.98
+  supports_stacked_tiers: false
+  aliases:
+  - Namecheap Domains
+  plans:
+  - label: .com Domain Registration
+    price: 13.98
+    unit: year
+    display_name: Namecheap .com Domain Registration

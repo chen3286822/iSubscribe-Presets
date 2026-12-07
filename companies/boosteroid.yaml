@@ -1,0 +1,30 @@
+companies:
+  boosteroid:
+    zh: Boosteroid
+    en: Boosteroid
+    zh_sort: boosteroid
+    en_sort: boosteroid
+presets:
+- key: boosteroid
+  name: Boosteroid
+  company: boosteroid
+  category: gaming
+  icon: game
+  color: '#6C5CE7'
+  url: https://boosteroid.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.89
+  supports_stacked_tiers: false
+  aliases:
+  - Boosteroid Cloud Gaming
+  plans:
+  - label: Monthly
+    price: 9.89
+    unit: month
+    display_name: Boosteroid Monthly
+  - label: Annual
+    price: 89.89
+    unit: year
+    display_name: Boosteroid Annual

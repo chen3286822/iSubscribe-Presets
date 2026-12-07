@@ -1,0 +1,26 @@
+companies:
+  crunchyroll:
+    zh: Crunchyroll
+    en: Crunchyroll
+    zh_sort: crunchyroll
+    en_sort: crunchyroll
+presets:
+- key: crunchyroll
+  name: Crunchyroll
+  company: crunchyroll
+  category: entertainment
+  icon: play
+  color: '#F47521'
+  url: https://www.crunchyroll.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - crunchyroll
+  plans:
+  - label: Fan
+    price: 7.99
+    unit: month
+    display_name: Crunchyroll Fan Plan

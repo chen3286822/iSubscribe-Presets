@@ -1,0 +1,26 @@
+companies:
+  holafly:
+    zh: Holafly
+    en: Holafly
+    zh_sort: holafly
+    en_sort: holafly
+presets:
+- key: holafly
+  name: Holafly eSIM
+  company: holafly
+  category: telecom
+  icon: wifi
+  color: '#FF5C35'
+  url: https://esim.holafly.com/
+  currency: USD
+  unit: once
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Holafly
+  plans:
+  - label: Unlimited Data Pass
+    price: 19.0
+    unit: once
+    display_name: Holafly Unlimited Data eSIM

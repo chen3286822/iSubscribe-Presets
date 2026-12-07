@@ -1,0 +1,31 @@
+companies:
+  max:
+    zh: Max
+    en: Max
+    zh_sort: max
+    en_sort: max
+presets:
+- key: max
+  name: Max (HBO)
+  company: max
+  category: entertainment
+  icon: play
+  color: '#002BE7'
+  url: https://www.max.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - HBO Max
+  - Max
+  plans:
+  - label: Basic With Ads
+    price: 10.99
+    unit: month
+    display_name: Max Basic With Ads
+  - label: The Bundle
+    price: 21.99
+    unit: month
+    display_name: Max Disney+ Hulu Bundle

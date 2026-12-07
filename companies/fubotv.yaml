@@ -1,0 +1,34 @@
+companies:
+  fubotv:
+    zh: FuboTV
+    en: FuboTV
+    zh_sort: fubotv
+    en_sort: fubotv
+presets:
+- key: fubotv
+  name: FuboTV
+  company: fubotv
+  category: entertainment
+  icon: tv
+  color: '#FF5722'
+  url: https://www.fubo.tv
+  currency: USD
+  unit: month
+  count: 1
+  price: 79.99
+  supports_stacked_tiers: false
+  aliases:
+  - fubo
+  plans:
+  - label: Pro Plan
+    price: 79.99
+    unit: month
+    display_name: FuboTV Pro Plan
+  - label: Elite Plan
+    price: 89.99
+    unit: month
+    display_name: FuboTV Elite Plan
+  - label: Premier Plan
+    price: 99.99
+    unit: month
+    display_name: FuboTV Premier Plan

@@ -1,0 +1,26 @@
+companies:
+  dashlane:
+    zh: Dashlane
+    en: Dashlane
+    zh_sort: dashlane
+    en_sort: dashlane
+presets:
+- key: dashlane
+  name: Dashlane
+  company: dashlane
+  category: security
+  icon: lock
+  color: '#0A2463'
+  url: https://www.dashlane.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Dashlane
+  plans:
+  - label: Premium
+    price: 4.99
+    unit: month
+    display_name: Dashlane Premium

@@ -1,0 +1,34 @@
+companies:
+  fastmail:
+    zh: Fastmail
+    en: Fastmail
+    zh_sort: fastmail
+    en_sort: fastmail
+presets:
+- key: fastmail
+  name: Fastmail
+  company: fastmail
+  category: cloud
+  icon: doc
+  color: '#002B49'
+  url: https://www.fastmail.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 3.0
+  supports_stacked_tiers: false
+  aliases:
+  - Fastmail
+  plans:
+  - label: Basic
+    price: 3.0
+    unit: month
+    display_name: Fastmail Basic
+  - label: Standard
+    price: 5.0
+    unit: month
+    display_name: Fastmail Standard
+  - label: Professional
+    price: 9.0
+    unit: month
+    display_name: Fastmail Professional

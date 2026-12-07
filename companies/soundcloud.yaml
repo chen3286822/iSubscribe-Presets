@@ -1,0 +1,27 @@
+companies:
+  soundcloud:
+    zh: SoundCloud
+    en: SoundCloud
+    zh_sort: soundcloud
+    en_sort: soundcloud
+presets:
+- key: soundcloud_go_plus
+  name: SoundCloud Go+
+  company: soundcloud
+  category: tools
+  icon: music
+  color: '#FF5500'
+  url: https://checkout.soundcloud.com/go
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - SoundCloud Go+
+  - SoundCloud
+  plans:
+  - label: Go+
+    price: 9.99
+    unit: month
+    display_name: SoundCloud Go+ Monthly

@@ -1,0 +1,27 @@
+companies:
+  target:
+    zh: 塔吉特
+    en: Target
+    zh_sort: tajite
+    en_sort: target
+presets:
+- key: target_circle_360
+  name: Target Circle 360
+  company: target
+  category: shopping
+  icon: bag
+  color: '#CC0000'
+  url: https://www.target.com/circle/360
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Target Circle 360
+  - Target 360
+  plans:
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Target Circle 360 Annual

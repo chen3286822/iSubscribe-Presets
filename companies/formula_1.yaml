@@ -1,0 +1,31 @@
+companies:
+  formula_1:
+    zh: 一级方程式
+    en: Formula 1
+    zh_sort: y
+    en_sort: formula 1
+presets:
+- key: f1_tv_pro
+  name: F1 TV Pro
+  company: formula_1
+  category: entertainment
+  icon: play
+  color: '#E10600'
+  url: https://formula1.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 84.99
+  supports_stacked_tiers: false
+  aliases:
+  - F1 TV
+  - F1 TV Pro
+  plans:
+  - label: Monthly
+    price: 10.99
+    unit: month
+    display_name: F1 TV Pro Monthly
+  - label: Annual
+    price: 84.99
+    unit: year
+    display_name: F1 TV Pro Annual

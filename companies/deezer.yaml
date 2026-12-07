@@ -1,0 +1,43 @@
+companies:
+  deezer:
+    zh: Deezer
+    en: Deezer
+    zh_sort: deezer
+    en_sort: deezer
+presets:
+- key: deezer
+  name: Deezer Premium
+  company: deezer
+  category: tools
+  icon: music
+  color: '#FF0000'
+  url: https://www.deezer.com/us/offers
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - Deezer Music
+  - Deezer
+  plans:
+  - label: Monthly
+    price: 11.99
+    unit: month
+    display_name: Deezer Premium Monthly
+  - label: Annual
+    price: 107.99
+    unit: year
+    display_name: Deezer Premium Annual
+  - label: Student
+    price: 5.99
+    unit: month
+    display_name: Deezer Student
+  - label: Duo
+    price: 15.99
+    unit: month
+    display_name: Deezer Duo
+  - label: Family
+    price: 19.99
+    unit: month
+    display_name: Deezer Family

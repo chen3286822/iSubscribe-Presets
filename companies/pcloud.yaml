@@ -1,0 +1,30 @@
+companies:
+  pcloud:
+    zh: pCloud
+    en: pCloud
+    zh_sort: pcloud
+    en_sort: pcloud
+presets:
+- key: pcloud
+  name: pCloud
+  company: pcloud
+  category: cloud
+  icon: cloud
+  color: '#0052CC'
+  url: https://www.pcloud.com/cloud-storage-pricing-plans.html
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - pCloud Storage
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: pCloud Premium Monthly
+  - label: Annual
+    price: 49.99
+    unit: year
+    display_name: pCloud Premium Annual

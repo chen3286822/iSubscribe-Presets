@@ -1,0 +1,34 @@
+companies:
+  calendly:
+    zh: Calendly
+    en: Calendly
+    zh_sort: calendly
+    en_sort: calendly
+presets:
+- key: calendly
+  name: Calendly
+  company: calendly
+  category: tools
+  icon: credit_card
+  color: '#006BFF'
+  url: https://calendly.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Calendly Standard
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Calendly 免费版
+  - label: Standard
+    price: 10.0
+    unit: month
+    display_name: Calendly Standard 月卡
+  - label: Teams
+    price: 16.0
+    unit: month
+    display_name: Calendly Teams 月卡

@@ -1,0 +1,34 @@
+companies:
+  sendgrid:
+    zh: SendGrid
+    en: SendGrid
+    zh_sort: sendgrid
+    en_sort: sendgrid
+presets:
+- key: sendgrid
+  name: SendGrid
+  company: sendgrid
+  category: tools
+  icon: code
+  color: '#1A82E2'
+  url: https://sendgrid.com/en-us/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Twilio SendGrid
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: SendGrid Free
+  - label: Essentials
+    price: 19.95
+    unit: month
+    display_name: SendGrid Essentials
+  - label: Pro
+    price: 89.95
+    unit: month
+    display_name: SendGrid Pro

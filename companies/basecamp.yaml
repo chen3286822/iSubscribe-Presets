@@ -1,0 +1,38 @@
+companies:
+  basecamp:
+    zh: Basecamp
+    en: Basecamp
+    zh_sort: basecamp
+    en_sort: basecamp
+presets:
+- key: basecamp
+  name: Basecamp
+  company: basecamp
+  category: tools
+  icon: doc
+  color: '#1A936F'
+  url: https://basecamp.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - Basecamp Business
+  plans:
+  - label: Freelancer
+    price: 29.0
+    unit: month
+    display_name: Basecamp Freelancer
+  - label: Pro
+    price: 79.0
+    unit: month
+    display_name: Basecamp Pro
+  - label: Pro Plus
+    price: 99.0
+    unit: month
+    display_name: Basecamp Pro Plus
+  - label: Pro Unlimited
+    price: 199.0
+    unit: month
+    display_name: Basecamp Pro Unlimited

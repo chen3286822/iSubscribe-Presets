@@ -1,0 +1,27 @@
+companies:
+  mistral_ai:
+    zh: Mistral AI
+    en: Mistral AI
+    zh_sort: mistral ai
+    en_sort: mistral ai
+presets:
+- key: mistral_ai
+  name: Mistral AI
+  company: mistral_ai
+  category: ai
+  icon: brain
+  color: '#FA520F'
+  url: https://mistral.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Mistral
+  - Mistral AI
+  plans:
+  - label: API Pay as you go
+    price: 0.0
+    unit: month
+    display_name: Mistral AI API

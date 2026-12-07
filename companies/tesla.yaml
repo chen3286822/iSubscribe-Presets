@@ -1,0 +1,30 @@
+companies:
+  tesla:
+    zh: 特斯拉
+    en: Tesla
+    zh_sort: tesila
+    en_sort: tesla
+presets:
+- key: tesla_premium_connectivity
+  name: Tesla Premium Connectivity
+  company: tesla
+  category: tools
+  icon: wifi
+  color: '#E82127'
+  url: https://www.tesla.com/support/connectivity
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Tesla Premium Connectivity
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Tesla Premium Connectivity Monthly
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Tesla Premium Connectivity Annual

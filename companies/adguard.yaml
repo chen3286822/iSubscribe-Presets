@@ -1,0 +1,30 @@
+companies:
+  adguard:
+    zh: AdGuard
+    en: AdGuard
+    zh_sort: adguard
+    en_sort: adguard
+presets:
+- key: adguard
+  name: AdGuard
+  company: adguard
+  category: security
+  icon: credit_card
+  color: '#68B645'
+  url: https://adguard.com/en/license.html
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - AdGuard
+  plans:
+  - label: 1 Year
+    price: 29.99
+    unit: year
+    display_name: AdGuard 1 Year
+  - label: Lifetime
+    price: 79.99
+    unit: once
+    display_name: AdGuard Lifetime

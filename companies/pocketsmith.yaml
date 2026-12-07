@@ -1,0 +1,34 @@
+companies:
+  pocketsmith:
+    zh: PocketSmith
+    en: PocketSmith
+    zh_sort: pocketsmith
+    en_sort: pocketsmith
+presets:
+- key: pocketsmith
+  name: PocketSmith
+  company: pocketsmith
+  category: tools
+  icon: credit_card
+  color: '#00C853'
+  url: https://www.pocketsmith.com/pricing/
+  currency: USD
+  unit: year
+  count: 1
+  price: 119.88
+  supports_stacked_tiers: false
+  aliases:
+  - PocketSmith Budgeting
+  plans:
+  - label: Foundation
+    price: 119.88
+    unit: year
+    display_name: PocketSmith Foundation Annual
+  - label: Flourish
+    price: 199.92
+    unit: year
+    display_name: PocketSmith Flourish Annual
+  - label: Fortune
+    price: 319.92
+    unit: year
+    display_name: PocketSmith Fortune Annual

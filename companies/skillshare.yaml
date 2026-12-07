@@ -1,0 +1,30 @@
+companies:
+  skillshare:
+    zh: Skillshare
+    en: Skillshare
+    zh_sort: s
+    en_sort: skillshare
+presets:
+- key: skillshare_membership
+  name: Skillshare Membership
+  company: skillshare
+  category: music-reading
+  icon: book
+  color: '#00FF84'
+  url: https://www.skillshare.com/en/membership
+  currency: USD
+  unit: year
+  count: 1
+  price: 167.88
+  supports_stacked_tiers: false
+  aliases:
+  - Skillshare Premium
+  plans:
+  - label: Monthly
+    price: 32.0
+    unit: month
+    display_name: Skillshare Monthly Membership
+  - label: Annual
+    price: 167.88
+    unit: year
+    display_name: Skillshare Annual Membership

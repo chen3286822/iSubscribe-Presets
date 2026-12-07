@@ -1,0 +1,30 @@
+companies:
+  amc_networks:
+    zh: AMC 电视网
+    en: AMC Networks
+    zh_sort: amc
+    en_sort: amc networks
+presets:
+- key: shudder
+  name: Shudder
+  company: amc_networks
+  category: entertainment
+  icon: film
+  color: '#990000'
+  url: https://www.shudder.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - Shudder TV
+  plans:
+  - label: Monthly
+    price: 5.99
+    unit: month
+    display_name: Shudder Monthly
+  - label: Annual
+    price: 56.99
+    unit: year
+    display_name: Shudder Annual

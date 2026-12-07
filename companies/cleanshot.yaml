@@ -1,0 +1,31 @@
+companies:
+  cleanshot:
+    zh: CleanShot X
+    en: CleanShot X
+    zh_sort: cleanshot x
+    en_sort: cleanshot x
+presets:
+- key: cleanshot
+  name: CleanShot X
+  company: cleanshot
+  category: tools
+  icon: sparkles
+  color: '#10B981'
+  url: https://cleanshot.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - CleanShot X
+  - CleanShot
+  plans:
+  - label: Basic
+    price: 35.0
+    unit: once
+    display_name: CleanShot Basic
+  - label: Pro
+    price: 10.0
+    unit: month
+    display_name: CleanShot Pro

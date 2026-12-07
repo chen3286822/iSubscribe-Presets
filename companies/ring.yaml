@@ -1,0 +1,50 @@
+companies:
+  ring:
+    zh: Ring
+    en: Ring
+    zh_sort: ring
+    en_sort: ring
+presets:
+- key: ring_protect
+  name: Ring Protect
+  company: ring
+  category: security
+  icon: lock
+  color: '#000000'
+  url: https://ring.com/protect-plans
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Ring Protect
+  plans:
+  - label: Ring Solo Monthly
+    price: 4.99
+    unit: month
+    display_name: Ring Protect Solo Monthly
+  - label: Ring Solo Annual
+    price: 49.99
+    unit: year
+    display_name: Ring Protect Solo Annual
+  - label: Ring Multi Monthly
+    price: 9.99
+    unit: month
+    display_name: Ring Protect Multi Monthly
+  - label: Ring Multi Annual
+    price: 99.0
+    unit: year
+    display_name: Ring Protect Multi Annual
+  - label: Ring Pro Monthly
+    price: 19.99
+    unit: month
+    display_name: Ring Protect Pro Monthly
+  - label: Ring Pro Annual
+    price: 199.0
+    unit: year
+    display_name: Ring Protect Pro Annual
+  - label: Virtual Security Guard
+    price: 99.0
+    unit: month
+    display_name: Ring Virtual Security Guard Monthly

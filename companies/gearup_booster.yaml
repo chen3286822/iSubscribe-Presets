@@ -1,0 +1,31 @@
+companies:
+  gearup_booster:
+    zh: GearUP Booster
+    en: GearUP Booster
+    zh_sort: gearup booster
+    en_sort: gearup booster
+presets:
+- key: gearup_booster
+  name: GearUP Booster
+  company: gearup_booster
+  category: gaming
+  icon: bolt
+  color: '#00C853'
+  url: https://www.gearupbooster.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - GearUP Booster
+  - GearUP加速器
+  plans:
+  - label: 连续包月
+    price: 7.99
+    unit: month
+    display_name: GearUP Booster 连续包月
+  - label: 年卡
+    price: 69.99
+    unit: year
+    display_name: GearUP Booster 年卡

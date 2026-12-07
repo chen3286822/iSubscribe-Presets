@@ -1,0 +1,26 @@
+companies:
+  little_snitch:
+    zh: Little Snitch
+    en: Little Snitch
+    zh_sort: little_snitch
+    en_sort: little_snitch
+presets:
+- key: little_snitch
+  name: Little Snitch
+  company: little_snitch
+  category: security
+  icon: credit_card
+  color: '#E65100'
+  url: https://www.obdev.at/products/littlesnitch/index.html
+  currency: USD
+  unit: once
+  count: 1
+  price: 45.0
+  supports_stacked_tiers: false
+  aliases:
+  - obdev little snitch
+  plans:
+  - label: Single License
+    price: 45.0
+    unit: once
+    display_name: Little Snitch Single License

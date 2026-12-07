@@ -1,0 +1,30 @@
+companies:
+  grab:
+    zh: Grab
+    en: Grab
+    zh_sort: grab
+    en_sort: grab
+presets:
+- key: grab_unlimited
+  name: GrabUnlimited
+  company: grab
+  category: dining
+  icon: bag
+  color: '#00B14F'
+  url: https://www.grab.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - Grab Unlimited
+  plans:
+  - label: Monthly
+    price: 5.99
+    unit: month
+    display_name: GrabUnlimited Monthly
+  - label: Annual
+    price: 49.99
+    unit: year
+    display_name: GrabUnlimited Annual

@@ -1,0 +1,35 @@
+companies:
+  iracing:
+    zh: iRacing
+    en: iRacing
+    zh_sort: iracing
+    en_sort: iracing
+presets:
+- key: iracing
+  name: iRacing
+  company: iracing
+  category: gaming
+  icon: game
+  color: '#003366'
+  url: https://www.iracing.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 13.0
+  supports_stacked_tiers: false
+  aliases:
+  - iracing subscription
+  plans:
+  - label: 1 Month
+    price: 13.0
+    unit: month
+    display_name: iRacing 1 Month Subscription
+  - label: 1 Year
+    price: 110.0
+    unit: year
+    display_name: iRacing 1 Year Subscription
+  - label: 2 Years
+    price: 199.0
+    unit: year
+    count: 2
+    display_name: iRacing 2 Years Subscription

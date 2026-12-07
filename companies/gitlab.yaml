@@ -1,0 +1,37 @@
+companies:
+  gitlab:
+    zh: GitLab
+    en: GitLab
+    zh_sort: gitlab
+    en_sort: gitlab
+presets:
+- key: gitlab
+  name: GitLab
+  company: gitlab
+  category: tools
+  icon: code
+  color: '#FC6D26'
+  url: https://about.gitlab.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - GitLab
+  - GitLab Free
+  - GitLab Premium
+  - GitLab Ultimate
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: GitLab Free
+  - label: Premium
+    price: 29.0
+    unit: month
+    display_name: GitLab Premium
+  - label: Ultimate
+    price: 99.0
+    unit: month
+    display_name: GitLab Ultimate

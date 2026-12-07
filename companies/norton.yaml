@@ -1,0 +1,35 @@
+companies:
+  norton:
+    zh: 诺顿
+    en: Norton
+    zh_sort: nuodun
+    en_sort: norton
+presets:
+- key: norton_360
+  name: Norton 360
+  company: norton
+  category: security
+  icon: lock
+  color: '#F7A800'
+  url: https://www.norton.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 59.99
+  supports_stacked_tiers: false
+  aliases:
+  - Norton 360
+  - 诺顿杀毒
+  plans:
+  - label: Standard
+    price: 39.99
+    unit: year
+    display_name: Norton 360 Standard
+  - label: Deluxe
+    price: 49.99
+    unit: year
+    display_name: Norton 360 Deluxe
+  - label: LifeLock
+    price: 99.99
+    unit: year
+    display_name: Norton 360 with LifeLock

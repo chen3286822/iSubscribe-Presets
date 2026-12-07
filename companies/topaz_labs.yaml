@@ -1,0 +1,26 @@
+companies:
+  topaz_labs:
+    zh: Topaz Labs
+    en: Topaz Labs
+    zh_sort: topazlabs
+    en_sort: topaz_labs
+presets:
+- key: topaz_labs
+  name: Topaz Labs
+  company: topaz_labs
+  category: ai
+  icon: sparkles
+  color: '#000000'
+  url: https://www.topazlabs.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 299.0
+  supports_stacked_tiers: false
+  aliases:
+  - Topaz Labs
+  plans:
+  - label: License
+    price: 299.0
+    unit: once
+    display_name: Topaz Labs License

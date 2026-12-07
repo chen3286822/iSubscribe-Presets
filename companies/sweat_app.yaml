@@ -1,0 +1,31 @@
+companies:
+  sweat_app:
+    zh: Sweat App
+    en: Sweat App
+    zh_sort: sweat app
+    en_sort: sweat app
+presets:
+- key: sweat_app
+  name: Sweat App
+  company: sweat_app
+  category: fitness
+  icon: fitness
+  color: '#FF5722'
+  url: https://www.sweat.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Sweat
+  - Sweat Fitness
+  plans:
+  - label: Monthly
+    price: 19.99
+    unit: month
+    display_name: Sweat App Monthly
+  - label: Annual
+    price: 119.99
+    unit: year
+    display_name: Sweat App Annual

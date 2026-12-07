@@ -1,0 +1,30 @@
+companies:
+  akiflow:
+    zh: Akiflow
+    en: Akiflow
+    zh_sort: akiflow
+    en_sort: akiflow
+presets:
+- key: akiflow
+  name: Akiflow
+  company: akiflow
+  category: tools
+  icon: bolt
+  color: '#000000'
+  url: https://akiflow.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Akiflow
+  plans:
+  - label: Monthly
+    price: 24.0
+    unit: month
+    display_name: Akiflow Monthly
+  - label: Annual
+    price: 15.0
+    unit: year
+    display_name: Akiflow Annual

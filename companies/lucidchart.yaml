@@ -1,0 +1,30 @@
+companies:
+  lucidchart:
+    zh: Lucidchart
+    en: Lucidchart
+    zh_sort: lucidchart
+    en_sort: lucidchart
+presets:
+- key: lucidchart
+  name: Lucidchart
+  company: lucidchart
+  category: tools
+  icon: doc
+  color: '#FF6B6B'
+  url: https://lucid.co/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Lucid
+  plans:
+  - label: Individual
+    price: 9.0
+    unit: month
+    display_name: Lucidchart Individual
+  - label: Team
+    price: 12.0
+    unit: month
+    display_name: Lucidchart Team

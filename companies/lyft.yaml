@@ -1,0 +1,35 @@
+companies:
+  lyft:
+    zh: Lyft
+    en: Lyft
+    zh_sort: lyft
+    en_sort: lyft
+presets:
+- key: lyft_pink
+  name: Lyft Pink
+  company: lyft
+  category: tools
+  icon: globe
+  color: '#FF00BF'
+  url: https://www.lyft.com/memberships/lyft-pink
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Lyft Pink
+  - Lyft Go
+  plans:
+  - label: Core Monthly
+    price: 4.99
+    unit: month
+    display_name: Lyft Pink Core Monthly
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Lyft Pink Monthly
+  - label: Annual
+    price: 96.0
+    unit: year
+    display_name: Lyft Pink Annual

@@ -1,0 +1,26 @@
+companies:
+  snyk:
+    zh: Snyk
+    en: Snyk
+    zh_sort: snyk
+    en_sort: snyk
+presets:
+- key: snyk
+  name: Snyk
+  company: snyk
+  category: security
+  icon: lock
+  color: '#4C1D95'
+  url: https://snyk.io/plans/
+  currency: USD
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Snyk
+  plans:
+  - label: Team
+    price: 25.0
+    unit: month
+    display_name: Snyk Team

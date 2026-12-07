@@ -1,0 +1,38 @@
+companies:
+  mailchimp:
+    zh: Mailchimp
+    en: Mailchimp
+    zh_sort: mailchimp
+    en_sort: mailchimp
+presets:
+- key: mailchimp
+  name: Mailchimp
+  company: mailchimp
+  category: tools
+  icon: code
+  color: '#FFE01B'
+  url: https://mailchimp.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Intuit Mailchimp
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Mailchimp Free
+  - label: Essentials
+    price: 13.0
+    unit: month
+    display_name: Mailchimp Essentials
+  - label: Standard
+    price: 20.0
+    unit: month
+    display_name: Mailchimp Standard
+  - label: Premium
+    price: 350.0
+    unit: month
+    display_name: Mailchimp Premium

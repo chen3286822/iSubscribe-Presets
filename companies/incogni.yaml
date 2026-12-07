@@ -1,0 +1,26 @@
+companies:
+  incogni:
+    zh: Incogni
+    en: Incogni
+    zh_sort: incogni
+    en_sort: incogni
+presets:
+- key: incogni
+  name: Incogni
+  company: incogni
+  category: security
+  icon: credit_card
+  color: '#0A2540'
+  url: https://incogni.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 159.0
+  supports_stacked_tiers: false
+  aliases:
+  - incogni privacy
+  plans:
+  - label: Annual Plan
+    price: 159.0
+    unit: year
+    display_name: Incogni Annual Plan

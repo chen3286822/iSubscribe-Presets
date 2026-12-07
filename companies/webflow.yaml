@@ -1,0 +1,30 @@
+companies:
+  webflow:
+    zh: Webflow
+    en: Webflow
+    zh_sort: webflow
+    en_sort: webflow
+presets:
+- key: webflow
+  name: Webflow
+  company: webflow
+  category: tools
+  icon: globe
+  color: '#4353FF'
+  url: https://webflow.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - webflow site plans
+  plans:
+  - label: Starter
+    price: 0.0
+    unit: month
+    display_name: Webflow Starter
+  - label: Basic
+    price: 15.0
+    unit: month
+    display_name: Webflow Basic

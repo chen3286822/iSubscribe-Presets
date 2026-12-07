@@ -1,0 +1,40 @@
+companies:
+  linkedin:
+    zh: 领英
+    en: LinkedIn
+    zh_sort: lingying
+    en_sort: linkedin
+presets:
+- key: linkedin_premium
+  name: LinkedIn Premium
+  company: linkedin
+  category: social
+  icon: globe
+  color: '#0A66C2'
+  url: https://premium.linkedin.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - 领英会员
+  - LinkedIn Career
+  - LinkedIn Business
+  plans:
+  - label: Career 连续包月
+    price: 29.99
+    unit: month
+    display_name: LinkedIn Premium Career 连续包月
+  - label: Career 年卡
+    price: 239.88
+    unit: year
+    display_name: LinkedIn Premium Career 年卡
+  - label: Business 连续包月
+    price: 59.99
+    unit: month
+    display_name: LinkedIn Premium Business 连续包月
+  - label: Business 年卡
+    price: 599.88
+    unit: year
+    display_name: LinkedIn Premium Business 年卡

@@ -1,0 +1,26 @@
+companies:
+  ten_percent_happier:
+    zh: Ten Percent Happier
+    en: Ten Percent Happier
+    zh_sort: ten percent happier
+    en_sort: ten percent happier
+presets:
+- key: ten_percent_happier
+  name: Ten Percent Happier
+  company: ten_percent_happier
+  category: fitness
+  icon: sparkles
+  color: '#3B5998'
+  url: https://www.tenpercent.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.99
+  supports_stacked_tiers: false
+  aliases:
+  - 10% Happier
+  plans:
+  - label: Annual
+    price: 99.99
+    unit: year
+    display_name: Ten Percent Happier Annual

@@ -1,0 +1,31 @@
+companies:
+  figma:
+    zh: Figma
+    en: Figma
+    zh_sort: figma
+    en_sort: figma
+presets:
+- key: figma
+  name: Figma
+  company: figma
+  category: tools
+  icon: code
+  color: '#F24E1E'
+  url: https://www.figma.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.0
+  supports_stacked_tiers: false
+  aliases:
+  - figma design
+  - figma professional
+  plans:
+  - label: Starter
+    price: 0.0
+    unit: month
+    display_name: Figma Starter
+  - label: Professional
+    price: 16.0
+    unit: month
+    display_name: Figma Professional Full Seat

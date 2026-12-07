@@ -1,0 +1,26 @@
+companies:
+  dribbble:
+    zh: Dribbble
+    en: Dribbble
+    zh_sort: dribbble
+    en_sort: dribbble
+presets:
+- key: dribbble_pro
+  name: Dribbble Pro
+  company: dribbble
+  category: tools
+  icon: palette
+  color: '#EA4C89'
+  url: https://dribbble.com/pro
+  currency: USD
+  unit: year
+  count: 1
+  price: 120.0
+  supports_stacked_tiers: false
+  aliases:
+  - Dribbble Pro
+  plans:
+  - label: Annual
+    price: 120.0
+    unit: year
+    display_name: Dribbble Pro Annual

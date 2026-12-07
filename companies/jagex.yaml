@@ -1,0 +1,32 @@
+companies:
+  jagex:
+    zh: Jagex
+    en: Jagex
+    zh_sort: jagex
+    en_sort: jagex
+presets:
+- key: runescape_membership
+  name: RuneScape Membership
+  company: jagex
+  category: gaming
+  icon: game
+  color: '#D4AF37'
+  url: https://www.runescape.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.49
+  supports_stacked_tiers: false
+  aliases:
+  - runescape
+  - osrs
+  - rs3
+  plans:
+  - label: Monthly
+    price: 12.49
+    unit: month
+    display_name: RuneScape Membership Monthly
+  - label: Annual
+    price: 79.99
+    unit: year
+    display_name: RuneScape Membership Annual

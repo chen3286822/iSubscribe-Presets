@@ -1,0 +1,27 @@
+companies:
+  credit_karma:
+    zh: Credit Karma
+    en: Credit Karma
+    zh_sort: credit karma
+    en_sort: credit karma
+presets:
+- key: credit_karma
+  name: Credit Karma
+  company: credit_karma
+  category: tools
+  icon: credit_card
+  color: '#002D62'
+  url: https://www.creditkarma.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Credit Karma
+  - Experian
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Credit Karma Free

@@ -1,0 +1,31 @@
+companies:
+  grubhub:
+    zh: Grubhub
+    en: Grubhub
+    zh_sort: grubhub
+    en_sort: grubhub
+presets:
+- key: grubhub_plus
+  name: Grubhub+
+  company: grubhub
+  category: dining
+  icon: dining
+  color: '#FF8000'
+  url: https://www.grubhub.com/plus
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Grubhub Plus
+  - Grubhub+
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Grubhub+ Monthly
+  - label: Annual
+    price: 99.0
+    unit: year
+    display_name: Grubhub+ Annual

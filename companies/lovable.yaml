@@ -1,0 +1,31 @@
+companies:
+  lovable:
+    zh: Lovable
+    en: Lovable
+    zh_sort: lovable
+    en_sort: lovable
+presets:
+- key: lovable
+  name: Lovable
+  company: lovable
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://lovable.dev/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Lovable
+  - Lovable Pro
+  plans:
+  - label: Pro
+    price: 25.0
+    unit: month
+    display_name: Lovable Pro
+  - label: Business
+    price: 50.0
+    unit: month
+    display_name: Lovable Business

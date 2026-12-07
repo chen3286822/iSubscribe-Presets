@@ -19,3 +19,27 @@ presets:
   aliases:
   - 开市客
   - costco
+- key: costco_membership
+  name: Costco Membership
+  company: costco
+  category: shopping
+  icon: bag
+  color: '#0060A9'
+  url: https://www.costco.com/join-costco.html
+  currency: USD
+  unit: year
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - Costco 会员
+  - Costco Gold Star
+  plans:
+  - label: Gold Star Membership
+    price: 60.0
+    unit: year
+    display_name: Costco Gold Star Membership
+  - label: Executive Membership
+    price: 120.0
+    unit: year
+    display_name: Costco Executive Membership

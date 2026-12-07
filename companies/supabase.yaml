@@ -1,0 +1,34 @@
+companies:
+  supabase:
+    zh: Supabase
+    en: Supabase
+    zh_sort: supabase
+    en_sort: supabase
+presets:
+- key: supabase
+  name: Supabase
+  company: supabase
+  category: cloud
+  icon: server
+  color: '#3ECF8E'
+  url: https://supabase.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - supabase
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Supabase Free Plan
+  - label: Pro
+    price: 25.0
+    unit: month
+    display_name: Supabase Pro Plan
+  - label: Team
+    price: 599.0
+    unit: month
+    display_name: Supabase Team Plan

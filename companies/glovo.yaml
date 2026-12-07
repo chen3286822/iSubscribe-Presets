@@ -1,0 +1,27 @@
+companies:
+  glovo:
+    zh: Glovo
+    en: Glovo
+    zh_sort: glovo
+    en_sort: glovo
+presets:
+- key: glovo_prime
+  name: Glovo Prime
+  company: glovo
+  category: dining
+  icon: dining
+  color: '#FFC244'
+  url: https://glovoapp.com/
+  currency: EUR
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - Glovo Prime
+  - Prime
+  plans:
+  - label: Monthly
+    price: 5.99
+    unit: month
+    display_name: Glovo Prime Monthly

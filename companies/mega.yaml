@@ -1,0 +1,26 @@
+companies:
+  mega:
+    zh: MEGA
+    en: MEGA
+    zh_sort: mega
+    en_sort: mega
+presets:
+- key: mega
+  name: MEGA Cloud
+  company: mega
+  category: cloud
+  icon: cloud
+  color: '#D8232A'
+  url: https://mega.io/pricing
+  currency: EUR
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - MEGA.nz
+  plans:
+  - label: Pro I
+    price: 4.99
+    unit: month
+    display_name: MEGA Pro I

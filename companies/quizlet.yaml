@@ -1,0 +1,31 @@
+companies:
+  quizlet:
+    zh: Quizlet
+    en: Quizlet
+    zh_sort: quizlet
+    en_sort: quizlet
+presets:
+- key: quizlet_plus
+  name: Quizlet Plus
+  company: quizlet
+  category: music-reading
+  icon: doc
+  color: '#4257B2'
+  url: https://quizlet.com/upgrade
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - Quizlet
+  - Quizlet Plus
+  plans:
+  - label: Monthly
+    price: 7.99
+    unit: month
+    display_name: Quizlet Plus Monthly
+  - label: Annual
+    price: 35.99
+    unit: year
+    display_name: Quizlet Plus Annual

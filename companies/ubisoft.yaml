@@ -1,0 +1,26 @@
+companies:
+  ubisoft:
+    zh: 育碧
+    en: Ubisoft
+    zh_sort: yubi
+    en_sort: ubisoft
+presets:
+- key: ubisoft_plus
+  name: Ubisoft+
+  company: ubisoft
+  category: gaming
+  icon: game
+  color: '#0070FF'
+  url: https://store.ubisoft.com/ubisoftplus
+  currency: USD
+  unit: month
+  count: 1
+  price: 17.99
+  supports_stacked_tiers: false
+  aliases:
+  - Ubisoft Plus
+  plans:
+  - label: Monthly
+    price: 17.99
+    unit: month
+    display_name: Ubisoft+ Monthly

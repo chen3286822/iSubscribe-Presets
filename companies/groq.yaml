@@ -1,0 +1,27 @@
+companies:
+  groq:
+    zh: Groq
+    en: Groq
+    zh_sort: groq
+    en_sort: groq
+presets:
+- key: groqcloud
+  name: GroqCloud
+  company: groq
+  category: ai
+  icon: bolt
+  color: '#F55036'
+  url: https://console.groq.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Groq
+  - GroqCloud
+  plans:
+  - label: Free Tier
+    price: 0.0
+    unit: month
+    display_name: GroqCloud Free Tier

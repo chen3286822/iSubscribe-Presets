@@ -1,0 +1,39 @@
+companies:
+  pika:
+    zh: Pika Labs
+    en: Pika Labs
+    zh_sort: pika
+    en_sort: pika labs
+presets:
+- key: pika
+  name: Pika
+  company: pika
+  category: ai
+  icon: sparkles
+  color: '#FF6B6B'
+  url: https://pika.art
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Pika Labs
+  - Pika Art
+  plans:
+  - label: Monthly Basic
+    price: 10.0
+    unit: month
+    display_name: Pika Basic Monthly
+  - label: Annual Basic
+    price: 96.0
+    unit: year
+    display_name: Pika Basic Annual
+  - label: Monthly Pro
+    price: 35.0
+    unit: month
+    display_name: Pika Pro Monthly
+  - label: Annual Pro
+    price: 336.0
+    unit: year
+    display_name: Pika Pro Annual

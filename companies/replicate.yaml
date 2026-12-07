@@ -1,0 +1,26 @@
+companies:
+  replicate:
+    zh: Replicate
+    en: Replicate
+    zh_sort: replicate
+    en_sort: replicate
+presets:
+- key: replicate
+  name: Replicate
+  company: replicate
+  category: ai
+  icon: code
+  color: '#000000'
+  url: https://replicate.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - Replicate Pro
+  plans:
+  - label: Pro Plan
+    price: 29.0
+    unit: month
+    display_name: Replicate Pro Monthly

@@ -1,0 +1,30 @@
+companies:
+  cyberghost:
+    zh: CyberGhost
+    en: CyberGhost
+    zh_sort: cyberghost
+    en_sort: cyberghost
+presets:
+- key: cyberghost
+  name: CyberGhost VPN
+  company: cyberghost
+  category: security
+  icon: lock
+  color: '#FFC400'
+  url: https://www.cyberghostvpn.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.19
+  supports_stacked_tiers: false
+  aliases:
+  - CyberGhost
+  plans:
+  - label: Monthly
+    price: 12.99
+    unit: month
+    display_name: CyberGhost VPN Monthly Plan
+  - label: 2-Year
+    price: 52.56
+    unit: year
+    display_name: CyberGhost VPN 2-Year Plan

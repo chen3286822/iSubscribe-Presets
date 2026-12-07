@@ -1,0 +1,34 @@
+companies:
+  trello:
+    zh: Trello
+    en: Trello
+    zh_sort: trello
+    en_sort: trello
+presets:
+- key: trello
+  name: Trello
+  company: trello
+  category: tools
+  icon: apps
+  color: '#0079BF'
+  url: https://trello.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Trello
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Trello Free
+  - label: Standard
+    price: 5.0
+    unit: month
+    display_name: Trello Standard
+  - label: Premium
+    price: 10.0
+    unit: month
+    display_name: Trello Premium

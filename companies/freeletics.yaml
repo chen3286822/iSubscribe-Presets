@@ -1,0 +1,32 @@
+companies:
+  freeletics:
+    zh: Freeletics
+    en: Freeletics
+    zh_sort: freeletics
+    en_sort: freeletics
+presets:
+- key: freeletics
+  name: Freeletics Coach
+  company: freeletics
+  category: fitness
+  icon: fitness
+  color: '#E91E63'
+  url: https://www.freeletics.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - Freeletics Coach
+  - Freeletics Pro
+  plans:
+  - label: 3 Months
+    price: 24.99
+    unit: month
+    count: 3
+    display_name: Freeletics 3 Months Coach
+  - label: Annual
+    price: 74.99
+    unit: year
+    display_name: Freeletics Annual Coach

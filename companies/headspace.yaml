@@ -1,0 +1,30 @@
+companies:
+  headspace:
+    zh: Headspace
+    en: Headspace
+    zh_sort: headspace
+    en_sort: headspace
+presets:
+- key: headspace
+  name: Headspace
+  company: headspace
+  category: fitness
+  icon: sparkles
+  color: '#F47D31'
+  url: https://www.headspace.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - Headspace Plus
+  plans:
+  - label: Monthly
+    price: 12.99
+    unit: month
+    display_name: Headspace Monthly
+  - label: Annual
+    price: 69.99
+    unit: year
+    display_name: Headspace Annual

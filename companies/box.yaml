@@ -1,0 +1,26 @@
+companies:
+  box:
+    zh: Box
+    en: Box
+    zh_sort: box
+    en_sort: box
+presets:
+- key: box
+  name: Box
+  company: box
+  category: cloud
+  icon: cloud
+  color: '#0061D5'
+  url: https://www.box.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Box.com
+  plans:
+  - label: Individual
+    price: 15.0
+    unit: month
+    display_name: Box Individual

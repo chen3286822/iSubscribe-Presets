@@ -1,0 +1,34 @@
+companies:
+  linear:
+    zh: Linear
+    en: Linear
+    zh_sort: linear
+    en_sort: linear
+presets:
+- key: linear
+  name: Linear
+  company: linear
+  category: tools
+  icon: code
+  color: '#5E6AD2'
+  url: https://linear.app/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Linear
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Linear Free
+  - label: Basic
+    price: 10.0
+    unit: month
+    display_name: Linear Basic
+  - label: Business
+    price: 16.0
+    unit: month
+    display_name: Linear Business

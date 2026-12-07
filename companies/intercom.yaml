@@ -1,0 +1,35 @@
+companies:
+  intercom:
+    zh: Intercom
+    en: Intercom
+    zh_sort: intercom
+    en_sort: intercom
+presets:
+- key: intercom
+  name: Intercom
+  company: intercom
+  category: tools
+  icon: bolt
+  color: '#0057FF'
+  url: https://www.intercom.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Intercom Helpdesk
+  - Intercom AI
+  plans:
+  - label: Essential
+    price: 19.0
+    unit: month
+    display_name: Intercom Essential
+  - label: Advanced
+    price: 85.0
+    unit: month
+    display_name: Intercom Advanced
+  - label: Expert
+    price: 132.0
+    unit: month
+    display_name: Intercom Expert

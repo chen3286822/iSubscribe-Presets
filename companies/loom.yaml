@@ -1,0 +1,30 @@
+companies:
+  loom:
+    zh: Loom
+    en: Loom
+    zh_sort: loom
+    en_sort: loom
+presets:
+- key: loom
+  name: Loom
+  company: loom
+  category: tools
+  icon: credit_card
+  color: '#625DF5'
+  url: https://www.loom.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - Loom Business
+  plans:
+  - label: Starter
+    price: 0.0
+    unit: month
+    display_name: Loom Starter 免费版
+  - label: Business
+    price: 18.0
+    unit: month
+    display_name: Loom Business 月卡

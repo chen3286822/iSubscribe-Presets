@@ -1,0 +1,31 @@
+companies:
+  clue:
+    zh: Clue
+    en: Clue
+    zh_sort: clue
+    en_sort: clue
+presets:
+- key: clue_plus
+  name: Clue Plus
+  company: clue
+  category: fitness
+  icon: fitness
+  color: '#D35400'
+  url: https://helloclue.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Clue
+  - Clue Plus
+  plans:
+  - label: Monthly
+    price: 9.99
+    unit: month
+    display_name: Clue Plus Monthly
+  - label: Annual
+    price: 39.99
+    unit: year
+    display_name: Clue Plus Annual

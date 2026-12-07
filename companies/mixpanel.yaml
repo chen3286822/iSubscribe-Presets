@@ -1,0 +1,30 @@
+companies:
+  mixpanel:
+    zh: Mixpanel
+    en: Mixpanel
+    zh_sort: mixpanel
+    en_sort: mixpanel
+presets:
+- key: mixpanel
+  name: Mixpanel
+  company: mixpanel
+  category: tools
+  icon: search
+  color: '#7856FF'
+  url: https://mixpanel.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - mixpanel
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Mixpanel Free
+  - label: Growth
+    price: 20.0
+    unit: month
+    display_name: Mixpanel Growth

@@ -1,0 +1,26 @@
+companies:
+  cronometer:
+    zh: Cronometer
+    en: Cronometer
+    zh_sort: cronometer
+    en_sort: cronometer
+presets:
+- key: cronometer_gold
+  name: Cronometer Gold
+  company: cronometer
+  category: fitness
+  icon: fitness
+  color: '#2E7D32'
+  url: https://cronometer.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Cronometer 黄金版
+  plans:
+  - label: 年卡
+    price: 49.99
+    unit: year
+    display_name: Cronometer Gold 年卡

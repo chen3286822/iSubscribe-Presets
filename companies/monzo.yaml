@@ -1,0 +1,26 @@
+companies:
+  monzo:
+    zh: Monzo
+    en: Monzo
+    zh_sort: monzo
+    en_sort: monzo
+presets:
+- key: monzo_plus
+  name: Monzo Plus
+  company: monzo
+  category: shopping
+  icon: credit_card
+  color: '#FF5F1F'
+  url: https://monzo.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Monzo Plus
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Monzo Plus Monthly

@@ -1,0 +1,35 @@
+companies:
+  neon:
+    zh: Neon
+    en: Neon
+    zh_sort: neon
+    en_sort: neon
+presets:
+- key: neon
+  name: Neon Postgres
+  company: neon
+  category: cloud
+  icon: server
+  color: '#00E599'
+  url: https://neon.tech/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - neon
+  - neon postgres
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Neon Free Plan
+  - label: Launch
+    price: 15.0
+    unit: month
+    display_name: Neon Launch Plan
+  - label: Scale
+    price: 701.0
+    unit: month
+    display_name: Neon Scale Plan

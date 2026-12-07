@@ -1,0 +1,35 @@
+companies:
+  babbel:
+    zh: Babbel
+    en: Babbel
+    zh_sort: babbel
+    en_sort: babbel
+presets:
+- key: babbel
+  name: Babbel
+  company: babbel
+  category: music-reading
+  icon: book
+  color: '#FFC500'
+  url: https://www.babbel.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 13.95
+  supports_stacked_tiers: false
+  aliases:
+  - Babbel App
+  plans:
+  - label: 月付
+    price: 13.95
+    unit: month
+    display_name: Babbel 月付会员
+  - label: 半年付
+    price: 50.4
+    unit: month
+    count: 6
+    display_name: Babbel 半年付会员
+  - label: 年付
+    price: 83.4
+    unit: year
+    display_name: Babbel 年付会员

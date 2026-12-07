@@ -1,0 +1,26 @@
+companies:
+  control_d:
+    zh: Control D
+    en: Control D
+    zh_sort: controld
+    en_sort: controld
+presets:
+- key: control_d
+  name: Control D
+  company: control_d
+  category: security
+  icon: credit_card
+  color: '#000000'
+  url: https://controld.com/plans
+  currency: USD
+  unit: year
+  count: 1
+  price: 40.0
+  supports_stacked_tiers: false
+  aliases:
+  - Control D
+  plans:
+  - label: Full Control Yearly
+    price: 40.0
+    unit: year
+    display_name: Control D Full Control Yearly

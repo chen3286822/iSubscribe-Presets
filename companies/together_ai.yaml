@@ -1,0 +1,26 @@
+companies:
+  together_ai:
+    zh: Together AI
+    en: Together AI
+    zh_sort: together
+    en_sort: together ai
+presets:
+- key: together_ai
+  name: Together AI
+  company: together_ai
+  category: ai
+  icon: cloud
+  color: '#0F172A'
+  url: https://www.together.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Together Computer
+  plans:
+  - label: Developer Tier
+    price: 25.0
+    unit: month
+    display_name: Together AI Developer Monthly

@@ -1,0 +1,25 @@
+companies:
+  substack:
+    zh: Substack
+    en: Substack
+    zh_sort: substack
+    en_sort: substack
+presets:
+- key: substack
+  name: Substack
+  company: substack
+  category: tools
+  icon: doc
+  color: '#FF6719'
+  url: https://substack.com
+  currency: USD
+  unit: once
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases: []
+  plans:
+  - label: Free
+    price: 0.0
+    unit: once
+    display_name: Substack Free

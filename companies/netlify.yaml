@@ -1,0 +1,36 @@
+companies:
+  netlify:
+    zh: Netlify
+    en: Netlify
+    zh_sort: netlify
+    en_sort: netlify
+presets:
+- key: netlify
+  name: Netlify
+  company: netlify
+  category: cloud
+  icon: cloud
+  color: '#00C7B7'
+  url: https://www.netlify.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Netlify
+  - Netlify Free
+  - Netlify Pro
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Netlify Free
+  - label: Personal
+    price: 9.0
+    unit: month
+    display_name: Netlify Personal
+  - label: Pro
+    price: 20.0
+    unit: month
+    display_name: Netlify Pro

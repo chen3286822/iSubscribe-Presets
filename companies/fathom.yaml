@@ -1,0 +1,39 @@
+companies:
+  fathom:
+    zh: Fathom Analytics
+    en: Fathom Analytics
+    zh_sort: fathom
+    en_sort: fathom
+presets:
+- key: fathom
+  name: Fathom Analytics
+  company: fathom
+  category: tools
+  icon: search
+  color: '#333333'
+  url: https://usefathom.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - fathom
+  - fathom analytics
+  plans:
+  - label: 100k Pageviews
+    price: 15.0
+    unit: month
+    display_name: Fathom Analytics 100k Pageviews
+  - label: 200k Pageviews
+    price: 25.0
+    unit: month
+    display_name: Fathom Analytics 200k Pageviews
+  - label: 500k Pageviews
+    price: 45.0
+    unit: month
+    display_name: Fathom Analytics 500k Pageviews
+  - label: 1M Pageviews
+    price: 60.0
+    unit: month
+    display_name: Fathom Analytics 1M Pageviews

@@ -1,0 +1,35 @@
+companies:
+  vimeo:
+    zh: Vimeo
+    en: Vimeo
+    zh_sort: vimeo
+    en_sort: vimeo
+presets:
+- key: vimeo
+  name: Vimeo
+  company: vimeo
+  category: tools
+  icon: film
+  color: '#1AB7EA'
+  url: https://vimeo.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - vimeo plus
+  - vimeo pro
+  plans:
+  - label: Starter
+    price: 12.0
+    unit: month
+    display_name: Vimeo Starter
+  - label: Standard
+    price: 25.0
+    unit: month
+    display_name: Vimeo Standard
+  - label: Advanced
+    price: 65.0
+    unit: month
+    display_name: Vimeo Advanced

@@ -1,0 +1,48 @@
+companies:
+  chess_com:
+    zh: Chess.com
+    en: Chess.com
+    zh_sort: chess.com
+    en_sort: chess.com
+presets:
+- key: chess_com_membership
+  name: Chess.com Membership
+  company: chess_com
+  category: gaming
+  icon: game
+  color: '#81B64C'
+  url: https://www.chess.com/membership
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Chess.com Gold
+  - Chess.com Platinum
+  - Chess.com Diamond
+  plans:
+  - label: Gold Monthly
+    price: 9.99
+    unit: month
+    display_name: Chess.com Gold Monthly
+  - label: Gold Annual
+    price: 49.99
+    unit: year
+    display_name: Chess.com Gold Annual
+  - label: Platinum Monthly
+    price: 14.99
+    unit: month
+    display_name: Chess.com Platinum Monthly
+  - label: Platinum Annual
+    price: 89.99
+    unit: year
+    display_name: Chess.com Platinum Annual
+  - label: Diamond Monthly
+    price: 19.99
+    unit: month
+    display_name: Chess.com Diamond Monthly
+  - label: Diamond Annual
+    price: 119.99
+    unit: year
+    display_name: Chess.com Diamond Annual

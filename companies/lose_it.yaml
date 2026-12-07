@@ -1,0 +1,26 @@
+companies:
+  lose_it:
+    zh: Lose It!
+    en: Lose It!
+    zh_sort: lose_it
+    en_sort: lose_it
+presets:
+- key: lose_it_premium
+  name: Lose It! Premium
+  company: lose_it
+  category: fitness
+  icon: fitness
+  color: '#FF6600'
+  url: https://www.loseit.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Lose It 高级版
+  plans:
+  - label: 年卡
+    price: 39.99
+    unit: year
+    display_name: Lose It! Premium 年卡

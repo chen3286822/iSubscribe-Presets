@@ -1,0 +1,34 @@
+companies:
+  asana:
+    zh: Asana
+    en: Asana
+    zh_sort: asana
+    en_sort: asana
+presets:
+- key: asana
+  name: Asana
+  company: asana
+  category: tools
+  icon: apps
+  color: '#F06A6A'
+  url: https://asana.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - Asana
+  plans:
+  - label: Personal
+    price: 0.0
+    unit: month
+    display_name: Asana Personal
+  - label: Starter
+    price: 10.99
+    unit: month
+    display_name: Asana Starter
+  - label: Advanced
+    price: 24.99
+    unit: month
+    display_name: Asana Advanced

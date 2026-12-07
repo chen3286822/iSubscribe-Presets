@@ -1,0 +1,26 @@
+companies:
+  unext:
+    zh: U-NEXT
+    en: U-NEXT
+    zh_sort: u-next
+    en_sort: u-next
+presets:
+- key: unext
+  name: U-NEXT
+  company: unext
+  category: entertainment
+  icon: tv
+  color: '#000000'
+  url: https://video.unext.jp
+  currency: JPY
+  unit: month
+  count: 1
+  price: 2189.0
+  supports_stacked_tiers: false
+  aliases:
+  - U-NEXT Video
+  plans:
+  - label: Monthly
+    price: 2189.0
+    unit: month
+    display_name: U-NEXT Monthly

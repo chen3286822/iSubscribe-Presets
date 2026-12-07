@@ -1,0 +1,27 @@
+companies:
+  tripit:
+    zh: TripIt
+    en: TripIt
+    zh_sort: tripit
+    en_sort: tripit
+presets:
+- key: tripit_pro
+  name: TripIt Pro
+  company: tripit
+  category: tools
+  icon: doc
+  color: '#007A87'
+  url: https://www.tripit.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - TripIt
+  - TripIt Pro
+  plans:
+  - label: Annual
+    price: 49.0
+    unit: year
+    display_name: TripIt Pro Annual

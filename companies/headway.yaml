@@ -1,0 +1,30 @@
+companies:
+  headway:
+    zh: Headway
+    en: Headway
+    zh_sort: headway
+    en_sort: headway
+presets:
+- key: headway
+  name: Headway
+  company: headway
+  category: music-reading
+  icon: book
+  color: '#FF5C35'
+  url: https://makeheadway.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 89.99
+  supports_stacked_tiers: false
+  aliases:
+  - Headway App
+  plans:
+  - label: Monthly
+    price: 14.99
+    unit: month
+    display_name: Headway Monthly
+  - label: Annual
+    price: 89.99
+    unit: year
+    display_name: Headway Annual

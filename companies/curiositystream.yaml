@@ -1,0 +1,38 @@
+companies:
+  curiositystream:
+    zh: CuriosityStream
+    en: CuriosityStream
+    zh_sort: curiositystream
+    en_sort: curiositystream
+presets:
+- key: curiositystream
+  name: CuriosityStream
+  company: curiositystream
+  category: entertainment
+  icon: film
+  color: '#1A2B3C'
+  url: https://curiositystream.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - curiosity stream
+  plans:
+  - label: Standard Monthly
+    price: 5.99
+    unit: month
+    display_name: CuriosityStream Standard Monthly
+  - label: Standard Annual
+    price: 49.99
+    unit: year
+    display_name: CuriosityStream Standard Annual
+  - label: Smart Bundle Monthly
+    price: 11.99
+    unit: month
+    display_name: CuriosityStream Smart Bundle Monthly
+  - label: Smart Bundle Annual
+    price: 79.99
+    unit: year
+    display_name: CuriosityStream Smart Bundle Annual

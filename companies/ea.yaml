@@ -1,0 +1,38 @@
+companies:
+  ea:
+    zh: 艺电
+    en: EA
+    zh_sort: yidian
+    en_sort: ea
+presets:
+- key: ea_play
+  name: EA Play
+  company: ea
+  category: gaming
+  icon: game
+  color: '#FF4747'
+  url: https://www.ea.com/ea-play
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.99
+  supports_stacked_tiers: false
+  aliases:
+  - EA Play
+  plans:
+  - label: EA Play Monthly
+    price: 5.99
+    unit: month
+    display_name: EA Play Monthly
+  - label: EA Play Annual
+    price: 39.99
+    unit: year
+    display_name: EA Play Annual
+  - label: EA Play Pro Monthly
+    price: 16.99
+    unit: month
+    display_name: EA Play Pro Monthly
+  - label: EA Play Pro Annual
+    price: 119.99
+    unit: year
+    display_name: EA Play Pro Annual

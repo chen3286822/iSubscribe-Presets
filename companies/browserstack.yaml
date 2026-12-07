@@ -1,0 +1,30 @@
+companies:
+  browserstack:
+    zh: BrowserStack
+    en: BrowserStack
+    zh_sort: browserstack
+    en_sort: browserstack
+presets:
+- key: browserstack
+  name: BrowserStack
+  company: browserstack
+  category: tools
+  icon: globe
+  color: '#F37322'
+  url: https://www.browserstack.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.5
+  supports_stacked_tiers: false
+  aliases:
+  - BrowserStack
+  plans:
+  - label: Live Desktop & Mobile
+    price: 12.5
+    unit: month
+    display_name: BrowserStack Live Desktop & Mobile
+  - label: Automate Standard
+    price: 99.0
+    unit: month
+    display_name: BrowserStack Automate Standard

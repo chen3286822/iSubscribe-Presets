@@ -1,0 +1,27 @@
+companies:
+  irobot:
+    zh: iRobot
+    en: iRobot
+    zh_sort: irobot
+    en_sort: irobot
+presets:
+- key: irobot_select
+  name: iRobot Select
+  company: irobot
+  category: tools
+  icon: bolt
+  color: '#1B365D'
+  url: https://www.irobot.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - irobot select
+  - irobot subscription
+  plans:
+  - label: iRobot Select Membership
+    price: 49.0
+    unit: month
+    display_name: iRobot Select 会员月卡

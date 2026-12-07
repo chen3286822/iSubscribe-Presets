@@ -1,0 +1,30 @@
+companies:
+  blender:
+    zh: Blender基金会
+    en: Blender Foundation
+    zh_sort: blenderjijinhui
+    en_sort: blender foundation
+presets:
+- key: blender_studio
+  name: Blender Studio
+  company: blender
+  category: tools
+  icon: palette
+  color: '#F5792A'
+  url: https://studio.blender.org
+  currency: EUR
+  unit: month
+  count: 1
+  price: 11.5
+  supports_stacked_tiers: false
+  aliases:
+  - Blender Studio
+  plans:
+  - label: Monthly
+    price: 11.5
+    unit: month
+    display_name: Blender Studio Monthly
+  - label: Annual
+    price: 115.0
+    unit: year
+    display_name: Blender Studio Annual

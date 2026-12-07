@@ -1,0 +1,35 @@
+companies:
+  bitbucket:
+    zh: Bitbucket
+    en: Bitbucket
+    zh_sort: bitbucket
+    en_sort: bitbucket
+presets:
+- key: bitbucket
+  name: Bitbucket
+  company: bitbucket
+  category: tools
+  icon: code
+  color: '#0052CC'
+  url: https://bitbucket.org/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Bitbucket
+  - Bitbucket Cloud
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Bitbucket Free
+  - label: Standard
+    price: 3.0
+    unit: month
+    display_name: Bitbucket Standard
+  - label: Premium
+    price: 6.0
+    unit: month
+    display_name: Bitbucket Premium

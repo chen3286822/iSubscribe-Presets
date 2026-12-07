@@ -1,0 +1,26 @@
+companies:
+  coursera:
+    zh: Coursera
+    en: Coursera
+    zh_sort: coursera
+    en_sort: coursera
+presets:
+- key: coursera_plus
+  name: Coursera Plus
+  company: coursera
+  category: music-reading
+  icon: book
+  color: '#0056D2'
+  url: https://www.coursera.org/courseraplus
+  currency: USD
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - Coursera Plus
+  plans:
+  - label: 按月计费
+    price: 59.0
+    unit: month
+    display_name: Coursera Plus 按月计费

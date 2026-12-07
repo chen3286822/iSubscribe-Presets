@@ -1,0 +1,26 @@
+companies:
+  rocket_money:
+    zh: Rocket Money
+    en: Rocket Money
+    zh_sort: rocket_money
+    en_sort: rocket_money
+presets:
+- key: rocket_money
+  name: Rocket Money
+  company: rocket_money
+  category: tools
+  icon: credit_card
+  color: '#004733'
+  url: https://www.rocketmoney.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - Truebill
+  plans:
+  - label: Monthly Premium
+    price: 6.0
+    unit: month
+    display_name: Rocket Money Premium Monthly

@@ -1,0 +1,31 @@
+companies:
+  jefit:
+    zh: JEFIT
+    en: JEFIT
+    zh_sort: jefit
+    en_sort: jefit
+presets:
+- key: jefit_elite
+  name: JEFIT Elite
+  company: jefit
+  category: fitness
+  icon: fitness
+  color: '#FF9800'
+  url: https://www.jefit.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 12.99
+  supports_stacked_tiers: false
+  aliases:
+  - JEFIT Workout
+  - JEFIT Elite
+  plans:
+  - label: Monthly
+    price: 12.99
+    unit: month
+    display_name: JEFIT Elite Monthly
+  - label: Annual
+    price: 69.99
+    unit: year
+    display_name: JEFIT Elite Annual

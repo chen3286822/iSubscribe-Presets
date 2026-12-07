@@ -1,0 +1,27 @@
+companies:
+  vultr:
+    zh: Vultr
+    en: Vultr
+    zh_sort: vultr
+    en_sort: vultr
+presets:
+- key: vultr
+  name: Vultr
+  company: vultr
+  category: cloud
+  icon: server
+  color: '#007BFF'
+  url: https://www.vultr.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.5
+  supports_stacked_tiers: false
+  aliases:
+  - Vultr Cloud
+  - Vultr VPS
+  plans:
+  - label: Cloud Compute
+    price: 2.5
+    unit: month
+    display_name: Vultr Cloud Compute

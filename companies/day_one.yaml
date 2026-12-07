@@ -1,0 +1,31 @@
+companies:
+  day_one:
+    zh: Day One
+    en: Day One
+    zh_sort: dayone
+    en_sort: day one
+presets:
+- key: day_one_journal
+  name: Day One Journal
+  company: day_one
+  category: music-reading
+  icon: doc
+  color: '#007AFF'
+  url: https://dayoneapp.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 34.99
+  supports_stacked_tiers: false
+  aliases:
+  - Day One
+  - Day One Premium
+  plans:
+  - label: Annual
+    price: 34.99
+    unit: year
+    display_name: Day One Journal Annual
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Day One Journal Monthly

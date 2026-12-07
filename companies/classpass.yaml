@@ -1,0 +1,34 @@
+companies:
+  classpass:
+    zh: ClassPass
+    en: ClassPass
+    zh_sort: classpass
+    en_sort: classpass
+presets:
+- key: classpass
+  name: ClassPass
+  company: classpass
+  category: fitness
+  icon: fitness
+  color: '#333333'
+  url: https://classpass.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - ClassPass
+  plans:
+  - label: Basic
+    price: 49.0
+    unit: month
+    display_name: ClassPass Basic
+  - label: Core
+    price: 89.0
+    unit: month
+    display_name: ClassPass Core
+  - label: Best Value
+    price: 159.0
+    unit: month
+    display_name: ClassPass Best Value

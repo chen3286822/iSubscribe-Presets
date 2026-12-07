@@ -1,0 +1,30 @@
+companies:
+  descript:
+    zh: Descript
+    en: Descript
+    zh_sort: descript
+    en_sort: descript
+presets:
+- key: descript
+  name: Descript
+  company: descript
+  category: ai
+  icon: sparkles
+  color: '#000000'
+  url: https://www.descript.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 24.0
+  supports_stacked_tiers: false
+  aliases:
+  - Descript Video Editing
+  plans:
+  - label: Hobbyist Monthly
+    price: 24.0
+    unit: month
+    display_name: Descript Hobbyist 连续包月
+  - label: Hobbyist Annual
+    price: 16.0
+    unit: year
+    display_name: Descript Hobbyist 年卡

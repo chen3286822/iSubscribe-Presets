@@ -1,0 +1,26 @@
+companies:
+  poe:
+    zh: Poe
+    en: Poe
+    zh_sort: poe
+    en_sort: poe
+presets:
+- key: poe
+  name: Poe
+  company: poe
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://poe.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - Poe AI
+  plans:
+  - label: 订阅
+    price: 19.99
+    unit: month
+    display_name: Poe 订阅

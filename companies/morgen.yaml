@@ -1,0 +1,40 @@
+companies:
+  morgen:
+    zh: Morgen
+    en: Morgen
+    zh_sort: morgen
+    en_sort: morgen
+presets:
+- key: morgen_calendar
+  name: Morgen Calendar
+  company: morgen
+  category: tools
+  icon: doc
+  color: '#6C5CE7'
+  url: https://www.morgen.so/
+  currency: USD
+  unit: year
+  count: 1
+  price: 108.0
+  supports_stacked_tiers: false
+  aliases:
+  - Morgen
+  - Morgen Plus
+  - Morgen Pro
+  plans:
+  - label: Plus Monthly
+    price: 9.0
+    unit: month
+    display_name: Morgen Calendar Plus Monthly
+  - label: Plus Annual
+    price: 72.0
+    unit: year
+    display_name: Morgen Calendar Plus Annual
+  - label: Pro Monthly
+    price: 14.0
+    unit: month
+    display_name: Morgen Calendar Pro Monthly
+  - label: Pro Annual
+    price: 108.0
+    unit: year
+    display_name: Morgen Calendar Pro Annual

@@ -1,0 +1,30 @@
+companies:
+  pandadoc:
+    zh: PandaDoc
+    en: PandaDoc
+    zh_sort: pandadoc
+    en_sort: pandadoc
+presets:
+- key: pandadoc
+  name: PandaDoc
+  company: pandadoc
+  category: tools
+  icon: doc
+  color: '#12B886'
+  url: https://www.pandadoc.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - pandadoc
+  plans:
+  - label: Starter
+    price: 19.0
+    unit: month
+    display_name: PandaDoc Starter
+  - label: Business
+    price: 49.0
+    unit: month
+    display_name: PandaDoc Business

@@ -1,0 +1,27 @@
+companies:
+  wasabi:
+    zh: Wasabi
+    en: Wasabi
+    zh_sort: wasabi
+    en_sort: wasabi
+presets:
+- key: wasabi
+  name: Wasabi Cloud Storage
+  company: wasabi
+  category: cloud
+  icon: cloud
+  color: '#002B49'
+  url: https://wasabi.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 7.99
+  supports_stacked_tiers: false
+  aliases:
+  - wasabi
+  - wasabi storage
+  plans:
+  - label: Pay as You Go
+    price: 7.99
+    unit: month
+    display_name: Wasabi Cloud Storage Pay as You Go (Per TB)

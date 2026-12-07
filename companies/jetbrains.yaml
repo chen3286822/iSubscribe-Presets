@@ -1,0 +1,176 @@
+companies:
+  jetbrains:
+    zh: JetBrains
+    en: JetBrains
+    zh_sort: jetbrains
+    en_sort: jetbrains
+presets:
+- key: insomnia
+  name: Insomnia
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#5849BE'
+  url: https://insomnia.rest/
+  currency: USD
+  unit: month
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Insomnia REST Client
+  plans:
+  - label: Monthly
+    price: 5.0
+    unit: month
+    display_name: Insomnia Monthly
+  - label: Annual
+    price: 50.0
+    unit: year
+    display_name: Insomnia Annual
+- key: jetbrains_all_products
+  name: JetBrains All Products Pack
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://www.jetbrains.com/store/
+  currency: USD
+  unit: year
+  count: 1
+  price: 289.0
+  supports_stacked_tiers: false
+  aliases:
+  - JetBrains All Products
+  - All Products Pack
+  plans:
+  - label: 1st Year
+    price: 289.0
+    unit: year
+    display_name: JetBrains All Products 1st Year
+  - label: 2nd Year
+    price: 230.0
+    unit: year
+    display_name: JetBrains All Products 2nd Year
+  - label: 3rd Year+
+    price: 173.0
+    unit: year
+    display_name: JetBrains All Products 3rd Year+
+- key: jetbrains_intellij_idea
+  name: IntelliJ IDEA Ultimate
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#FE315D'
+  url: https://www.jetbrains.com/idea/
+  currency: USD
+  unit: year
+  count: 1
+  price: 169.0
+  supports_stacked_tiers: false
+  aliases:
+  - IntelliJ IDEA
+  - IDEA Ultimate
+  plans:
+  - label: Monthly
+    price: 16.9
+    unit: month
+    display_name: IntelliJ IDEA Ultimate Monthly
+  - label: Annual
+    price: 169.0
+    unit: year
+    display_name: IntelliJ IDEA Ultimate Annual
+- key: jetbrains_webstorm
+  name: WebStorm
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#00CDD7'
+  url: https://www.jetbrains.com/webstorm/
+  currency: USD
+  unit: year
+  count: 1
+  price: 69.0
+  supports_stacked_tiers: false
+  aliases:
+  - WebStorm
+  plans:
+  - label: Monthly
+    price: 6.9
+    unit: month
+    display_name: WebStorm Monthly
+  - label: Annual
+    price: 69.0
+    unit: year
+    display_name: WebStorm Annual
+- key: jetbrains_pycharm
+  name: PyCharm Professional
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#21D789'
+  url: https://www.jetbrains.com/pycharm/
+  currency: USD
+  unit: year
+  count: 1
+  price: 229.0
+  supports_stacked_tiers: false
+  aliases:
+  - PyCharm
+  - PyCharm Pro
+  plans:
+  - label: Monthly
+    price: 22.9
+    unit: month
+    display_name: PyCharm Professional Monthly
+  - label: Annual
+    price: 229.0
+    unit: year
+    display_name: PyCharm Professional Annual
+- key: jetbrains_rider
+  name: JetBrains Rider
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://www.jetbrains.com/rider/
+  currency: USD
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - rider
+  plans:
+  - label: Monthly
+    price: 14.9
+    unit: month
+    display_name: JetBrains Rider Monthly
+  - label: Annual
+    price: 149.0
+    unit: year
+    display_name: JetBrains Rider Annual
+- key: jetbrains_goland
+  name: JetBrains GoLand
+  company: jetbrains
+  category: tools
+  icon: code
+  color: '#000000'
+  url: https://www.jetbrains.com/go/
+  currency: USD
+  unit: year
+  count: 1
+  price: 229.0
+  supports_stacked_tiers: false
+  aliases:
+  - goland
+  - go
+  plans:
+  - label: Monthly
+    price: 22.9
+    unit: month
+    display_name: JetBrains GoLand Monthly
+  - label: Annual
+    price: 229.0
+    unit: year
+    display_name: JetBrains GoLand Annual

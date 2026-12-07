@@ -1,0 +1,31 @@
+companies:
+  matter:
+    zh: Matter
+    en: Matter
+    zh_sort: matter
+    en_sort: matter
+presets:
+- key: matter_reader
+  name: Matter Reader
+  company: matter
+  category: music-reading
+  icon: book
+  color: '#000000'
+  url: https://getmatter.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - Matter
+  - Matter Premium
+  plans:
+  - label: Annual
+    price: 60.0
+    unit: year
+    display_name: Matter Reader Annual
+  - label: Monthly
+    price: 8.0
+    unit: month
+    display_name: Matter Reader Monthly

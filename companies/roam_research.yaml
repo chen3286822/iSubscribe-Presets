@@ -1,0 +1,30 @@
+companies:
+  roam_research:
+    zh: Roam Research
+    en: Roam Research
+    zh_sort: roam_research
+    en_sort: roam_research
+presets:
+- key: roam_research
+  name: Roam Research
+  company: roam_research
+  category: tools
+  icon: doc
+  color: '#3B82F6'
+  url: https://roamresearch.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - Roam
+  plans:
+  - label: 月付
+    price: 15.0
+    unit: month
+    display_name: Roam Research 月付
+  - label: 年付
+    price: 165.0
+    unit: year
+    display_name: Roam Research 年付

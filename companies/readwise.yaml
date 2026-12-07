@@ -1,0 +1,35 @@
+companies:
+  readwise:
+    zh: Readwise
+    en: Readwise
+    zh_sort: readwise
+    en_sort: readwise
+presets:
+- key: readwise
+  name: Readwise
+  company: readwise
+  category: music-reading
+  icon: book
+  color: '#00C7BE'
+  url: https://readwise.io/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 119.88
+  supports_stacked_tiers: false
+  aliases:
+  - Readwise Full
+  - Readwise & Reader
+  plans:
+  - label: Full Readwise Annual
+    price: 119.88
+    unit: year
+    display_name: Readwise Full Readwise Annual
+  - label: Highlights Only Annual
+    price: 95.88
+    unit: year
+    display_name: Readwise Highlights Only Annual
+  - label: Highlights Lite Annual
+    price: 67.08
+    unit: year
+    display_name: Readwise Highlights Lite Annual

@@ -1,0 +1,30 @@
+companies:
+  the_new_yorker:
+    zh: 纽约客
+    en: The New Yorker
+    zh_sort: niuyueke
+    en_sort: the new yorker
+presets:
+- key: the_new_yorker
+  name: The New Yorker
+  company: the_new_yorker
+  category: music-reading
+  icon: book
+  color: '#000000'
+  url: https://www.newyorker.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 150.0
+  supports_stacked_tiers: false
+  aliases:
+  - New Yorker
+  plans:
+  - label: All Access Annual
+    price: 150.0
+    unit: year
+    display_name: The New Yorker All Access Annual
+  - label: Digital Monthly
+    price: 15.0
+    unit: month
+    display_name: The New Yorker Digital Monthly

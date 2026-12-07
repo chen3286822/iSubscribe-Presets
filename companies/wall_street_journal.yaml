@@ -1,0 +1,31 @@
+companies:
+  wall_street_journal:
+    zh: 华尔街日报
+    en: The Wall Street Journal
+    zh_sort: huaerjieribao
+    en_sort: the wall street journal
+presets:
+- key: wall_street_journal
+  name: The Wall Street Journal
+  company: wall_street_journal
+  category: music-reading
+  icon: book
+  color: '#0099CC'
+  url: https://www.wsj.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 38.99
+  supports_stacked_tiers: false
+  aliases:
+  - WSJ
+  - Wall Street Journal
+  plans:
+  - label: Digital News
+    price: 38.99
+    unit: month
+    display_name: WSJ Digital News Monthly
+  - label: Annual
+    price: 239.0
+    unit: year
+    display_name: WSJ Digital News Annual

@@ -1,0 +1,35 @@
+companies:
+  surfshark:
+    zh: Surfshark
+    en: Surfshark
+    zh_sort: surfshark
+    en_sort: surfshark
+presets:
+- key: surfshark
+  name: Surfshark VPN
+  company: surfshark
+  category: security
+  icon: lock
+  color: '#121315'
+  url: https://surfshark.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.09
+  supports_stacked_tiers: false
+  aliases:
+  - Surfshark Starter
+  - Surfshark One
+  plans:
+  - label: Starter 24-Month
+    price: 56.43
+    unit: year
+    display_name: Surfshark Starter 24-Month Plan
+  - label: One 24-Month
+    price: 64.53
+    unit: year
+    display_name: Surfshark One 24-Month Plan
+  - label: One+ 24-Month
+    price: 107.73
+    unit: year
+    display_name: Surfshark One+ 24-Month Plan

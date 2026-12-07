@@ -1,0 +1,31 @@
+companies:
+  craft:
+    zh: Craft
+    en: Craft
+    zh_sort: craft
+    en_sort: craft
+presets:
+- key: craft_docs
+  name: Craft Docs Plus
+  company: craft
+  category: tools
+  icon: doc
+  color: '#10B981'
+  url: https://www.craft.do/pricing
+  currency: CNY
+  unit: year
+  count: 1
+  price: 419.4
+  supports_stacked_tiers: false
+  aliases:
+  - Craft
+  - Craft Docs
+  plans:
+  - label: 免费版
+    price: 0.0
+    unit: year
+    display_name: Craft 免费版
+  - label: Plus年付
+    price: 419.4
+    unit: year
+    display_name: Craft Plus 年付

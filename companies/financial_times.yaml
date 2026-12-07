@@ -1,0 +1,35 @@
+companies:
+  financial_times:
+    zh: 金融时报
+    en: Financial Times
+    zh_sort: jinrongshitao
+    en_sort: financial times
+presets:
+- key: financial_times
+  name: Financial Times
+  company: financial_times
+  category: music-reading
+  icon: book
+  color: '#FFF1E5'
+  url: https://www.ft.com/products
+  currency: USD
+  unit: month
+  count: 1
+  price: 45.0
+  supports_stacked_tiers: false
+  aliases:
+  - FT
+  - Financial Times
+  plans:
+  - label: Digital Standard
+    price: 45.0
+    unit: month
+    display_name: Financial Times Digital Standard
+  - label: Digital Premium
+    price: 75.0
+    unit: month
+    display_name: Financial Times Digital Premium
+  - label: Digital Annual
+    price: 450.0
+    unit: year
+    display_name: Financial Times Digital Annual

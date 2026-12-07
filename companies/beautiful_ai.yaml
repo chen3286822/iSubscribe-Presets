@@ -1,0 +1,26 @@
+companies:
+  beautiful_ai:
+    zh: Beautiful.ai
+    en: Beautiful.ai
+    zh_sort: beautiful
+    en_sort: beautiful_ai
+presets:
+- key: beautiful_ai
+  name: Beautiful.ai
+  company: beautiful_ai
+  category: ai
+  icon: sparkles
+  color: '#00C16E'
+  url: https://www.beautiful.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.5
+  supports_stacked_tiers: false
+  aliases:
+  - Beautiful AI
+  plans:
+  - label: Pro Annual
+    price: 14.5
+    unit: year
+    display_name: Beautiful.ai Pro Annual

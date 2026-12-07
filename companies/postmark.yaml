@@ -1,0 +1,38 @@
+companies:
+  postmark:
+    zh: Postmark
+    en: Postmark
+    zh_sort: postmark
+    en_sort: postmark
+presets:
+- key: postmark
+  name: Postmark
+  company: postmark
+  category: tools
+  icon: code
+  color: '#FF6D00'
+  url: https://postmarkapp.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Postmark App
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Postmark Free
+  - label: Basic
+    price: 15.0
+    unit: month
+    display_name: Postmark Basic
+  - label: Pro
+    price: 16.5
+    unit: month
+    display_name: Postmark Pro
+  - label: Platform
+    price: 18.0
+    unit: month
+    display_name: Postmark Platform

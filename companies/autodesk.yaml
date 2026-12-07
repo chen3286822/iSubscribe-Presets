@@ -1,0 +1,31 @@
+companies:
+  autodesk:
+    zh: 欧特克
+    en: Autodesk
+    zh_sort: outeke
+    en_sort: autodesk
+presets:
+- key: autodesk_fusion
+  name: Autodesk Fusion
+  company: autodesk
+  category: tools
+  icon: code
+  color: '#0696D7'
+  url: https://www.autodesk.com/products/fusion-360
+  currency: USD
+  unit: year
+  count: 1
+  price: 680.0
+  supports_stacked_tiers: false
+  aliases:
+  - Autodesk Fusion
+  - Fusion 360
+  plans:
+  - label: Monthly
+    price: 85.0
+    unit: month
+    display_name: Autodesk Fusion Monthly
+  - label: Annual
+    price: 680.0
+    unit: year
+    display_name: Autodesk Fusion Annual

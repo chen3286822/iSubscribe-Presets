@@ -1,0 +1,26 @@
+companies:
+  bettertouchtool:
+    zh: BetterTouchTool
+    en: BetterTouchTool
+    zh_sort: bettertouchtool
+    en_sort: bettertouchtool
+presets:
+- key: bettertouchtool
+  name: BetterTouchTool
+  company: bettertouchtool
+  category: tools
+  icon: bolt
+  color: '#2196F3'
+  url: https://folivora.ai/
+  currency: USD
+  unit: once
+  count: 1
+  price: 22.0
+  supports_stacked_tiers: false
+  aliases:
+  - BTT
+  plans:
+  - label: Standard License
+    price: 22.0
+    unit: once
+    display_name: BetterTouchTool Standard License

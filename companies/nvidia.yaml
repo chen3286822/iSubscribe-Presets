@@ -1,0 +1,30 @@
+companies:
+  nvidia:
+    zh: 英伟达
+    en: NVIDIA
+    zh_sort: yingweida
+    en_sort: nvidia
+presets:
+- key: geforce_now
+  name: GeForce NOW
+  company: nvidia
+  category: gaming
+  icon: game
+  color: '#76B900'
+  url: https://www.nvidia.com/en-us/geforce-now/memberships/
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - GeForce NOW
+  plans:
+  - label: Performance Monthly
+    price: 9.99
+    unit: month
+    display_name: GeForce NOW Performance Monthly
+  - label: Ultimate Monthly
+    price: 19.99
+    unit: month
+    display_name: GeForce NOW Ultimate Monthly

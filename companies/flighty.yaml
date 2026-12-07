@@ -1,0 +1,31 @@
+companies:
+  flighty:
+    zh: Flighty
+    en: Flighty
+    zh_sort: flighty
+    en_sort: flighty
+presets:
+- key: flighty_pro
+  name: Flighty Pro
+  company: flighty
+  category: tools
+  icon: globe
+  color: '#000000'
+  url: https://flighty.com
+  currency: USD
+  unit: year
+  count: 1
+  price: 49.99
+  supports_stacked_tiers: false
+  aliases:
+  - Flighty
+  - Flighty Pro
+  plans:
+  - label: Pro Yearly
+    price: 49.99
+    unit: year
+    display_name: Flighty Pro Yearly
+  - label: Pro Monthly
+    price: 5.99
+    unit: month
+    display_name: Flighty Pro Monthly

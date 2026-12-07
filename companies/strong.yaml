@@ -1,0 +1,31 @@
+companies:
+  strong:
+    zh: Strong
+    en: Strong
+    zh_sort: strong
+    en_sort: strong
+presets:
+- key: strong_app_pro
+  name: Strong App Pro
+  company: strong
+  category: fitness
+  icon: fitness
+  color: '#00C853'
+  url: https://www.strong.app
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Strong Workout Tracker
+  - Strong Pro
+  plans:
+  - label: Monthly
+    price: 4.99
+    unit: month
+    display_name: Strong App Pro Monthly
+  - label: Annual
+    price: 29.99
+    unit: year
+    display_name: Strong App Pro Annual

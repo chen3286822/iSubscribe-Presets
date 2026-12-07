@@ -1,0 +1,27 @@
+companies:
+  betterhelp:
+    zh: BetterHelp
+    en: BetterHelp
+    zh_sort: betterhelp
+    en_sort: betterhelp
+presets:
+- key: betterhelp
+  name: BetterHelp
+  company: betterhelp
+  category: fitness
+  icon: fitness
+  color: '#002B49'
+  url: https://www.betterhelp.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 320.0
+  supports_stacked_tiers: false
+  aliases:
+  - BetterHelp
+  - BetterHelp Therapy
+  plans:
+  - label: Monthly
+    price: 320.0
+    unit: month
+    display_name: BetterHelp Monthly Subscription

@@ -1,0 +1,32 @@
+companies:
+  vercel:
+    zh: Vercel
+    en: Vercel
+    zh_sort: vercel
+    en_sort: vercel
+presets:
+- key: vercel
+  name: Vercel
+  company: vercel
+  category: cloud
+  icon: cloud
+  color: '#000000'
+  url: https://vercel.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Vercel
+  - Vercel Hobby
+  - Vercel Pro
+  plans:
+  - label: Hobby
+    price: 0.0
+    unit: month
+    display_name: Vercel Hobby
+  - label: Pro
+    price: 20.0
+    unit: month
+    display_name: Vercel Pro

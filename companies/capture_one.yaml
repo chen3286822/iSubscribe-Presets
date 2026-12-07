@@ -1,0 +1,30 @@
+companies:
+  capture_one:
+    zh: Capture One
+    en: Capture One
+    zh_sort: capture one
+    en_sort: capture one
+presets:
+- key: capture_one
+  name: Capture One
+  company: capture_one
+  category: tools
+  icon: palette
+  color: '#121212'
+  url: https://www.captureone.com/en/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - Capture One Pro
+  plans:
+  - label: Pro Monthly
+    price: 29.0
+    unit: month
+    display_name: Capture One Pro 月卡
+  - label: All in One
+    price: 34.0
+    unit: month
+    display_name: Capture One All in One 月卡

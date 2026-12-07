@@ -1,0 +1,31 @@
+companies:
+  castro:
+    zh: Castro
+    en: Castro
+    zh_sort: c
+    en_sort: castro
+presets:
+- key: castro_plus
+  name: Castro Plus
+  company: castro
+  category: entertainment
+  icon: play
+  color: '#000000'
+  url: https://castro.fm
+  currency: USD
+  unit: year
+  count: 1
+  price: 18.99
+  supports_stacked_tiers: false
+  aliases:
+  - Castro Podcast Player
+  - 卡斯特播客
+  plans:
+  - label: Monthly
+    price: 3.99
+    unit: month
+    display_name: Castro Plus Monthly
+  - label: Annual
+    price: 18.99
+    unit: year
+    display_name: Castro Plus Annual

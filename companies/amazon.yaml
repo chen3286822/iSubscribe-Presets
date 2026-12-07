@@ -20,3 +20,131 @@ presets:
   - amazon
   - prime
   - 亚马逊
+- key: aws_lightsail
+  name: AWS Lightsail
+  company: amazon
+  category: cloud
+  icon: cloud
+  color: '#FF9900'
+  url: https://aws.amazon.com/lightsail/
+  currency: USD
+  unit: month
+  count: 1
+  price: 3.5
+  supports_stacked_tiers: false
+  aliases:
+  - Lightsail
+  - AWS Lightsail
+  plans:
+  - label: 1 GB RAM / 2 vCPU
+    price: 3.5
+    unit: month
+    display_name: AWS Lightsail 1 GB Plan
+  - label: 2 GB RAM / 2 vCPU
+    price: 5.0
+    unit: month
+    display_name: AWS Lightsail 2 GB Plan
+  - label: 4 GB RAM / 2 vCPU
+    price: 10.0
+    unit: month
+    display_name: AWS Lightsail 4 GB Plan
+  - label: 8 GB RAM / 2 vCPU
+    price: 20.0
+    unit: month
+    display_name: AWS Lightsail 8 GB Plan
+- key: amazon_prime_video
+  name: Amazon Prime Video
+  company: amazon
+  category: entertainment
+  icon: film
+  color: '#00A8E1'
+  url: https://www.amazon.com/primevideo
+  currency: USD
+  unit: month
+  count: 1
+  price: 8.99
+  supports_stacked_tiers: false
+  aliases:
+  - Prime Video
+  - Amazon Prime Video
+  plans:
+  - label: Monthly
+    price: 8.99
+    unit: month
+    display_name: Amazon Prime Video Monthly
+- key: amazon_music_unlimited
+  name: Amazon Music Unlimited
+  company: amazon
+  category: music-reading
+  icon: music
+  color: '#FF9900'
+  url: https://www.amazon.com/music/unlimited
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.99
+  supports_stacked_tiers: false
+  aliases:
+  - amazon music
+  plans:
+  - label: Individual
+    price: 10.99
+    unit: month
+    display_name: Amazon Music Unlimited Individual
+  - label: Family
+    price: 16.99
+    unit: month
+    display_name: Amazon Music Unlimited Family
+- key: audible
+  name: Audible Premium Plus
+  company: amazon
+  category: music-reading
+  icon: book
+  color: '#F8991C'
+  url: https://www.audible.com/ep/memberbenefits
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.95
+  supports_stacked_tiers: false
+  aliases:
+  - Audible
+  - Audible Plus
+  - Audible Premium
+  plans:
+  - label: Standard Monthly
+    price: 8.99
+    unit: month
+    display_name: Audible Standard Monthly
+  - label: Premium Monthly
+    price: 14.95
+    unit: month
+    display_name: Audible Premium Plus Monthly
+  - label: 12 Audiobooks Annual
+    price: 149.5
+    unit: year
+    display_name: Audible Premium Plus 12 Audiobooks Annual
+  - label: 24 Audiobooks Annual
+    price: 229.5
+    unit: year
+    display_name: Audible Premium Plus 24 Audiobooks Annual
+- key: kindle_unlimited
+  name: Kindle Unlimited
+  company: amazon
+  category: music-reading
+  icon: book
+  color: '#FF9900'
+  url: https://www.amazon.com/kindle-unlimited
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - KU
+  - Kindle Unlimited
+  plans:
+  - label: Monthly
+    price: 11.99
+    unit: month
+    display_name: Kindle Unlimited Monthly

@@ -1,0 +1,34 @@
+companies:
+  tinder:
+    zh: Tinder
+    en: Tinder
+    zh_sort: tinder
+    en_sort: tinder
+presets:
+- key: tinder_gold
+  name: Tinder Gold
+  company: tinder
+  category: social
+  icon: social
+  color: '#FE3C72'
+  url: https://tinder.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Tinder Gold
+  plans:
+  - label: 1 Month
+    price: 29.99
+    unit: month
+    display_name: Tinder Gold 1 Month
+  - label: 6 Months
+    price: 12.5
+    unit: month
+    display_name: Tinder Gold 6 Months
+  - label: 12 Months
+    price: 8.33
+    unit: month
+    display_name: Tinder Gold 12 Months

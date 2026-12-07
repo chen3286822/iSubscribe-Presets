@@ -1,0 +1,27 @@
+companies:
+  huggingface:
+    zh: Hugging Face
+    en: Hugging Face
+    zh_sort: hugging face
+    en_sort: hugging face
+presets:
+- key: huggingface_pro
+  name: Hugging Face PRO
+  company: huggingface
+  category: ai
+  icon: brain
+  color: '#FFD21E'
+  url: https://huggingface.co/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Hugging Face PRO
+  - HF Pro
+  plans:
+  - label: PRO
+    price: 9.0
+    unit: month
+    display_name: Hugging Face PRO

@@ -1,0 +1,27 @@
+companies:
+  freepik_premium:
+    zh: Freepik Premium
+    en: Freepik Premium
+    zh_sort: freepik_premium
+    en_sort: freepik_premium
+presets:
+- key: freepik_premium
+  name: Freepik Premium
+  company: freepik_premium
+  category: shopping
+  icon: bag
+  color: '#1273DE'
+  url: https://www.freepik.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.5
+  supports_stacked_tiers: false
+  aliases:
+  - Freepik
+  - Freepik Premium
+  plans:
+  - label: Annual Plan
+    price: 14.5
+    unit: year
+    display_name: Freepik Premium Annual Plan

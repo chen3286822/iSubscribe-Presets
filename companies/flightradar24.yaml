@@ -1,0 +1,35 @@
+companies:
+  flightradar24:
+    zh: Flightradar24
+    en: Flightradar24
+    zh_sort: flightradar24
+    en_sort: flightradar24
+presets:
+- key: flightradar24_gold
+  name: Flightradar24 Gold
+  company: flightradar24
+  category: tools
+  icon: globe
+  color: '#F37021'
+  url: https://www.flightradar24.com/premium
+  currency: USD
+  unit: year
+  count: 1
+  price: 34.99
+  supports_stacked_tiers: false
+  aliases:
+  - Flightradar24 Gold
+  - FR24 Gold
+  plans:
+  - label: Silver 年卡
+    price: 14.99
+    unit: year
+    display_name: Flightradar24 Silver 年卡
+  - label: Gold 年卡
+    price: 34.99
+    unit: year
+    display_name: Flightradar24 Gold 年卡
+  - label: Business 年卡
+    price: 499.99
+    unit: year
+    display_name: Flightradar24 Business 年卡

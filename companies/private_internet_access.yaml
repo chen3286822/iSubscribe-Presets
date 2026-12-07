@@ -1,0 +1,30 @@
+companies:
+  private_internet_access:
+    zh: Private Internet Access
+    en: Private Internet Access
+    zh_sort: private internet access
+    en_sort: private internet access
+presets:
+- key: private_internet_access
+  name: Private Internet Access VPN
+  company: private_internet_access
+  category: security
+  icon: lock
+  color: '#00735C'
+  url: https://www.privateinternetaccess.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 2.19
+  supports_stacked_tiers: false
+  aliases:
+  - PIA VPN
+  plans:
+  - label: Monthly
+    price: 11.95
+    unit: month
+    display_name: PIA VPN Monthly Plan
+  - label: 3-Year
+    price: 79.15
+    unit: year
+    display_name: PIA VPN 3-Year Plan

@@ -1,0 +1,31 @@
+companies:
+  bear:
+    zh: Bear
+    en: Bear
+    zh_sort: bear
+    en_sort: bear
+presets:
+- key: bear_notes
+  name: Bear Pro
+  company: bear
+  category: tools
+  icon: doc
+  color: '#E11D48'
+  url: https://bear.app
+  currency: USD
+  unit: year
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Bear Notes
+  - 熊掌记
+  plans:
+  - label: 月付
+    price: 2.99
+    unit: month
+    display_name: Bear Pro 月付
+  - label: 年付
+    price: 29.99
+    unit: year
+    display_name: Bear Pro 年付

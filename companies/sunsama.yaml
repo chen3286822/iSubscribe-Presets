@@ -1,0 +1,30 @@
+companies:
+  sunsama:
+    zh: Sunsama
+    en: Sunsama
+    zh_sort: sunsama
+    en_sort: sunsama
+presets:
+- key: sunsama
+  name: Sunsama
+  company: sunsama
+  category: tools
+  icon: doc
+  color: '#1E293B'
+  url: https://www.sunsama.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 17.0
+  supports_stacked_tiers: false
+  aliases:
+  - Sunsama Pro
+  plans:
+  - label: Billed Yearly
+    price: 204.0
+    unit: year
+    display_name: Sunsama Pro Annual Plan
+  - label: Billed Monthly
+    price: 22.0
+    unit: month
+    display_name: Sunsama Pro Monthly Plan

@@ -1,0 +1,34 @@
+companies:
+  roblox:
+    zh: Roblox
+    en: Roblox
+    zh_sort: roblox
+    en_sort: roblox
+presets:
+- key: roblox_premium
+  name: Roblox Premium
+  company: roblox
+  category: gaming
+  icon: game
+  color: '#E52521'
+  url: https://www.roblox.com/premium
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.99
+  supports_stacked_tiers: false
+  aliases:
+  - Roblox Sub
+  plans:
+  - label: Premium 450
+    price: 4.99
+    unit: month
+    display_name: Roblox Premium 450
+  - label: Premium 1000
+    price: 9.99
+    unit: month
+    display_name: Roblox Premium 1000
+  - label: Premium 2200
+    price: 19.99
+    unit: month
+    display_name: Roblox Premium 2200

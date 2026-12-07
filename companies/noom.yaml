@@ -1,0 +1,31 @@
+companies:
+  noom:
+    zh: Noom
+    en: Noom
+    zh_sort: noom
+    en_sort: noom
+presets:
+- key: noom
+  name: Noom
+  company: noom
+  category: fitness
+  icon: fitness
+  color: '#D43B38'
+  url: https://www.noom.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 70.0
+  supports_stacked_tiers: false
+  aliases:
+  - Noom Weight
+  - Noom Mood
+  plans:
+  - label: Monthly
+    price: 70.0
+    unit: month
+    display_name: Noom Monthly
+  - label: Annual
+    price: 209.0
+    unit: year
+    display_name: Noom Annual

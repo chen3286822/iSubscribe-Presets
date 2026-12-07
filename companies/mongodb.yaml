@@ -1,0 +1,27 @@
+companies:
+  mongodb:
+    zh: MongoDB
+    en: MongoDB
+    zh_sort: mongodb
+    en_sort: mongodb
+presets:
+- key: mongodb_atlas
+  name: MongoDB Atlas
+  company: mongodb
+  category: cloud
+  icon: server
+  color: '#00ED64'
+  url: https://www.mongodb.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - mongodb
+  - atlas
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: MongoDB Atlas Free

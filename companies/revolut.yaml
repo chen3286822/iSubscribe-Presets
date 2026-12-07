@@ -1,0 +1,30 @@
+companies:
+  revolut:
+    zh: Revolut
+    en: Revolut
+    zh_sort: revolut
+    en_sort: revolut
+presets:
+- key: revolut_metal
+  name: Revolut Metal
+  company: revolut
+  category: shopping
+  icon: credit_card
+  color: '#191919'
+  url: https://www.revolut.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 16.99
+  supports_stacked_tiers: false
+  aliases:
+  - Revolut Metal
+  plans:
+  - label: Monthly
+    price: 16.99
+    unit: month
+    display_name: Revolut Metal Monthly
+  - label: Annual
+    price: 150.0
+    unit: year
+    display_name: Revolut Metal Annual

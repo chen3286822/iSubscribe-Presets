@@ -1,0 +1,26 @@
+companies:
+  openrouter:
+    zh: OpenRouter
+    en: OpenRouter
+    zh_sort: openrouter
+    en_sort: openrouter
+presets:
+- key: openrouter
+  name: OpenRouter
+  company: openrouter
+  category: ai
+  icon: sparkles
+  color: '#6366F1'
+  url: https://openrouter.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - OpenRouter
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: OpenRouter Free

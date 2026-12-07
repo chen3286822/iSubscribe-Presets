@@ -1,0 +1,26 @@
+companies:
+  clear:
+    zh: Clear
+    en: Clear
+    zh_sort: clear
+    en_sort: clear
+presets:
+- key: clear_plus
+  name: Clear Plus
+  company: clear
+  category: tools
+  icon: lock
+  color: '#000000'
+  url: https://www.clearme.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 189.0
+  supports_stacked_tiers: false
+  aliases:
+  - Clear Plus
+  plans:
+  - label: Annual Membership
+    price: 189.0
+    unit: year
+    display_name: Clear Plus Annual Membership

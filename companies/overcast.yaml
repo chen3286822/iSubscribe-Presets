@@ -1,0 +1,26 @@
+companies:
+  overcast:
+    zh: Overcast
+    en: Overcast
+    zh_sort: overcast
+    en_sort: overcast
+presets:
+- key: overcast_premium
+  name: Overcast Premium
+  company: overcast
+  category: entertainment
+  icon: play
+  color: '#FC7E0F'
+  url: https://overcast.fm/
+  currency: USD
+  unit: year
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - Overcast
+  plans:
+  - label: Annual
+    price: 9.99
+    unit: year
+    display_name: Overcast Premium Annual

@@ -1,0 +1,30 @@
+companies:
+  coda:
+    zh: Coda
+    en: Coda
+    zh_sort: coda
+    en_sort: coda
+presets:
+- key: coda
+  name: Coda
+  company: coda
+  category: tools
+  icon: doc
+  color: '#F75A38'
+  url: https://coda.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - Coda Docs
+  plans:
+  - label: Pro
+    price: 10.0
+    unit: month
+    display_name: Coda Pro
+  - label: Team
+    price: 30.0
+    unit: month
+    display_name: Coda Team

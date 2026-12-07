@@ -1,0 +1,28 @@
+companies:
+  500px:
+    zh: 500px
+    en: 500px
+    zh_sort: 500px
+    en_sort: 500px
+presets:
+- key: 500px_awesome
+  name: 500px Awesome
+  company: 500px
+  category: entertainment
+  icon: palette
+  color: '#0099FF'
+  url: https://500px.com/upgrade
+  currency: USD
+  unit: year
+  count: 1
+  price: 64.99
+  supports_stacked_tiers: false
+  aliases:
+  - 500px
+  - 500px Pro
+  - 500px Awesome
+  plans:
+  - label: Annual
+    price: 64.99
+    unit: year
+    display_name: 500px Awesome Annual

@@ -1,0 +1,26 @@
+companies:
+  copy_ai:
+    zh: Copy.ai
+    en: Copy.ai
+    zh_sort: copyai
+    en_sort: copyai
+presets:
+- key: copy_ai
+  name: Copy.ai
+  company: copy_ai
+  category: ai
+  icon: sparkles
+  color: '#2563EB'
+  url: https://www.copy.ai/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - CopyAI
+  plans:
+  - label: Pro
+    price: 49.0
+    unit: month
+    display_name: Copy.ai Pro 订阅

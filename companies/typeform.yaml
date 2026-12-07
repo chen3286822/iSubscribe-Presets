@@ -1,0 +1,31 @@
+companies:
+  typeform:
+    zh: Typeform
+    en: Typeform
+    zh_sort: typeform
+    en_sort: typeform
+presets:
+- key: typeform
+  name: Typeform
+  company: typeform
+  category: tools
+  icon: doc
+  color: '#262627'
+  url: https://www.typeform.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 28.0
+  supports_stacked_tiers: false
+  aliases:
+  - Typeform Pro
+  - Typeform Basic
+  plans:
+  - label: Basic
+    price: 28.0
+    unit: month
+    display_name: Typeform Basic
+  - label: Talent
+    price: 119.0
+    unit: month
+    display_name: Typeform Talent

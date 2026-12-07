@@ -1,0 +1,34 @@
+companies:
+  ghost:
+    zh: Ghost
+    en: Ghost
+    zh_sort: ghost
+    en_sort: ghost
+presets:
+- key: ghost_pro
+  name: Ghost(Pro)
+  company: ghost
+  category: tools
+  icon: doc
+  color: '#007AFF'
+  url: https://ghost.org/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - ghost
+  plans:
+  - label: Starter Yearly
+    price: 18.0
+    unit: year
+    display_name: Ghost Starter Yearly
+  - label: Publisher Yearly
+    price: 29.0
+    unit: year
+    display_name: Ghost Publisher Yearly
+  - label: Business Yearly
+    price: 199.0
+    unit: year
+    display_name: Ghost Business Yearly

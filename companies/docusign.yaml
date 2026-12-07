@@ -1,0 +1,35 @@
+companies:
+  docusign:
+    zh: DocuSign
+    en: DocuSign
+    zh_sort: docusign
+    en_sort: docusign
+presets:
+- key: docusign
+  name: DocuSign
+  company: docusign
+  category: tools
+  icon: doc
+  color: '#0055D4'
+  url: https://www.docusign.com/products-and-pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.0
+  supports_stacked_tiers: false
+  aliases:
+  - docusign
+  - 电子签名
+  plans:
+  - label: Personal
+    price: 11.0
+    unit: month
+    display_name: DocuSign Personal
+  - label: Standard
+    price: 30.0
+    unit: month
+    display_name: DocuSign Standard
+  - label: Business Pro
+    price: 45.0
+    unit: month
+    display_name: DocuSign Business Pro

@@ -1,0 +1,34 @@
+companies:
+  restream:
+    zh: Restream
+    en: Restream
+    zh_sort: restream
+    en_sort: restream
+presets:
+- key: restream
+  name: Restream
+  company: restream
+  category: tools
+  icon: globe
+  color: '#5333ED'
+  url: https://restream.io/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - Restream.io
+  plans:
+  - label: Standard
+    price: 19.0
+    unit: month
+    display_name: Restream Standard
+  - label: Professional
+    price: 49.0
+    unit: month
+    display_name: Restream Professional
+  - label: Business
+    price: 239.0
+    unit: month
+    display_name: Restream Business

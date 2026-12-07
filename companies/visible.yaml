@@ -1,0 +1,30 @@
+companies:
+  visible:
+    zh: Visible
+    en: Visible Wireless
+    zh_sort: visible
+    en_sort: visible wireless
+presets:
+- key: visible_wireless
+  name: Visible Wireless
+  company: visible
+  category: telecom
+  icon: phone
+  color: '#121212'
+  url: https://www.visible.com/
+  currency: USD
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Visible
+  plans:
+  - label: Visible Plan
+    price: 25.0
+    unit: month
+    display_name: Visible Wireless Base Plan
+  - label: Visible+ Plan
+    price: 45.0
+    unit: month
+    display_name: Visible+ Plan

@@ -1,0 +1,31 @@
+companies:
+  omnigroup:
+    zh: Omni Group
+    en: The Omni Group
+    zh_sort: omnigroup
+    en_sort: the_omni_group
+presets:
+- key: omnifocus_subscription
+  name: OmniFocus Subscription
+  company: omnigroup
+  category: tools
+  icon: doc
+  color: '#5856D6'
+  url: https://www.omnigroup.com/omnifocus
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.99
+  supports_stacked_tiers: false
+  aliases:
+  - OmniFocus 订阅
+  - OmniFocus Pro Sub
+  plans:
+  - label: 月订阅
+    price: 9.99
+    unit: month
+    display_name: OmniFocus 订阅 月卡
+  - label: 年订阅
+    price: 99.99
+    unit: year
+    display_name: OmniFocus 订阅 年卡

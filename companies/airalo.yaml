@@ -1,0 +1,26 @@
+companies:
+  airalo:
+    zh: Airalo
+    en: Airalo
+    zh_sort: airalo
+    en_sort: airalo
+presets:
+- key: airalo
+  name: Airalo eSIM
+  company: airalo
+  category: telecom
+  icon: wifi
+  color: '#00C389'
+  url: https://www.airalo.com/
+  currency: USD
+  unit: once
+  count: 1
+  price: 5.0
+  supports_stacked_tiers: false
+  aliases:
+  - Airalo
+  plans:
+  - label: Local eSIM
+    price: 5.0
+    unit: once
+    display_name: Airalo Local eSIM Package

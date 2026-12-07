@@ -1,0 +1,26 @@
+companies:
+  sublime_hq:
+    zh: Sublime HQ
+    en: Sublime HQ
+    zh_sort: sublime_hq
+    en_sort: sublime_hq
+presets:
+- key: sublime_text
+  name: Sublime Text
+  company: sublime_hq
+  category: tools
+  icon: code
+  color: '#FF9800'
+  url: https://www.sublimetext.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - sublime
+  plans:
+  - label: License
+    price: 99.0
+    unit: year
+    display_name: Sublime Text License

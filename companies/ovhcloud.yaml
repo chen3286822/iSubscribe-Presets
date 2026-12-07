@@ -1,0 +1,31 @@
+companies:
+  ovhcloud:
+    zh: OVHcloud
+    en: OVHcloud
+    zh_sort: ovhcloud
+    en_sort: ovhcloud
+presets:
+- key: ovhcloud
+  name: OVHcloud
+  company: ovhcloud
+  category: cloud
+  icon: server
+  color: '#123F6D'
+  url: https://www.ovhcloud.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.5
+  supports_stacked_tiers: false
+  aliases:
+  - OVH
+  - OVHcloud VPS
+  plans:
+  - label: VPS Value
+    price: 4.5
+    unit: month
+    display_name: OVHcloud VPS Value Plan
+  - label: VPS Essential
+    price: 7.0
+    unit: month
+    display_name: OVHcloud VPS Essential Plan

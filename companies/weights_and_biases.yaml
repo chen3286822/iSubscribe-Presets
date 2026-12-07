@@ -1,0 +1,27 @@
+companies:
+  weights_and_biases:
+    zh: Weights & Biases
+    en: Weights & Biases
+    zh_sort: weights and biases
+    en_sort: weights and biases
+presets:
+- key: weights_and_biases
+  name: Weights & Biases
+  company: weights_and_biases
+  category: ai
+  icon: credit_card
+  color: '#FFBE00'
+  url: https://wandb.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 50.0
+  supports_stacked_tiers: false
+  aliases:
+  - WandB
+  - Weights & Biases
+  plans:
+  - label: Team
+    price: 50.0
+    unit: month
+    display_name: Weights & Biases Team

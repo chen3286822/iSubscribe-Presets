@@ -1,0 +1,30 @@
+companies:
+  ulysses:
+    zh: Ulysses
+    en: Ulysses
+    zh_sort: ulysses
+    en_sort: ulysses
+presets:
+- key: ulysses
+  name: Ulysses
+  company: ulysses
+  category: tools
+  icon: doc
+  color: '#0F172A'
+  url: https://ulysses.app
+  currency: USD
+  unit: year
+  count: 1
+  price: 39.99
+  supports_stacked_tiers: false
+  aliases:
+  - Ulysses App
+  plans:
+  - label: 月付
+    price: 5.99
+    unit: month
+    display_name: Ulysses 月付
+  - label: 年付
+    price: 39.99
+    unit: year
+    display_name: Ulysses 年付

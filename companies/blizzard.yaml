@@ -1,0 +1,37 @@
+companies:
+  blizzard:
+    zh: 暴雪娱乐
+    en: Blizzard Entertainment
+    zh_sort: baoxue
+    en_sort: blizzard entertainment
+presets:
+- key: world_of_warcraft
+  name: World of Warcraft
+  company: blizzard
+  category: gaming
+  icon: game
+  color: '#0078D7'
+  url: https://worldofwarcraft.blizzard.com
+  currency: USD
+  unit: month
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - wow
+  - 魔兽世界
+  plans:
+  - label: 1 Month
+    price: 14.99
+    unit: month
+    display_name: World of Warcraft 1 Month Subscription
+  - label: 3 Months
+    price: 41.97
+    unit: month
+    count: 3
+    display_name: World of Warcraft 3 Months Subscription
+  - label: 6 Months
+    price: 77.94
+    unit: month
+    count: 6
+    display_name: World of Warcraft 6 Months Subscription

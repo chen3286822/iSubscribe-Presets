@@ -1,0 +1,30 @@
+companies:
+  mailgun:
+    zh: Mailgun
+    en: Mailgun
+    zh_sort: mailgun
+    en_sort: mailgun
+presets:
+- key: mailgun
+  name: Mailgun
+  company: mailgun
+  category: tools
+  icon: code
+  color: '#FF4F00'
+  url: https://www.mailgun.com/pricing/
+  currency: USD
+  unit: month
+  count: 1
+  price: 0.0
+  supports_stacked_tiers: false
+  aliases:
+  - Mailgun Send
+  plans:
+  - label: Free
+    price: 0.0
+    unit: month
+    display_name: Mailgun Free
+  - label: Basic
+    price: 15.0
+    unit: month
+    display_name: Mailgun Basic

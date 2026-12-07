@@ -1,0 +1,35 @@
+companies:
+  hover:
+    zh: Hover
+    en: Hover
+    zh_sort: hover
+    en_sort: hover
+presets:
+- key: hover
+  name: Hover Domains
+  company: hover
+  category: cloud
+  icon: globe
+  color: '#305572'
+  url: https://www.hover.com/pricing
+  currency: USD
+  unit: year
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - hover
+  - hover domains
+  plans:
+  - label: .com Domain
+    price: 19.99
+    unit: year
+    display_name: Hover .com Domain Registration
+  - label: .net Domain
+    price: 19.99
+    unit: year
+    display_name: Hover .net Domain Registration
+  - label: .org Domain
+    price: 19.99
+    unit: year
+    display_name: Hover .org Domain Registration

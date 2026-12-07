@@ -1,0 +1,26 @@
+companies:
+  twitch:
+    zh: Twitch
+    en: Twitch
+    zh_sort: twitch
+    en_sort: twitch
+presets:
+- key: twitch_turbo
+  name: Twitch Turbo
+  company: twitch
+  category: entertainment
+  icon: game
+  color: '#9146FF'
+  url: https://www.twitch.tv/turbo
+  currency: USD
+  unit: month
+  count: 1
+  price: 11.99
+  supports_stacked_tiers: false
+  aliases:
+  - twitch turbo
+  plans:
+  - label: Monthly
+    price: 11.99
+    unit: month
+    display_name: Twitch Turbo Monthly

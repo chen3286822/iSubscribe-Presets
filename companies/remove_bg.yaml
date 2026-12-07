@@ -1,0 +1,26 @@
+companies:
+  remove_bg:
+    zh: Remove.bg
+    en: Remove.bg
+    zh_sort: removebg
+    en_sort: remove_bg
+presets:
+- key: remove_bg
+  name: Remove.bg
+  company: remove_bg
+  category: ai
+  icon: sparkles
+  color: '#FF6F61'
+  url: https://www.remove.bg/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 9.0
+  supports_stacked_tiers: false
+  aliases:
+  - Remove.bg
+  plans:
+  - label: Monthly
+    price: 9.0
+    unit: month
+    display_name: Remove.bg Monthly

@@ -764,3 +764,2178 @@ sources:
   app_store_id: '1013727678'
   country: cn
   region_note: CN CNY standard plans
+- key: grok
+  pricing_url: https://x.ai
+  app_store_id: '6670324846'
+  country: us
+  region_note: US USD standard plans
+- key: poe
+  pricing_url: https://poe.com
+  app_store_id: '1640745955'
+  country: us
+  region_note: US USD standard plans
+- key: character_ai
+  pricing_url: https://character.ai
+  app_store_id: '1671705818'
+  country: us
+  region_note: US USD standard plans
+- key: runway
+  pricing_url: https://runwayml.com
+  app_store_id: '1665024375'
+  country: us
+  region_note: US USD standard plans
+- key: elevenlabs
+  pricing_url: https://elevenlabs.io
+  app_store_id: '6743162587'
+  country: us
+  region_note: US USD standard plans
+- key: suno
+  pricing_url: https://suno.com/pricing
+  app_store_id: '6480136315'
+  country: us
+  region_note: US USD standard plans
+- key: udio
+  pricing_url: https://www.udio.com/pricing
+  app_store_id: '6511211165'
+  country: us
+  region_note: US USD standard plans
+- key: luma_dream_machine
+  pricing_url: https://lumalabs.ai
+  app_store_id: '6478852867'
+  country: us
+  region_note: US USD standard plans
+- key: heygen
+  pricing_url: https://www.heygen.com/pricing
+  region_note: US USD standard plans
+- key: synthesia
+  pricing_url: https://www.synthesia.io/pricing
+  app_store_id: '6802666244'
+  country: us
+  region_note: US USD standard plans
+- key: descript
+  pricing_url: https://www.descript.com/pricing
+  app_store_id: '6829472454'
+  country: us
+  region_note: US USD standard plans
+- key: jasper
+  pricing_url: https://www.jasper.ai/pricing
+  app_store_id: '1671683184'
+  country: us
+  region_note: US USD standard plans
+- key: copy_ai
+  pricing_url: https://www.copy.ai/pricing
+  app_store_id: '6450441881'
+  country: us
+  region_note: US USD standard plans
+- key: grammarly
+  pricing_url: https://www.grammarly.com/plans
+  app_store_id: '1158877342'
+  country: us
+  region_note: US USD standard plans
+- key: quillbot
+  pricing_url: https://quillbot.com/premium
+  app_store_id: '6463116243'
+  country: us
+  region_note: US USD standard plans
+- key: deepl_pro
+  pricing_url: https://www.deepl.com/pro
+  app_store_id: '1552407475'
+  country: us
+  region_note: US EUR standard plans
+- key: otter_ai
+  pricing_url: https://otter.ai/pricing
+  app_store_id: '1276437113'
+  country: us
+  region_note: US USD standard plans
+- key: fireflies_ai
+  pricing_url: https://fireflies.ai/pricing
+  app_store_id: '6463164203'
+  country: us
+  region_note: US USD standard plans
+- key: granola_ai
+  pricing_url: https://www.granola.so
+  app_store_id: '6739429409'
+  country: us
+  region_note: US USD standard plans
+- key: gamma
+  pricing_url: https://gamma.app/pricing
+  app_store_id: '6768404578'
+  country: us
+  region_note: US USD standard plans
+- key: beautiful_ai
+  pricing_url: https://www.beautiful.ai/pricing
+  app_store_id: '6745099602'
+  country: us
+  region_note: US USD standard plans
+- key: leonardo_ai
+  pricing_url: https://leonardo.ai/pricing
+  app_store_id: '1662773014'
+  country: us
+  region_note: US USD standard plans
+- key: ideogram
+  pricing_url: https://ideogram.ai/pricing
+  app_store_id: '6476790495'
+  country: us
+  region_note: US USD standard plans
+- key: magnific_ai
+  pricing_url: https://magnific.ai/
+  app_store_id: '1664092086'
+  country: us
+  region_note: US USD standard plans
+- key: photoroom_pro
+  pricing_url: https://www.photoroom.com
+  app_store_id: '1455009060'
+  country: us
+  region_note: US USD standard plans
+- key: remove_bg
+  pricing_url: https://www.remove.bg/pricing
+  app_store_id: '6748509597'
+  country: us
+  region_note: US USD standard plans
+- key: topaz_labs
+  pricing_url: https://www.topazlabs.com
+  app_store_id: '6503354018'
+  country: us
+  region_note: US USD standard plans
+- key: windsurf_pro
+  pricing_url: https://windsurf.com/pricing
+  app_store_id: '408487735'
+  country: us
+  region_note: US USD standard plans
+- key: tabnine_pro
+  pricing_url: https://www.tabnine.com/pricing
+  region_note: US USD standard plans
+- key: replit
+  pricing_url: https://replit.com/pricing
+  region_note: US USD standard plans
+- key: v0
+  pricing_url: https://v0.dev/pricing
+  app_store_id: '6745097949'
+  country: us
+  region_note: US USD standard plans
+- key: lovable
+  pricing_url: https://lovable.dev/pricing
+  app_store_id: '6757471107'
+  country: us
+  region_note: US USD standard plans
+- key: openrouter
+  pricing_url: https://openrouter.ai
+  app_store_id: '6776368852'
+  country: us
+  region_note: US USD standard plans
+- key: huggingface_pro
+  pricing_url: https://huggingface.co/pricing
+  region_note: US USD standard plans
+- key: google_colab_pro
+  pricing_url: https://colab.research.google.com/signup
+  app_store_id: '284815942'
+  country: us
+  region_note: US USD standard plans
+- key: weights_and_biases
+  pricing_url: https://wandb.ai
+  app_store_id: '6755162576'
+  country: us
+  region_note: US USD standard plans
+- key: superhuman
+  pricing_url: https://superhuman.com
+  app_store_id: '1120837655'
+  country: us
+  region_note: US USD standard plans
+- key: pika
+  pricing_url: https://pika.art
+  app_store_id: '6680155400'
+  country: us
+  region_note: US USD standard plans
+- key: krea_ai
+  pricing_url: https://www.krea.ai
+  app_store_id: '6742134132'
+  country: us
+  region_note: US USD standard plans
+- key: civitai_membership
+  pricing_url: https://civitai.com
+  region_note: US USD standard plans
+- key: replicate
+  pricing_url: https://replicate.com
+  app_store_id: '1468495939'
+  country: us
+  region_note: US USD standard plans
+- key: together_ai
+  pricing_url: https://www.together.ai
+  app_store_id: '6753950292'
+  country: us
+  region_note: US USD standard plans
+- key: groqcloud
+  pricing_url: https://console.groq.com
+  region_note: US USD standard plans
+- key: mistral_ai
+  pricing_url: https://mistral.ai
+  region_note: US USD standard plans
+- key: google_workspace
+  pricing_url: https://workspace.google.com/pricing
+  app_store_id: '779592978'
+  country: us
+  region_note: US USD standard plans
+- key: obsidian_sync
+  pricing_url: https://obsidian.md/pricing
+  app_store_id: '1557175442'
+  country: us
+  region_note: US USD standard plans
+- key: obsidian_publish
+  pricing_url: https://obsidian.md/pricing
+  app_store_id: '1557175442'
+  country: us
+  region_note: US USD standard plans
+- key: roam_research
+  pricing_url: https://roamresearch.com
+  app_store_id: '1609277273'
+  country: us
+  region_note: US USD standard plans
+- key: craft_docs
+  pricing_url: https://www.craft.do/pricing
+  app_store_id: '1487937127'
+  country: us
+  region_note: US CNY standard plans
+- key: bear_notes
+  pricing_url: https://bear.app
+  app_store_id: '1016366447'
+  country: us
+  region_note: US USD standard plans
+- key: ulysses
+  pricing_url: https://ulysses.app
+  app_store_id: '1225570693'
+  country: us
+  region_note: US USD standard plans
+- key: ia_writer
+  pricing_url: https://ia.net/writer
+  app_store_id: '775737172'
+  country: us
+  region_note: US USD standard plans
+- key: day_one_journal
+  pricing_url: https://dayoneapp.com/
+  app_store_id: '1044867788'
+  country: us
+  region_note: US USD standard plans
+- key: readwise
+  pricing_url: https://readwise.io/pricing
+  app_store_id: '6502848368'
+  country: us
+  region_note: US USD standard plans
+- key: pocket_premium
+  pricing_url: https://getpocket.com/premium
+  app_store_id: '6761221765'
+  country: us
+  region_note: US USD standard plans
+- key: instapaper_premium
+  pricing_url: https://www.instapaper.com/premium
+  region_note: US USD standard plans
+- key: matter_reader
+  pricing_url: https://getmatter.com/
+  app_store_id: '1501592184'
+  country: us
+  region_note: US USD standard plans
+- key: raindrop_io_pro
+  pricing_url: https://raindrop.io/pro
+  app_store_id: '6450370964'
+  country: us
+  region_note: US USD standard plans
+- key: todoist_pro
+  pricing_url: https://todoist.com/pricing
+  app_store_id: '572688855'
+  country: us
+  region_note: US USD standard plans
+- key: ticktick_premium
+  pricing_url: https://ticktick.com/upgrade
+  app_store_id: '626144601'
+  country: us
+  region_note: US CNY standard plans
+- key: things_cloud
+  pricing_url: https://culturedcode.com/things/
+  app_store_id: '6499209395'
+  country: us
+  region_note: US USD standard plans
+- key: omnifocus_subscription
+  pricing_url: https://www.omnigroup.com/omnifocus
+  app_store_id: '1542143627'
+  country: us
+  region_note: US USD standard plans
+- key: fantastical
+  pricing_url: https://flexibits.com/pricing
+  app_store_id: '718043190'
+  country: us
+  region_note: US USD standard plans
+- key: morgen_calendar
+  pricing_url: https://www.morgen.so/
+  app_store_id: '1604574131'
+  country: us
+  region_note: US USD standard plans
+- key: reclaim_ai
+  pricing_url: https://reclaim.ai/pricing
+  app_store_id: '6748927454'
+  country: us
+  region_note: US USD standard plans
+- key: motion
+  pricing_url: https://www.usemotion.com/pricing
+  app_store_id: '1459833443'
+  country: us
+  region_note: US USD standard plans
+- key: sunsama
+  pricing_url: https://www.sunsama.com/pricing
+  app_store_id: '1475755747'
+  country: us
+  region_note: US USD standard plans
+- key: akiflow
+  pricing_url: https://akiflow.com
+  app_store_id: '1621279084'
+  country: us
+  region_note: US USD standard plans
+- key: linear
+  pricing_url: https://linear.app/pricing
+  app_store_id: '1645587184'
+  country: us
+  region_note: US USD standard plans
+- key: asana
+  pricing_url: https://asana.com/pricing
+  app_store_id: '489969512'
+  country: us
+  region_note: US USD standard plans
+- key: monday
+  pricing_url: https://monday.com/pricing
+  app_store_id: '1290128888'
+  country: us
+  region_note: US USD standard plans
+- key: trello
+  pricing_url: https://trello.com/pricing
+  app_store_id: '461504587'
+  country: us
+  region_note: US USD standard plans
+- key: jira
+  pricing_url: https://www.atlassian.com/software/jira/pricing
+  app_store_id: '1006972087'
+  country: us
+  region_note: US USD standard plans
+- key: confluence
+  pricing_url: https://www.atlassian.com/software/confluence/pricing
+  app_store_id: '1006971684'
+  country: us
+  region_note: US USD standard plans
+- key: clickup
+  pricing_url: https://clickup.com/pricing
+  app_store_id: '1535098836'
+  country: us
+  region_note: US USD standard plans
+- key: coda
+  pricing_url: https://coda.io/pricing
+  app_store_id: '1468986962'
+  country: us
+  region_note: US USD standard plans
+- key: basecamp
+  pricing_url: https://basecamp.com/pricing
+  app_store_id: '1015603248'
+  country: us
+  region_note: US USD standard plans
+- key: miro
+  pricing_url: https://miro.com/pricing
+  app_store_id: '1180074773'
+  country: us
+  region_note: US USD standard plans
+- key: whimsical
+  pricing_url: https://whimsical.com/pricing
+  app_store_id: '6761399845'
+  country: us
+  region_note: US USD standard plans
+- key: lucidchart
+  pricing_url: https://lucid.co/pricing
+  app_store_id: '611543423'
+  country: us
+  region_note: US USD standard plans
+- key: mindnode
+  pricing_url: https://mindnode.com/
+  app_store_id: '6446116532'
+  country: us
+  region_note: US USD standard plans
+- key: slack
+  pricing_url: https://slack.com/pricing
+  app_store_id: '618783545'
+  country: us
+  region_note: US USD standard plans
+- key: zoom
+  pricing_url: https://zoom.us/pricing
+  app_store_id: '546505307'
+  country: us
+  region_note: US USD standard plans
+- key: loom
+  pricing_url: https://www.loom.com/pricing
+  app_store_id: '1474480829'
+  country: us
+  region_note: US USD standard plans
+- key: calendly
+  pricing_url: https://calendly.com/pricing
+  app_store_id: '1451094657'
+  country: us
+  region_note: US USD standard plans
+- key: docusign
+  pricing_url: https://www.docusign.com/products-and-pricing
+  app_store_id: '474990205'
+  country: us
+  region_note: US USD standard plans
+- key: pandadoc
+  pricing_url: https://www.pandadoc.com/pricing
+  app_store_id: '1210645479'
+  country: us
+  region_note: US USD standard plans
+- key: smallpdf
+  pricing_url: https://smallpdf.com/pricing
+  app_store_id: '1485259500'
+  country: us
+  region_note: US USD standard plans
+- key: pdf_expert
+  pricing_url: https://pdfexpert.com
+  app_store_id: '743974925'
+  country: us
+  region_note: US USD standard plans
+- key: goodnotes
+  pricing_url: https://www.goodnotes.com
+  app_store_id: '1444383602'
+  country: us
+  region_note: US USD standard plans
+- key: notability
+  pricing_url: https://notability.com
+  app_store_id: '360593530'
+  country: us
+  region_note: US USD standard plans
+- key: adobe_lightroom
+  pricing_url: https://www.adobe.com/products/photoshop-lightroom.html
+  app_store_id: '1457771281'
+  country: us
+  region_note: US USD standard plans
+- key: adobe_acrobat_pro
+  pricing_url: https://www.adobe.com/acrobat.html
+  app_store_id: '481082197'
+  country: us
+  region_note: US USD standard plans
+- key: adobe_express
+  pricing_url: https://www.adobe.com/express/
+  app_store_id: '1051937863'
+  country: us
+  region_note: US USD standard plans
+- key: figma
+  pricing_url: https://www.figma.com/pricing/
+  app_store_id: '1152747299'
+  country: us
+  region_note: US USD standard plans
+- key: framer
+  pricing_url: https://www.framer.com/pricing/
+  app_store_id: '1056295002'
+  country: us
+  region_note: US USD standard plans
+- key: webflow
+  pricing_url: https://webflow.com/pricing
+  app_store_id: '1528892928'
+  country: us
+  region_note: US USD standard plans
+- key: canva_pro
+  pricing_url: https://www.canva.com/pricing/
+  app_store_id: '897446215'
+  country: us
+  region_note: US USD standard plans
+- key: sketch
+  pricing_url: https://www.sketch.com/pricing/
+  app_store_id: '883738213'
+  country: us
+  region_note: US USD standard plans
+- key: spline
+  pricing_url: https://spline.design/pricing
+  app_store_id: '1486840254'
+  country: us
+  region_note: US USD standard plans
+- key: rive
+  pricing_url: https://rive.app/pricing
+  region_note: US USD standard plans
+- key: procreate_dreams
+  pricing_url: https://procreate.com/dreams
+  app_store_id: '916366645'
+  country: us
+  region_note: US USD standard plans
+- key: capture_one
+  pricing_url: https://www.captureone.com/en/pricing
+  app_store_id: '1514081672'
+  country: us
+  region_note: US USD standard plans
+- key: vsco_membership
+  pricing_url: https://vsco.co/
+  app_store_id: '588013838'
+  country: us
+  region_note: US USD standard plans
+- key: darkroom_plus
+  pricing_url: https://darkroom.co
+  app_store_id: '953286746'
+  country: us
+  region_note: US USD standard plans
+- key: halide_mark_ii
+  pricing_url: https://halide.cam
+  app_store_id: '885697368'
+  country: us
+  region_note: US USD standard plans
+- key: photomator
+  pricing_url: https://www.pixelmator.com/photomator/
+  app_store_id: '1444636541'
+  country: us
+  region_note: US USD standard plans
+- key: luminar_neo
+  pricing_url: https://skylum.com/luminar
+  app_store_id: '6476109261'
+  country: us
+  region_note: US USD standard plans
+- key: capcut_pro
+  pricing_url: https://www.capcut.com
+  app_store_id: '1500855883'
+  country: us
+  region_note: US USD standard plans
+- key: davinci_resolve_studio
+  pricing_url: https://www.blackmagicdesign.com/products/davinciresolve
+  app_store_id: '1630366866'
+  country: us
+  region_note: US USD standard plans
+- key: epidemic_sound
+  pricing_url: https://www.epidemicsound.com/pricing/
+  app_store_id: '1551131470'
+  country: us
+  region_note: US USD standard plans
+- key: artlist
+  pricing_url: https://artlist.io/pricing
+  app_store_id: '6823247217'
+  country: us
+  region_note: US USD standard plans
+- key: envato_elements
+  pricing_url: https://elements.envato.com/pricing
+  app_store_id: '6830741870'
+  country: us
+  region_note: US USD standard plans
+- key: adobe_stock
+  pricing_url: https://stock.adobe.com/plans
+  app_store_id: '1051937863'
+  country: us
+  region_note: US USD standard plans
+- key: freepik_premium
+  pricing_url: https://www.freepik.com/pricing
+  region_note: US USD standard plans
+- key: flaticon_premium
+  pricing_url: https://www.flaticon.com/pricing
+  app_store_id: '1576156406'
+  country: us
+  region_note: US USD standard plans
+- key: iconscout
+  pricing_url: https://iconscout.com/pricing
+  app_store_id: '1539905300'
+  country: us
+  region_note: US USD standard plans
+- key: lottiefiles
+  pricing_url: https://lottiefiles.com/pricing
+  app_store_id: '1231821260'
+  country: us
+  region_note: US USD standard plans
+- key: dribbble_pro
+  pricing_url: https://dribbble.com/pro
+  region_note: US USD standard plans
+- key: behance_pro
+  pricing_url: https://www.behance.net/pro
+  app_store_id: '489667151'
+  country: us
+  region_note: US USD standard plans
+- key: blender_studio
+  pricing_url: https://studio.blender.org
+  app_store_id: '6772094446'
+  country: us
+  region_note: US EUR standard plans
+- key: maxon_one
+  pricing_url: https://www.maxon.net
+  app_store_id: '1274244831'
+  country: us
+  region_note: US USD standard plans
+- key: autodesk_fusion
+  pricing_url: https://www.autodesk.com/products/fusion-360
+  app_store_id: '991074843'
+  country: us
+  region_note: US USD standard plans
+- key: cleanmymac
+  pricing_url: https://macpaw.com/cleanmymac
+  app_store_id: '1277110040'
+  country: us
+  region_note: US USD standard plans
+- key: bartender
+  pricing_url: https://www.macbartender.com/
+  app_store_id: '1384634154'
+  country: us
+  region_note: US USD standard plans
+- key: bettertouchtool
+  pricing_url: https://folivora.ai/
+  region_note: US USD standard plans
+- key: 1blocker
+  pricing_url: https://1blocker.com/
+  app_store_id: '1365531024'
+  country: us
+  region_note: US USD standard plans
+- key: alfred_powerpack
+  pricing_url: https://www.alfredapp.com/
+  region_note: US GBP standard plans
+- key: hazel
+  pricing_url: https://www.noodlesoft.com
+  app_store_id: '892726001'
+  country: us
+  region_note: US USD standard plans
+- key: keyboard_maestro
+  pricing_url: https://www.keyboardmaestro.com
+  app_store_id: '1575341925'
+  country: us
+  region_note: US USD standard plans
+- key: textexpander
+  pricing_url: https://textexpander.com/pricing
+  app_store_id: '6805960547'
+  country: us
+  region_note: US USD standard plans
+- key: popclip
+  pricing_url: https://www.popclip.app
+  app_store_id: '1573548340'
+  country: us
+  region_note: US USD standard plans
+- key: cleanshot
+  pricing_url: https://cleanshot.com/pricing
+  app_store_id: '1670670715'
+  country: us
+  region_note: US USD standard plans
+- key: screen_studio
+  pricing_url: https://www.screen.studio/pricing
+  app_store_id: '1345200849'
+  country: us
+  region_note: US USD standard plans
+- key: streamlabs_ultra
+  pricing_url: https://streamlabs.com/
+  app_store_id: '1294578643'
+  country: us
+  region_note: US USD standard plans
+- key: restream
+  pricing_url: https://restream.io/pricing
+  region_note: US USD standard plans
+- key: box
+  pricing_url: https://www.box.com/pricing
+  app_store_id: '290853822'
+  country: us
+  region_note: US USD standard plans
+- key: pcloud
+  pricing_url: https://www.pcloud.com/cloud-storage-pricing-plans.html
+  app_store_id: '692002098'
+  country: us
+  region_note: US USD standard plans
+- key: sync_teams
+  pricing_url: https://www.sync.com/pricing/
+  region_note: US USD standard plans
+- key: mega
+  pricing_url: https://mega.io/pricing
+  app_store_id: '706857885'
+  country: us
+  region_note: US EUR standard plans
+- key: proton_drive
+  pricing_url: https://proton.me/drive/pricing
+  app_store_id: '1509667851'
+  country: us
+  region_note: US EUR standard plans
+- key: tresorit
+  pricing_url: https://tresorit.com/pricing
+  app_store_id: '722163232'
+  country: us
+  region_note: US EUR standard plans
+- key: internxt
+  pricing_url: https://internxt.com/pricing
+  app_store_id: '1465869889'
+  country: us
+  region_note: US EUR standard plans
+- key: backblaze
+  pricing_url: https://www.backblaze.com/cloud-backup/pricing
+  region_note: US USD standard plans
+- key: carbonite
+  pricing_url: https://www.carbonite.com
+  app_store_id: '347953228'
+  country: us
+  region_note: US USD standard plans
+- key: idrive
+  pricing_url: https://www.idrive.com/pricing
+  region_note: US USD standard plans
+- key: acronis_cyber_protect
+  pricing_url: https://www.acronis.com
+  app_store_id: '1118448159'
+  country: us
+  region_note: US USD standard plans
+- key: arq_backup
+  pricing_url: https://arqbackup.com
+  region_note: US USD standard plans
+- key: wasabi
+  pricing_url: https://wasabi.com/pricing
+  region_note: US USD standard plans
+- key: backblaze_b2
+  pricing_url: https://www.backblaze.com/cloud-storage/pricing
+  region_note: US USD standard plans
+- key: koofr
+  pricing_url: https://koofr.eu/pricing/
+  app_store_id: '714802401'
+  country: us
+  region_note: US EUR standard plans
+- key: filen
+  pricing_url: https://filen.io/pricing
+  app_store_id: '1549224518'
+  country: us
+  region_note: US EUR standard plans
+- key: synology_c2_backup
+  pricing_url: https://c2.synology.com/
+  app_store_id: '1267275421'
+  country: us
+  region_note: US USD standard plans
+- key: github_pro
+  pricing_url: https://github.com/pricing
+  app_store_id: '1477376905'
+  country: us
+  region_note: US USD standard plans
+- key: gitlab
+  pricing_url: https://about.gitlab.com/pricing/
+  app_store_id: '6772132185'
+  country: us
+  region_note: US USD standard plans
+- key: bitbucket
+  pricing_url: https://bitbucket.org/
+  app_store_id: '1499512663'
+  country: us
+  region_note: US USD standard plans
+- key: vercel
+  pricing_url: https://vercel.com/pricing
+  app_store_id: '6740740427'
+  country: us
+  region_note: US USD standard plans
+- key: netlify
+  pricing_url: https://www.netlify.com/pricing/
+  app_store_id: '6742102359'
+  country: us
+  region_note: US USD standard plans
+- key: cloudflare_pro
+  pricing_url: https://www.cloudflare.com/plans/
+  app_store_id: '6443476492'
+  country: us
+  region_note: US USD standard plans
+- key: cloudflare_domains
+  pricing_url: https://www.cloudflare.com/products/registrar/
+  app_store_id: '6743181258'
+  country: us
+  region_note: US USD standard plans
+- key: render
+  pricing_url: https://render.com/pricing
+  app_store_id: '6463394961'
+  country: us
+  region_note: US USD standard plans
+- key: railway
+  pricing_url: https://railway.com/pricing
+  app_store_id: '6755712493'
+  country: us
+  region_note: US USD standard plans
+- key: fly_io
+  pricing_url: https://fly.io/pricing
+  app_store_id: '6827509966'
+  country: us
+  region_note: US USD standard plans
+- key: heroku
+  pricing_url: https://www.heroku.com/pricing
+  region_note: US USD standard plans
+- key: digitalocean
+  pricing_url: https://www.digitalocean.com/pricing
+  app_store_id: '6499493955'
+  country: us
+  region_note: US USD standard plans
+- key: linode
+  pricing_url: https://www.linode.com/pricing/
+  app_store_id: '6806244114'
+  country: us
+  region_note: US USD standard plans
+- key: vultr
+  pricing_url: https://www.vultr.com/pricing/
+  app_store_id: '6764737999'
+  country: us
+  region_note: US USD standard plans
+- key: hetzner_cloud
+  pricing_url: https://www.hetzner.com/cloud
+  app_store_id: '6756284112'
+  country: us
+  region_note: US EUR standard plans
+- key: aws_lightsail
+  pricing_url: https://aws.amazon.com/lightsail/
+  app_store_id: '580990573'
+  country: us
+  region_note: US USD standard plans
+- key: ovhcloud
+  pricing_url: https://www.ovhcloud.com
+  app_store_id: '6818417685'
+  country: us
+  region_note: US USD standard plans
+- key: porkbun_domains
+  pricing_url: https://porkbun.com
+  app_store_id: '6830345473'
+  country: us
+  region_note: US USD standard plans
+- key: namecheap
+  pricing_url: https://www.namecheap.com
+  app_store_id: '482604032'
+  country: us
+  region_note: US USD standard plans
+- key: godaddy
+  pricing_url: https://www.godaddy.com
+  app_store_id: '535811906'
+  country: us
+  region_note: US USD standard plans
+- key: hover
+  pricing_url: https://www.hover.com/pricing
+  app_store_id: '962144693'
+  country: us
+  region_note: US USD standard plans
+- key: supabase
+  pricing_url: https://supabase.com/pricing
+  app_store_id: '6768007081'
+  country: us
+  region_note: US USD standard plans
+- key: planetscale
+  pricing_url: https://planetscale.com/pricing
+  app_store_id: '305793334'
+  country: us
+  region_note: US USD standard plans
+- key: neon
+  pricing_url: https://neon.tech/pricing
+  app_store_id: '6762098511'
+  country: us
+  region_note: US USD standard plans
+- key: turso
+  pricing_url: https://turso.tech/pricing
+  region_note: US USD standard plans
+- key: mongodb_atlas
+  pricing_url: https://www.mongodb.com/pricing
+  app_store_id: '6759201961'
+  country: us
+  region_note: US USD standard plans
+- key: upstash
+  pricing_url: https://upstash.com/pricing
+  app_store_id: '6748245657'
+  country: us
+  region_note: US USD standard plans
+- key: sentry
+  pricing_url: https://sentry.io/pricing/
+  app_store_id: '1535628976'
+  country: us
+  region_note: US USD standard plans
+- key: datadog
+  pricing_url: https://www.datadoghq.com/pricing/
+  app_store_id: '1391380318'
+  country: us
+  region_note: US USD standard plans
+- key: posthog
+  pricing_url: https://posthog.com/pricing
+  app_store_id: '6477490339'
+  country: us
+  region_note: US USD standard plans
+- key: plausible
+  pricing_url: https://plausible.io/#pricing
+  app_store_id: '6760103214'
+  country: us
+  region_note: US USD standard plans
+- key: fathom
+  pricing_url: https://usefathom.com/pricing
+  region_note: US USD standard plans
+- key: mixpanel
+  pricing_url: https://mixpanel.com/pricing/
+  app_store_id: '6753967773'
+  country: us
+  region_note: US USD standard plans
+- key: amplitude
+  pricing_url: https://amplitude.com/pricing
+  app_store_id: '373309342'
+  country: us
+  region_note: US USD standard plans
+- key: postman
+  pricing_url: https://www.postman.com/pricing/
+  app_store_id: '6756872354'
+  country: us
+  region_note: US USD standard plans
+- key: insomnia
+  pricing_url: https://insomnia.rest/
+  app_store_id: '891379973'
+  country: us
+  region_note: US USD standard plans
+- key: jetbrains_all_products
+  pricing_url: https://www.jetbrains.com/store/
+  app_store_id: '6756368191'
+  country: us
+  region_note: US USD standard plans
+- key: jetbrains_intellij_idea
+  pricing_url: https://www.jetbrains.com/idea/
+  region_note: US USD standard plans
+- key: jetbrains_webstorm
+  pricing_url: https://www.jetbrains.com/webstorm/
+  app_store_id: '525891468'
+  country: us
+  region_note: US USD standard plans
+- key: jetbrains_pycharm
+  pricing_url: https://www.jetbrains.com/pycharm/
+  app_store_id: '6444399635'
+  country: us
+  region_note: US USD standard plans
+- key: jetbrains_rider
+  pricing_url: https://www.jetbrains.com/rider/
+  region_note: US USD standard plans
+- key: jetbrains_goland
+  pricing_url: https://www.jetbrains.com/go/
+  app_store_id: '457446957'
+  country: us
+  region_note: US USD standard plans
+- key: sublime_text
+  pricing_url: https://www.sublimetext.com/
+  app_store_id: '1606625287'
+  country: us
+  region_note: US USD standard plans
+- key: docker_pro
+  pricing_url: https://www.docker.com/pricing/
+  app_store_id: '6758198124'
+  country: us
+  region_note: US USD standard plans
+- key: orbstack_pro
+  pricing_url: https://orbstack.dev/
+  app_store_id: '1518970399'
+  country: us
+  region_note: US USD standard plans
+- key: ngrok
+  pricing_url: https://ngrok.com/pricing
+  app_store_id: '6670324846'
+  country: us
+  region_note: US USD standard plans
+- key: zerotier
+  pricing_url: https://www.zerotier.com/pricing/
+  app_store_id: '1084101492'
+  country: us
+  region_note: US USD standard plans
+- key: coderabbit
+  pricing_url: https://www.coderabbit.ai/pricing
+  region_note: US USD standard plans
+- key: snyk
+  pricing_url: https://snyk.io/plans/
+  app_store_id: '1104692136'
+  country: us
+  region_note: US USD standard plans
+- key: sonarcloud
+  pricing_url: https://sonarcloud.io/pricing
+  app_store_id: '995051011'
+  country: us
+  region_note: US USD standard plans
+- key: circleci
+  pricing_url: https://circleci.com/pricing/
+  app_store_id: '1509496092'
+  country: us
+  region_note: US USD standard plans
+- key: browserstack
+  pricing_url: https://www.browserstack.com/pricing
+  region_note: US USD standard plans
+- key: bubble
+  pricing_url: https://bubble.io/pricing
+  app_store_id: '1444990764'
+  country: us
+  region_note: US USD standard plans
+- key: flutterflow
+  pricing_url: https://flutterflow.io/pricing
+  app_store_id: '6814243827'
+  country: us
+  region_note: US USD standard plans
+- key: retool
+  pricing_url: https://retool.com/pricing
+  app_store_id: '1586183808'
+  country: us
+  region_note: US USD standard plans
+- key: zapier
+  pricing_url: https://zapier.com/pricing
+  app_store_id: '6470821480'
+  country: us
+  region_note: US USD standard plans
+- key: make
+  pricing_url: https://www.make.com/en/pricing
+  app_store_id: '1177073656'
+  country: us
+  region_note: US USD standard plans
+- key: n8n_cloud
+  pricing_url: https://n8n.io/pricing/
+  region_note: US EUR standard plans
+- key: ifttt_pro
+  pricing_url: https://ifttt.com/plans
+  app_store_id: '660944635'
+  country: us
+  region_note: US USD standard plans
+- key: fastmail
+  pricing_url: https://www.fastmail.com/pricing/
+  app_store_id: '931370077'
+  country: us
+  region_note: US USD standard plans
+- key: hey
+  pricing_url: https://www.hey.com/pricing/
+  app_store_id: '1506603805'
+  country: us
+  region_note: US USD standard plans
+- key: tuta
+  pricing_url: https://tuta.com/pricing
+  app_store_id: '922429609'
+  country: us
+  region_note: US EUR standard plans
+- key: posteo
+  pricing_url: https://posteo.de/en
+  region_note: US EUR standard plans
+- key: resend
+  pricing_url: https://resend.com/pricing
+  app_store_id: '6517358206'
+  country: us
+  region_note: US USD standard plans
+- key: postmark
+  pricing_url: https://postmarkapp.com/pricing
+  app_store_id: '470412147'
+  country: us
+  region_note: US USD standard plans
+- key: sendgrid
+  pricing_url: https://sendgrid.com/en-us/pricing
+  region_note: US USD standard plans
+- key: mailgun
+  pricing_url: https://www.mailgun.com/pricing/
+  app_store_id: '461316429'
+  country: us
+  region_note: US USD standard plans
+- key: mailchimp
+  pricing_url: https://mailchimp.com/pricing/
+  app_store_id: '366794783'
+  country: us
+  region_note: US USD standard plans
+- key: kit
+  pricing_url: https://kit.com/pricing
+  app_store_id: '6739243086'
+  country: us
+  region_note: US USD standard plans
+- key: beehiiv
+  pricing_url: https://www.beehiiv.com/pricing
+  app_store_id: '6505141597'
+  country: us
+  region_note: US USD standard plans
+- key: substack
+  pricing_url: https://substack.com
+  app_store_id: '1581650857'
+  country: us
+  region_note: US USD standard plans
+- key: ghost_pro
+  pricing_url: https://ghost.org/pricing/
+  app_store_id: '1612816141'
+  country: us
+  region_note: US USD standard plans
+- key: squarespace
+  pricing_url: https://www.squarespace.com/pricing
+  app_store_id: '1361797894'
+  country: us
+  region_note: US USD standard plans
+- key: wix
+  pricing_url: https://www.wix.com/plans
+  app_store_id: '1545924344'
+  country: us
+  region_note: US USD standard plans
+- key: shopify
+  pricing_url: https://www.shopify.com/pricing
+  app_store_id: '371294472'
+  country: us
+  region_note: US USD standard plans
+- key: wordpress_com
+  pricing_url: https://wordpress.com/pricing/
+  app_store_id: '335703880'
+  country: us
+  region_note: US USD standard plans
+- key: carrd_pro
+  pricing_url: https://carrd.co
+  region_note: US USD standard plans
+- key: hubspot_starter
+  pricing_url: https://www.hubspot.com/pricing
+  region_note: US USD standard plans
+- key: intercom
+  pricing_url: https://www.intercom.com/pricing
+  app_store_id: '739927601'
+  country: us
+  region_note: US USD standard plans
+- key: zendesk
+  pricing_url: https://www.zendesk.com/pricing/
+  app_store_id: '1174276185'
+  country: us
+  region_note: US USD standard plans
+- key: typeform
+  pricing_url: https://www.typeform.com/pricing/
+  app_store_id: '1438100370'
+  country: us
+  region_note: US USD standard plans
+- key: tally_pro
+  pricing_url: https://tally.so/pricing
+  app_store_id: '6759853297'
+  country: us
+  region_note: US USD standard plans
+- key: quickbooks_online
+  pricing_url: https://quickbooks.intuit.com/pricing/
+  app_store_id: '864076487'
+  country: us
+  region_note: US USD standard plans
+- key: xero
+  pricing_url: https://www.xero.com/pricing-plans/
+  app_store_id: '441880705'
+  country: us
+  region_note: US USD standard plans
+- key: freshbooks
+  pricing_url: https://www.freshbooks.com/pricing
+  app_store_id: '1052884030'
+  country: us
+  region_note: US USD standard plans
+- key: wave_accounting
+  pricing_url: https://www.waveapps.com/
+  app_store_id: '881629660'
+  country: us
+  region_note: US USD standard plans
+- key: gumroad
+  pricing_url: https://gumroad.com/
+  app_store_id: '916819108'
+  country: us
+  region_note: US USD standard plans
+- key: lemon_squeezy
+  pricing_url: https://www.lemonsqueezy.com/
+  app_store_id: '6474481705'
+  country: us
+  region_note: US USD standard plans
+- key: patreon
+  pricing_url: https://www.patreon.com
+  app_store_id: '1044456188'
+  country: us
+  region_note: US USD standard plans
+- key: buy_me_a_coffee
+  pricing_url: https://www.buymeacoffee.com
+  app_store_id: '1480229954'
+  country: us
+  region_note: US USD standard plans
+- key: kofi_gold
+  pricing_url: https://ko-fi.com/gold
+  region_note: US USD standard plans
+- key: dashlane
+  pricing_url: https://www.dashlane.com/pricing
+  app_store_id: '517914548'
+  country: us
+  region_note: US USD standard plans
+- key: keeper_security
+  pricing_url: https://www.keepersecurity.com/pricing/personal-and-family.html
+  app_store_id: '287170072'
+  country: us
+  region_note: US USD standard plans
+- key: nordpass
+  pricing_url: https://nordpass.com/plans/
+  app_store_id: '1486322860'
+  country: us
+  region_note: US USD standard plans
+- key: proton_vpn
+  pricing_url: https://protonvpn.com/pricing
+  app_store_id: '1437005085'
+  country: us
+  region_note: US EUR standard plans
+- key: proton_pass
+  pricing_url: https://proton.me/pass/pricing
+  app_store_id: '6443490629'
+  country: us
+  region_note: US EUR standard plans
+- key: mullvad_vpn
+  pricing_url: https://mullvad.net/en/pricing
+  app_store_id: '1488466513'
+  country: us
+  region_note: US EUR standard plans
+- key: nordvpn
+  pricing_url: https://nordvpn.com/pricing/
+  app_store_id: '905953485'
+  country: us
+  region_note: US USD standard plans
+- key: expressvpn
+  pricing_url: https://www.expressvpn.com/order
+  app_store_id: '886492891'
+  country: us
+  region_note: US USD standard plans
+- key: surfshark
+  pricing_url: https://surfshark.com/pricing
+  app_store_id: '1391782046'
+  country: us
+  region_note: US USD standard plans
+- key: cyberghost
+  pricing_url: https://www.cyberghostvpn.com/
+  app_store_id: '583009522'
+  country: us
+  region_note: US USD standard plans
+- key: private_internet_access
+  pricing_url: https://www.privateinternetaccess.com/
+  app_store_id: '368483462'
+  country: us
+  region_note: US USD standard plans
+- key: windscribe
+  pricing_url: https://windscribe.com/upgrade
+  app_store_id: '1615422104'
+  country: us
+  region_note: US USD standard plans
+- key: ivpn
+  pricing_url: https://www.ivpn.net/pricing/
+  app_store_id: '1193122683'
+  country: us
+  region_note: US USD standard plans
+- key: adguard
+  pricing_url: https://adguard.com/en/license.html
+  app_store_id: '1047223162'
+  country: us
+  region_note: US USD standard plans
+- key: nextdns
+  pricing_url: https://nextdns.io/pricing
+  app_store_id: '1463342498'
+  country: us
+  region_note: US USD standard plans
+- key: control_d
+  pricing_url: https://controld.com/plans
+  app_store_id: '1518799460'
+  country: us
+  region_note: US USD standard plans
+- key: simplelogin
+  pricing_url: https://simplelogin.io/pricing/
+  region_note: US USD standard plans
+- key: addy_io
+  pricing_url: https://addy.io
+  app_store_id: '6563138633'
+  country: us
+  region_note: US USD standard plans
+- key: incogni
+  pricing_url: https://incogni.com
+  app_store_id: '6747801342'
+  country: us
+  region_note: US USD standard plans
+- key: deleteme
+  pricing_url: https://joindeleteme.com
+  app_store_id: '741756884'
+  country: us
+  region_note: US USD standard plans
+- key: malwarebytes
+  pricing_url: https://www.malwarebytes.com
+  app_store_id: '1327105431'
+  country: us
+  region_note: US USD standard plans
+- key: little_snitch
+  pricing_url: https://www.obdev.at/products/littlesnitch/index.html
+  region_note: US USD standard plans
+- key: norton_360
+  pricing_url: https://www.norton.com
+  app_store_id: '1278474169'
+  country: us
+  region_note: US USD standard plans
+- key: kagi_search
+  pricing_url: https://kagi.com/pricing
+  app_store_id: '1622835804'
+  country: us
+  region_note: US USD standard plans
+- key: apple_tv_plus
+  pricing_url: https://www.apple.com/apple-tv-plus/
+  app_store_id: '1174078549'
+  country: us
+  region_note: US USD standard plans
+- key: amazon_prime_video
+  pricing_url: https://www.amazon.com/primevideo
+  app_store_id: '545519333'
+  country: us
+  region_note: US USD standard plans
+- key: max
+  pricing_url: https://www.max.com
+  region_note: US USD standard plans
+- key: hulu
+  pricing_url: https://www.hulu.com
+  app_store_id: '376510438'
+  country: us
+  region_note: US USD standard plans
+- key: paramount_plus
+  pricing_url: https://www.paramountplus.com
+  app_store_id: '530168168'
+  country: us
+  region_note: US USD standard plans
+- key: peacock
+  pricing_url: https://www.peacocktv.com
+  app_store_id: '1508186374'
+  country: us
+  region_note: US USD standard plans
+- key: crunchyroll
+  pricing_url: https://www.crunchyroll.com
+  app_store_id: '329913454'
+  country: us
+  region_note: US USD standard plans
+- key: mubi
+  pricing_url: https://mubi.com
+  app_store_id: '626148774'
+  country: us
+  region_note: US USD standard plans
+- key: criterion_channel
+  pricing_url: https://www.criterionchannel.com
+  app_store_id: '1454275199'
+  country: us
+  region_note: US USD standard plans
+- key: curiositystream
+  pricing_url: https://curiositystream.com
+  app_store_id: '971830624'
+  country: us
+  region_note: US USD standard plans
+- key: nebula
+  pricing_url: https://nebula.tv
+  app_store_id: '1447033725'
+  country: us
+  region_note: US USD standard plans
+- key: twitch_turbo
+  pricing_url: https://www.twitch.tv/turbo
+  app_store_id: '460177396'
+  country: us
+  region_note: US USD standard plans
+- key: vimeo
+  pricing_url: https://vimeo.com
+  app_store_id: '425194759'
+  country: us
+  region_note: US USD standard plans
+- key: plex_pass
+  pricing_url: https://www.plex.tv/plex-pass/
+  app_store_id: '383457673'
+  country: us
+  region_note: US USD standard plans
+- key: emby_premiere
+  pricing_url: https://emby.media/premiere.html
+  app_store_id: '992180193'
+  country: us
+  region_note: US USD standard plans
+- key: infuse_pro
+  pricing_url: https://firecore.com/infuse
+  app_store_id: '1136220934'
+  country: us
+  region_note: US USD standard plans
+- key: youtube_tv
+  pricing_url: https://tv.youtube.com
+  app_store_id: '1193350206'
+  country: us
+  region_note: US USD standard plans
+- key: fubotv
+  pricing_url: https://www.fubo.tv
+  app_store_id: '905401434'
+  country: us
+  region_note: US USD standard plans
+- key: sling_tv
+  pricing_url: https://www.sling.com
+  app_store_id: '945077360'
+  country: us
+  region_note: US USD standard plans
+- key: espn_plus
+  pricing_url: https://plus.espn.com
+  app_store_id: '317469184'
+  country: us
+  region_note: US USD standard plans
+- key: dazn
+  pricing_url: https://www.dazn.com
+  app_store_id: '1129523589'
+  country: us
+  region_note: US USD standard plans
+- key: nba_league_pass
+  pricing_url: https://www.nba.com/watch/pricing
+  app_store_id: '484672289'
+  country: us
+  region_note: US USD standard plans
+- key: f1_tv_pro
+  pricing_url: https://formula1.com
+  app_store_id: '1315007279'
+  country: us
+  region_note: US USD standard plans
+- key: ufc_fight_pass
+  pricing_url: https://www.ufc.com/fightpass
+  app_store_id: '534568162'
+  country: us
+  region_note: US USD standard plans
+- key: discovery_plus
+  pricing_url: https://www.discoveryplus.com
+  app_store_id: '1498327873'
+  country: us
+  region_note: US USD standard plans
+- key: shudder
+  pricing_url: https://www.shudder.com
+  app_store_id: '919790315'
+  country: us
+  region_note: US USD standard plans
+- key: dmm_premium
+  pricing_url: https://www.dmm.com/rental/
+  app_store_id: '6478941471'
+  country: us
+  region_note: US JPY standard plans
+- key: unext
+  pricing_url: https://video.unext.jp
+  app_store_id: '6471258194'
+  country: us
+  region_note: US JPY standard plans
+- key: abematv
+  pricing_url: https://abema.tv
+  app_store_id: '1074866833'
+  country: us
+  region_note: US JPY standard plans
+- key: youtube_music
+  pricing_url: https://music.youtube.com
+  app_store_id: '1017492454'
+  country: us
+  region_note: US USD standard plans
+- key: tidal
+  pricing_url: https://tidal.com/pricing
+  app_store_id: '913943275'
+  country: us
+  region_note: US USD standard plans
+- key: qobuz
+  pricing_url: https://www.qobuz.com/us-en/music/streaming/offers
+  app_store_id: '946429340'
+  country: us
+  region_note: US USD standard plans
+- key: amazon_music_unlimited
+  pricing_url: https://www.amazon.com/music/unlimited
+  app_store_id: '510855668'
+  country: us
+  region_note: US USD standard plans
+- key: deezer
+  pricing_url: https://www.deezer.com/us/offers
+  app_store_id: '292738169'
+  country: us
+  region_note: US USD standard plans
+- key: pandora
+  pricing_url: https://www.pandora.com
+  app_store_id: '284035177'
+  country: us
+  region_note: US USD standard plans
+- key: soundcloud_go_plus
+  pricing_url: https://checkout.soundcloud.com/go
+  app_store_id: '336353151'
+  country: us
+  region_note: US USD standard plans
+- key: bandcamp_pro
+  pricing_url: https://bandcamp.com
+  app_store_id: '706408639'
+  country: us
+  region_note: US USD standard plans
+- key: audible
+  pricing_url: https://www.audible.com/ep/memberbenefits
+  app_store_id: '379693831'
+  country: us
+  region_note: US USD standard plans
+- key: kindle_unlimited
+  pricing_url: https://www.amazon.com/kindle-unlimited
+  region_note: US USD standard plans
+- key: everand
+  pricing_url: https://www.everand.com
+  app_store_id: '542557212'
+  country: us
+  region_note: US USD standard plans
+- key: kobo_plus
+  pricing_url: https://www.kobo.com
+  app_store_id: '301259483'
+  country: us
+  region_note: US USD standard plans
+- key: apple_news_plus
+  pricing_url: https://www.apple.com/apple-news/
+  app_store_id: '1066498020'
+  country: us
+  region_note: US USD standard plans
+- key: blinkist
+  pricing_url: https://www.blinkist.com
+  app_store_id: '568839295'
+  country: us
+  region_note: US USD standard plans
+- key: headway
+  pricing_url: https://makeheadway.com
+  app_store_id: '6783091001'
+  country: us
+  region_note: US USD standard plans
+- key: shortform
+  pricing_url: https://www.shortform.com
+  app_store_id: '1489472007'
+  country: us
+  region_note: US USD standard plans
+- key: medium_membership
+  pricing_url: https://medium.com/membership
+  region_note: US USD standard plans
+- key: the_new_york_times
+  pricing_url: https://www.nytimes.com/subscription
+  app_store_id: '364387007'
+  country: us
+  region_note: US USD standard plans
+- key: the_economist
+  pricing_url: https://subscribenow.economist.com
+  app_store_id: '1239397626'
+  country: us
+  region_note: US USD standard plans
+- key: financial_times
+  pricing_url: https://www.ft.com/products
+  app_store_id: '1200842933'
+  country: us
+  region_note: US USD standard plans
+- key: wall_street_journal
+  pricing_url: https://www.wsj.com
+  app_store_id: '364387007'
+  country: us
+  region_note: US USD standard plans
+- key: bloomberg
+  pricing_url: https://www.bloomberg.com
+  app_store_id: '281941097'
+  country: us
+  region_note: US USD standard plans
+- key: the_atlantic
+  pricing_url: https://www.theatlantic.com
+  app_store_id: '397599894'
+  country: us
+  region_note: US USD standard plans
+- key: the_new_yorker
+  pricing_url: https://www.newyorker.com
+  app_store_id: '1081530898'
+  country: us
+  region_note: US USD standard plans
+- key: wired
+  pricing_url: https://www.wired.com/
+  app_store_id: '6760543647'
+  country: us
+  region_note: US USD standard plans
+- key: stratechery_plus
+  pricing_url: https://stratechery.com/membership/
+  region_note: US USD standard plans
+- key: the_information
+  pricing_url: https://www.theinformation.com/
+  app_store_id: '1485459932'
+  country: us
+  region_note: US USD standard plans
+- key: pocket_casts_plus
+  pricing_url: https://pocketcasts.com/plus/
+  app_store_id: '414834813'
+  country: us
+  region_note: US USD standard plans
+- key: overcast_premium
+  pricing_url: https://overcast.fm/
+  region_note: US USD standard plans
+- key: castro_plus
+  pricing_url: https://castro.fm
+  app_store_id: '440506317'
+  country: us
+  region_note: US USD standard plans
+- key: snipd_premium
+  pricing_url: https://www.snipd.com
+  region_note: US USD standard plans
+- key: pixiv_premium
+  pricing_url: https://www.pixiv.net
+  app_store_id: '337248563'
+  country: us
+  region_note: US USD standard plans
+- key: masterclass
+  pricing_url: https://www.masterclass.com
+  app_store_id: '1273867416'
+  country: us
+  region_note: US USD standard plans
+- key: skillshare_membership
+  pricing_url: https://www.skillshare.com/en/membership
+  app_store_id: '916819843'
+  country: us
+  region_note: US USD standard plans
+- key: coursera_plus
+  pricing_url: https://www.coursera.org/courseraplus
+  app_store_id: '736535961'
+  country: us
+  region_note: US USD standard plans
+- key: codecademy
+  pricing_url: https://www.codecademy.com/pricing
+  app_store_id: '1376029326'
+  country: us
+  region_note: US USD standard plans
+- key: frontend_masters
+  pricing_url: https://frontendmasters.com
+  app_store_id: '1383780486'
+  country: us
+  region_note: US USD standard plans
+- key: egghead_io
+  pricing_url: https://egghead.io
+  app_store_id: '993492744'
+  country: us
+  region_note: US USD standard plans
+- key: brilliant
+  pricing_url: https://brilliant.org/premium/
+  app_store_id: '1206838907'
+  country: us
+  region_note: US USD standard plans
+- key: babbel
+  pricing_url: https://www.babbel.com
+  app_store_id: '829587759'
+  country: us
+  region_note: US USD standard plans
+- key: busuu
+  pricing_url: https://www.busuu.com
+  app_store_id: '379968583'
+  country: us
+  region_note: US USD standard plans
+- key: memrise_pro
+  pricing_url: https://www.memrise.com/
+  app_store_id: '635966718'
+  country: us
+  region_note: US USD standard plans
+- key: chess_com_membership
+  pricing_url: https://www.chess.com/membership
+  app_store_id: '423198259'
+  country: us
+  region_note: US USD standard plans
+- key: quizlet_plus
+  pricing_url: https://quizlet.com/upgrade
+  app_store_id: '546473125'
+  country: us
+  region_note: US USD standard plans
+- key: chegg_study
+  pricing_url: https://www.chegg.com/study
+  app_store_id: '385758163'
+  country: us
+  region_note: US USD standard plans
+- key: perlego
+  pricing_url: https://www.perlego.com/
+  app_store_id: '1434892958'
+  country: us
+  region_note: US USD standard plans
+- key: apple_arcade
+  pricing_url: https://www.apple.com/apple-arcade/
+  app_store_id: '6744464675'
+  country: us
+  region_note: US USD standard plans
+- key: ea_play
+  pricing_url: https://www.ea.com/ea-play
+  app_store_id: '6737519364'
+  country: us
+  region_note: US USD standard plans
+- key: ubisoft_plus
+  pricing_url: https://store.ubisoft.com/ubisoftplus
+  region_note: US USD standard plans
+- key: geforce_now
+  pricing_url: https://www.nvidia.com/en-us/geforce-now/memberships/
+  region_note: US USD standard plans
+- key: boosteroid
+  pricing_url: https://boosteroid.com/
+  app_store_id: '1608340078'
+  country: us
+  region_note: US USD standard plans
+- key: shadow_pc
+  pricing_url: https://shadow.tech
+  app_store_id: '1446621967'
+  country: us
+  region_note: US USD standard plans
+- key: discord_nitro
+  pricing_url: https://discord.com/nitro
+  app_store_id: '985746746'
+  country: us
+  region_note: US USD standard plans
+- key: roblox_premium
+  pricing_url: https://www.roblox.com/premium
+  app_store_id: '431946152'
+  country: us
+  region_note: US USD standard plans
+- key: fortnite_crew
+  pricing_url: https://www.fortnite.com/fortnite-crew
+  app_store_id: '6483539426'
+  country: us
+  region_note: US USD standard plans
+- key: minecraft_realms_plus
+  pricing_url: https://www.minecraft.net/realms
+  app_store_id: '479516143'
+  country: us
+  region_note: US USD standard plans
+- key: world_of_warcraft
+  pricing_url: https://worldofwarcraft.blizzard.com
+  app_store_id: '6827848273'
+  country: us
+  region_note: US USD standard plans
+- key: final_fantasy_xiv
+  pricing_url: https://www.finalfantasyxiv.com
+  app_store_id: '1293636320'
+  country: us
+  region_note: US USD standard plans
+- key: runescape_membership
+  pricing_url: https://www.runescape.com
+  app_store_id: '1332022656'
+  country: us
+  region_note: US USD standard plans
+- key: eve_online_omega
+  pricing_url: https://www.eveonline.com
+  app_store_id: '1446384690'
+  country: us
+  region_note: US USD standard plans
+- key: iracing
+  pricing_url: https://www.iracing.com
+  app_store_id: '1620903126'
+  country: us
+  region_note: US USD standard plans
+- key: humble_choice
+  pricing_url: https://www.humblebundle.com/membership
+  region_note: US USD standard plans
+- key: nexus_mods_premium
+  pricing_url: https://www.nexusmods.com
+  app_store_id: '1670072645'
+  country: us
+  region_note: US USD standard plans
+- key: exitlag
+  pricing_url: https://www.exitlag.com/pricing
+  app_store_id: '6499235163'
+  country: us
+  region_note: US USD standard plans
+- key: gearup_booster
+  pricing_url: https://www.gearupbooster.com
+  app_store_id: '6444299466'
+  country: us
+  region_note: US USD standard plans
+- key: walmart_plus
+  pricing_url: https://www.walmart.com/plus
+  app_store_id: '338137227'
+  country: us
+  region_note: US USD standard plans
+- key: costco_membership
+  pricing_url: https://www.costco.com/join-costco.html
+  app_store_id: '535509415'
+  country: us
+  region_note: US USD standard plans
+- key: sams_club_membership
+  pricing_url: https://www.samsclub.com/join
+  app_store_id: '382497397'
+  country: us
+  region_note: US USD standard plans
+- key: target_circle_360
+  pricing_url: https://www.target.com/circle/360
+  app_store_id: '297430070'
+  country: us
+  region_note: US USD standard plans
+- key: uber_one
+  pricing_url: https://www.uber.com/us/en/u/uber-one/
+  app_store_id: '368677368'
+  country: us
+  region_note: US USD standard plans
+- key: dashpass
+  pricing_url: https://www.doordash.com/dashpass
+  app_store_id: '1520321958'
+  country: us
+  region_note: US USD standard plans
+- key: grubhub_plus
+  pricing_url: https://www.grubhub.com/plus
+  app_store_id: '302920553'
+  country: us
+  region_note: US USD standard plans
+- key: instacart_plus
+  pricing_url: https://www.instacart.com/instacart-plus
+  app_store_id: '545599256'
+  country: us
+  region_note: US USD standard plans
+- key: lyft_pink
+  pricing_url: https://www.lyft.com/memberships/lyft-pink
+  app_store_id: '529379082'
+  country: us
+  region_note: US USD standard plans
+- key: deliveroo_plus
+  pricing_url: https://deliveroo.com/
+  app_store_id: '1001501844'
+  country: us
+  region_note: US GBP standard plans
+- key: glovo_prime
+  pricing_url: https://glovoapp.com/
+  app_store_id: '951812684'
+  country: us
+  region_note: US EUR standard plans
+- key: grab_unlimited
+  pricing_url: https://www.grab.com
+  app_store_id: '647268330'
+  country: us
+  region_note: US USD standard plans
+- key: shipt
+  pricing_url: https://www.shipt.com
+  region_note: US USD standard plans
+- key: hellofresh
+  pricing_url: https://www.hellofresh.com
+  app_store_id: '970107419'
+  country: us
+  region_note: US USD standard plans
+- key: blue_apron
+  pricing_url: https://www.blueapron.com
+  app_store_id: '976642810'
+  country: us
+  region_note: US USD standard plans
+- key: starlink
+  pricing_url: https://www.starlink.com
+  app_store_id: '1537177988'
+  country: us
+  region_note: US USD standard plans
+- key: google_fi
+  pricing_url: https://fi.google.com/about/plans
+  app_store_id: '1413936031'
+  country: us
+  region_note: US USD standard plans
+- key: mint_mobile
+  pricing_url: https://www.mintmobile.com/plans/
+  app_store_id: '1295303441'
+  country: us
+  region_note: US USD standard plans
+- key: visible_wireless
+  pricing_url: https://www.visible.com/
+  app_store_id: '1367950045'
+  country: us
+  region_note: US USD standard plans
+- key: airalo
+  pricing_url: https://www.airalo.com/
+  app_store_id: '1475911720'
+  country: us
+  region_note: US USD standard plans
+- key: holafly
+  pricing_url: https://esim.holafly.com/
+  app_store_id: '1629600786'
+  country: us
+  region_note: US USD standard plans
+- key: tesla_premium_connectivity
+  pricing_url: https://www.tesla.com/support/connectivity
+  app_store_id: '582007913'
+  country: us
+  region_note: US USD standard plans
+- key: clear_plus
+  pricing_url: https://www.clearme.com/
+  app_store_id: '1436333504'
+  country: us
+  region_note: US USD standard plans
+- key: aaa_membership
+  pricing_url: https://www.aaa.com/
+  app_store_id: '310730297'
+  country: us
+  region_note: US USD standard plans
+- key: priority_pass
+  pricing_url: https://www.prioritypass.com/
+  app_store_id: '406878019'
+  country: us
+  region_note: US USD standard plans
+- key: ring_protect
+  pricing_url: https://ring.com/protect-plans
+  app_store_id: '926252661'
+  country: us
+  region_note: US USD standard plans
+- key: google_nest_aware
+  pricing_url: https://store.google.com/product/nest_aware
+  app_store_id: '464988855'
+  country: us
+  region_note: US USD standard plans
+- key: arlo_secure
+  pricing_url: https://www.arlo.com/en-us/arlosecure.html
+  app_store_id: '1459289784'
+  country: us
+  region_note: US USD standard plans
+- key: simplisafe_monitoring
+  pricing_url: https://simplisafe.com
+  region_note: US USD standard plans
+- key: irobot_select
+  pricing_url: https://www.irobot.com
+  app_store_id: '1012014442'
+  country: us
+  region_note: US USD standard plans
+- key: garmin_inreach
+  pricing_url: https://www.garmin.com
+  app_store_id: '1550351929'
+  country: us
+  region_note: US USD standard plans
+- key: revolut_metal
+  pricing_url: https://www.revolut.com
+  app_store_id: '1588120734'
+  country: us
+  region_note: US USD standard plans
+- key: wise
+  pricing_url: https://wise.com
+  app_store_id: '612261027'
+  country: us
+  region_note: US USD standard plans
+- key: monzo_plus
+  pricing_url: https://monzo.com
+  app_store_id: '1052238659'
+  country: us
+  region_note: US USD standard plans
+- key: ynab
+  pricing_url: https://www.ynab.com/pricing
+  app_store_id: '1010865877'
+  country: us
+  region_note: US USD standard plans
+- key: monarch_money
+  pricing_url: https://www.monarchmoney.com/pricing
+  app_store_id: '1459319842'
+  country: us
+  region_note: US USD standard plans
+- key: copilot_money
+  pricing_url: https://copilot.money
+  app_store_id: '1447330651'
+  country: us
+  region_note: US USD standard plans
+- key: rocket_money
+  pricing_url: https://www.rocketmoney.com
+  app_store_id: '1130616675'
+  country: us
+  region_note: US USD standard plans
+- key: pocketsmith
+  pricing_url: https://www.pocketsmith.com/pricing/
+  app_store_id: '1159515083'
+  country: us
+  region_note: US USD standard plans
+- key: tradingview
+  pricing_url: https://www.tradingview.com/pricing/
+  app_store_id: '1205990992'
+  country: us
+  region_note: US USD standard plans
+- key: seeking_alpha_premium
+  pricing_url: https://seekingalpha.com/subscriptions
+  app_store_id: '552799694'
+  country: us
+  region_note: US USD standard plans
+- key: yahoo_finance_plus
+  pricing_url: https://finance.yahoo.com/plus
+  app_store_id: '328412701'
+  country: us
+  region_note: US USD standard plans
+- key: morningstar_investor
+  pricing_url: https://www.morningstar.com/subscriptions
+  app_store_id: '310716163'
+  country: us
+  region_note: US USD standard plans
+- key: credit_karma
+  pricing_url: https://www.creditkarma.com
+  app_store_id: '519817714'
+  country: us
+  region_note: US USD standard plans
+- key: flighty_pro
+  pricing_url: https://flighty.com
+  app_store_id: '1358823008'
+  country: us
+  region_note: US USD standard plans
+- key: tripit_pro
+  pricing_url: https://www.tripit.com
+  app_store_id: '311035142'
+  country: us
+  region_note: US USD standard plans
+- key: alltrails_plus
+  pricing_url: https://www.alltrails.com
+  app_store_id: '405075943'
+  country: us
+  region_note: US USD standard plans
+- key: flightradar24_gold
+  pricing_url: https://www.flightradar24.com/premium
+  app_store_id: '1358823008'
+  country: us
+  region_note: US USD standard plans
+- key: apple_fitness_plus
+  pricing_url: https://www.apple.com/apple-fitness-plus/
+  app_store_id: '1208224953'
+  country: us
+  region_note: US USD standard plans
+- key: peloton_all_access
+  pricing_url: https://www.onepeloton.com/membership
+  app_store_id: '792750948'
+  country: us
+  region_note: US USD standard plans
+- key: strava
+  pricing_url: https://www.strava.com/subscribe
+  app_store_id: '426826309'
+  country: us
+  region_note: US USD standard plans
+- key: zwift
+  pricing_url: https://www.zwift.com/pricing
+  app_store_id: '1134655040'
+  country: us
+  region_note: US USD standard plans
+- key: trainerroad
+  pricing_url: https://www.trainerroad.com
+  app_store_id: '934224107'
+  country: us
+  region_note: US USD standard plans
+- key: whoop
+  pricing_url: https://www.whoop.com/us/en/membership/
+  app_store_id: '933944389'
+  country: us
+  region_note: US USD standard plans
+- key: oura_membership
+  pricing_url: https://ouraring.com/membership
+  region_note: US USD standard plans
+- key: eight_sleep_autopilot
+  pricing_url: https://www.eightsleep.com/
+  app_store_id: '1086913845'
+  country: us
+  region_note: US USD standard plans
+- key: myfitnesspal_premium
+  pricing_url: https://www.myfitnesspal.com/premium
+  app_store_id: '341232718'
+  country: us
+  region_note: US USD standard plans
+- key: cronometer_gold
+  pricing_url: https://cronometer.com/
+  app_store_id: '1145935738'
+  country: us
+  region_note: US USD standard plans
+- key: lose_it_premium
+  pricing_url: https://www.loseit.com/
+  app_store_id: '6741786530'
+  country: us
+  region_note: US USD standard plans
+- key: noom
+  pricing_url: https://www.noom.com
+  app_store_id: '634598719'
+  country: us
+  region_note: US USD standard plans
+- key: headspace
+  pricing_url: https://www.headspace.com
+  app_store_id: '493145008'
+  country: us
+  region_note: US USD standard plans
+- key: calm
+  pricing_url: https://www.calm.com
+  app_store_id: '571800810'
+  country: us
+  region_note: US USD standard plans
+- key: waking_up
+  pricing_url: https://wakingup.com
+  app_store_id: '1307736395'
+  country: us
+  region_note: US USD standard plans
+- key: ten_percent_happier
+  pricing_url: https://www.tenpercent.com
+  region_note: US USD standard plans
+- key: sleep_cycle_premium
+  pricing_url: https://www.sleepcycle.com/
+  app_store_id: '320606217'
+  country: us
+  region_note: US USD standard plans
+- key: rise_science
+  pricing_url: https://www.risescience.com/
+  app_store_id: '1453884781'
+  country: us
+  region_note: US USD standard plans
+- key: flo_premium
+  pricing_url: https://flo.health/
+  app_store_id: '1038369065'
+  country: us
+  region_note: US USD standard plans
+- key: clue_plus
+  pricing_url: https://helloclue.com/
+  app_store_id: '657189652'
+  country: us
+  region_note: US USD standard plans
+- key: betterhelp
+  pricing_url: https://www.betterhelp.com/
+  app_store_id: '995252384'
+  country: us
+  region_note: US USD standard plans
+- key: classpass
+  pricing_url: https://classpass.com/pricing
+  app_store_id: '912947244'
+  country: us
+  region_note: US USD standard plans
+- key: sweat_app
+  pricing_url: https://www.sweat.com/
+  app_store_id: '1049234587'
+  country: us
+  region_note: US USD standard plans
+- key: centr_by_chris_hemsworth
+  pricing_url: https://centr.com
+  app_store_id: '1382530817'
+  country: us
+  region_note: US USD standard plans
+- key: strong_app_pro
+  pricing_url: https://www.strong.app
+  app_store_id: '464254577'
+  country: us
+  region_note: US USD standard plans
+- key: hevy_pro
+  pricing_url: https://www.hevy.com
+  app_store_id: '1458862350'
+  country: us
+  region_note: US USD standard plans
+- key: jefit_elite
+  pricing_url: https://www.jefit.com
+  app_store_id: '449810000'
+  country: us
+  region_note: US USD standard plans
+- key: freeletics
+  pricing_url: https://www.freeletics.com
+  app_store_id: '654810212'
+  country: us
+  region_note: US USD standard plans
+- key: runna
+  pricing_url: https://www.runna.com
+  app_store_id: '6810614170'
+  country: us
+  region_note: US USD standard plans
+- key: komoot_premium
+  pricing_url: https://www.komoot.com
+  region_note: US EUR standard plans
+- key: gaia_gps_membership
+  pricing_url: https://www.gaiagps.com
+  app_store_id: '1276198893'
+  country: us
+  region_note: US USD standard plans
+- key: onx_maps
+  pricing_url: https://www.onxmaps.com
+  app_store_id: '672902340'
+  country: us
+  region_note: US USD standard plans
+- key: garmin_connect_plus
+  pricing_url: https://www.garmin.com
+  app_store_id: '583446403'
+  country: us
+  region_note: US USD standard plans
+- key: fitbit_premium
+  pricing_url: https://www.fitbit.com/global/us/products/services/premium
+  app_store_id: '1134998522'
+  country: us
+  region_note: US USD standard plans
+- key: x_premium
+  pricing_url: https://x.com/i/premium_sign_up
+  app_store_id: '333903271'
+  country: us
+  region_note: US USD standard plans
+- key: snapchat_plus
+  pricing_url: https://www.snapchat.com/plus
+  app_store_id: '447188370'
+  country: us
+  region_note: US USD standard plans
+- key: telegram_premium
+  pricing_url: https://telegram.org/faq_premium
+  app_store_id: '686449807'
+  country: us
+  region_note: US USD standard plans
+- key: reddit_premium
+  pricing_url: https://www.reddit.com/premium
+  app_store_id: '1064216828'
+  country: us
+  region_note: US USD standard plans
+- key: linkedin_premium
+  pricing_url: https://premium.linkedin.com
+  app_store_id: '288429040'
+  country: us
+  region_note: US USD standard plans
+- key: tinder_gold
+  pricing_url: https://tinder.com
+  app_store_id: '547702041'
+  country: us
+  region_note: US USD standard plans
+- key: bumble_premium
+  pricing_url: https://bumble.com
+  app_store_id: '930441707'
+  country: us
+  region_note: US USD standard plans
+- key: hingex
+  pricing_url: https://hinge.co
+  app_store_id: '595287172'
+  country: us
+  region_note: US USD standard plans
+- key: match_subscription
+  pricing_url: https://www.match.com
+  app_store_id: '305939712'
+  country: us
+  region_note: US USD standard plans
+- key: flickr_pro
+  pricing_url: https://www.flickr.com/account/upgrade/pro
+  app_store_id: '328407587'
+  country: us
+  region_note: US USD standard plans
+- key: 500px_awesome
+  pricing_url: https://500px.com/upgrade
+  region_note: US USD standard plans

@@ -1,0 +1,38 @@
+companies:
+  elevenlabs:
+    zh: ElevenLabs
+    en: ElevenLabs
+    zh_sort: elevenlabs
+    en_sort: elevenlabs
+presets:
+- key: elevenlabs
+  name: ElevenLabs
+  company: elevenlabs
+  category: ai
+  icon: music
+  color: '#111827'
+  url: https://elevenlabs.io
+  currency: USD
+  unit: month
+  count: 1
+  price: 6.0
+  supports_stacked_tiers: false
+  aliases:
+  - Eleven Labs
+  plans:
+  - label: Starter
+    price: 6.0
+    unit: month
+    display_name: ElevenLabs Starter
+  - label: Creator
+    price: 22.0
+    unit: month
+    display_name: ElevenLabs Creator
+  - label: Pro
+    price: 99.0
+    unit: month
+    display_name: ElevenLabs Pro
+  - label: Scale
+    price: 299.0
+    unit: month
+    display_name: ElevenLabs Scale

@@ -1,0 +1,32 @@
+companies:
+  luma:
+    zh: Luma Labs
+    en: Luma
+    zh_sort: luma
+    en_sort: luma
+presets:
+- key: luma_dream_machine
+  name: Luma Dream Machine
+  company: luma
+  category: ai
+  icon: film
+  color: '#FF5722'
+  url: https://lumalabs.ai
+  currency: USD
+  unit: month
+  count: 1
+  price: 29.99
+  supports_stacked_tiers: false
+  aliases:
+  - Luma AI
+  - Dream Machine
+  - Luma
+  plans:
+  - label: Standard
+    price: 29.99
+    unit: month
+    display_name: Luma Standard
+  - label: Pro
+    price: 99.99
+    unit: month
+    display_name: Luma Pro

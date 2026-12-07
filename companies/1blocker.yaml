@@ -1,0 +1,30 @@
+companies:
+  1blocker:
+    zh: 1Blocker
+    en: 1Blocker
+    zh_sort: 1blocker
+    en_sort: 1blocker
+presets:
+- key: 1blocker
+  name: 1Blocker
+  company: 1blocker
+  category: security
+  icon: lock
+  color: '#007AFF'
+  url: https://1blocker.com/
+  currency: USD
+  unit: year
+  count: 1
+  price: 14.99
+  supports_stacked_tiers: false
+  aliases:
+  - 1Blocker Premium
+  plans:
+  - label: Annual
+    price: 14.99
+    unit: year
+    display_name: 1Blocker Annual Premium
+  - label: Lifetime
+    price: 38.99
+    unit: once
+    display_name: 1Blocker Lifetime Premium

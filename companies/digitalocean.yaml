@@ -1,0 +1,27 @@
+companies:
+  digitalocean:
+    zh: DigitalOcean
+    en: DigitalOcean
+    zh_sort: digitalocean
+    en_sort: digitalocean
+presets:
+- key: digitalocean
+  name: DigitalOcean
+  company: digitalocean
+  category: cloud
+  icon: server
+  color: '#0080FF'
+  url: https://www.digitalocean.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 4.0
+  supports_stacked_tiers: false
+  aliases:
+  - DO
+  - DigitalOcean Droplets
+  plans:
+  - label: Basic Droplet
+    price: 4.0
+    unit: month
+    display_name: DigitalOcean Basic Droplet

@@ -1,0 +1,31 @@
+companies:
+  lottiefiles:
+    zh: LottieFiles
+    en: LottieFiles
+    zh_sort: lottiefiles
+    en_sort: lottiefiles
+presets:
+- key: lottiefiles
+  name: LottieFiles
+  company: lottiefiles
+  category: tools
+  icon: code
+  color: '#002B36'
+  url: https://lottiefiles.com/pricing
+  currency: USD
+  unit: month
+  count: 1
+  price: 19.99
+  supports_stacked_tiers: false
+  aliases:
+  - LottieFiles
+  - LottieFiles Individual
+  plans:
+  - label: Individual
+    price: 19.99
+    unit: month
+    display_name: LottieFiles Individual Plan
+  - label: Team
+    price: 24.99
+    unit: month
+    display_name: LottieFiles Team Plan
