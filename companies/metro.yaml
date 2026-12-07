@@ -1,0 +1,26 @@
+companies:
+  metro:
+    zh: 麦德龙
+    en: Metro
+    zh_sort: maidelong
+    en_sort: metro
+presets:
+- key: metro_plus
+  name: 麦德龙 PLUS 会员
+  company: metro
+  category: shopping
+  icon: bag
+  color: '#002B49'
+  url: https://www.metro.cn/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 199.0
+  supports_stacked_tiers: false
+  aliases:
+  - 麦德龙PLUS会员
+  plans:
+  - label: 年卡
+    price: 199.0
+    unit: year
+    display_name: 麦德龙 PLUS 会员 年卡

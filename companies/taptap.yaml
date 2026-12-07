@@ -1,0 +1,31 @@
+companies:
+  taptap:
+    zh: TapTap
+    en: TapTap
+    zh_sort: taptap
+    en_sort: taptap
+presets:
+- key: taptap_vip
+  name: TapTap 玩赏家
+  company: taptap
+  category: gaming
+  icon: game
+  color: '#00BFA5'
+  url: https://www.taptap.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - TapTap会员
+  - TapTap玩赏家
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: TapTap 玩赏家 连续包月
+  - label: 年卡
+    price: 168.0
+    unit: year
+    display_name: TapTap 玩赏家 年卡

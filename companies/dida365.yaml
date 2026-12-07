@@ -1,0 +1,27 @@
+companies:
+  dida365:
+    zh: 滴答清单
+    en: TickTick
+    zh_sort: didaqingdan
+    en_sort: ticktick
+presets:
+- key: dida365_pro
+  name: 滴答清单高级会员
+  company: dida365
+  category: tools
+  icon: doc
+  color: '#3875F6'
+  url: https://dida365.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 139.0
+  supports_stacked_tiers: false
+  aliases:
+  - 滴答清单
+  - TickTick
+  plans:
+  - label: 年卡
+    price: 139.0
+    unit: year
+    display_name: 滴答清单高级会员 年卡

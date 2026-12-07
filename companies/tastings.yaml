@@ -1,0 +1,27 @@
+companies:
+  tastings:
+    zh: 塔斯汀
+    en: Tastings
+    zh_sort: tasting
+    en_sort: tastings
+presets:
+- key: tastings_vip
+  name: 塔斯汀会员卡
+  company: tastings
+  category: dining
+  icon: dining
+  color: '#D32F2F'
+  url: https://www.tastings.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 9.9
+  supports_stacked_tiers: false
+  aliases:
+  - 塔斯汀
+  - 塔斯汀中国汉堡
+  plans:
+  - label: 月卡
+    price: 9.9
+    unit: month
+    display_name: 塔斯汀会员卡 月卡

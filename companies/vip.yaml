@@ -1,0 +1,27 @@
+companies:
+  vip:
+    zh: 唯品会
+    en: VIP.com
+    zh_sort: weipinhui
+    en_sort: vip
+presets:
+- key: vip_super_vip
+  name: 唯品会超级VIP
+  company: vip
+  category: shopping
+  icon: bag
+  color: '#FF1493'
+  url: https://www.vip.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 唯品会SVIP
+  - 唯品会超级VIP
+  plans:
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 唯品会超级VIP 年卡

@@ -1,0 +1,31 @@
+companies:
+  canva:
+    zh: Canva 可画
+    en: Canva
+    zh_sort: canvakehuazhongguoban
+    en_sort: canva
+presets:
+- key: canva_cn
+  name: Canva 可画中国版会员
+  company: canva
+  category: tools
+  icon: palette
+  color: '#00C4CC'
+  url: https://www.canva.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 360.0
+  supports_stacked_tiers: false
+  aliases:
+  - Canva中国版会员
+  - 可画会员
+  plans:
+  - label: 连续包月
+    price: 45.0
+    unit: month
+    display_name: Canva 可画中国版会员 连续包月
+  - label: 年卡
+    price: 360.0
+    unit: year
+    display_name: Canva 可画中国版会员 年卡

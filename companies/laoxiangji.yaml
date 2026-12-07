@@ -1,0 +1,27 @@
+companies:
+  laoxiangji:
+    zh: 老乡鸡
+    en: Laoxiangji
+    zh_sort: laoxiangji
+    en_sort: laoxiangji
+presets:
+- key: laoxiangji_monthly
+  name: 老乡鸡月卡
+  company: laoxiangji
+  category: dining
+  icon: dining
+  color: '#FF6F00'
+  url: https://www.lxj.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 老乡鸡
+  - 老乡鸡会员
+  plans:
+  - label: 月卡
+    price: 15.0
+    unit: month
+    display_name: 老乡鸡月卡

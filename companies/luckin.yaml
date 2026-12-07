@@ -22,3 +22,23 @@ presets:
   - 咖啡
   - luckin
   - 生椰
+- key: cotti_coffee_pass
+  name: 库迪咖啡畅饮卡
+  company: luckin
+  category: dining
+  icon: dining
+  color: '#00355F'
+  url: https://www.cotticoffee.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 88.0
+  supports_stacked_tiers: false
+  aliases:
+  - 库迪畅饮卡
+  - 库迪咖啡月卡
+  plans:
+  - label: 月度畅饮卡
+    price: 88.0
+    unit: month
+    display_name: 库迪咖啡畅饮卡 月度畅饮卡

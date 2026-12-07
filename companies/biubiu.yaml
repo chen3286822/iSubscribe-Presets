@@ -1,0 +1,31 @@
+companies:
+  biubiu:
+    zh: Biubiu加速器
+    en: Biubiu Accelerator
+    zh_sort: biubiu
+    en_sort: biubiu
+presets:
+- key: biubiu_accelerator
+  name: Biubiu加速器会员
+  company: biubiu
+  category: gaming
+  icon: game
+  color: '#FF4500'
+  url: https://www.biubiu001.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - Biubiu
+  - biubiu加速器
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: Biubiu加速器会员 连续包月
+  - label: 年卡
+    price: 228.0
+    unit: year
+    display_name: Biubiu加速器会员 年卡

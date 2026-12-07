@@ -1,0 +1,31 @@
+companies:
+  dewu:
+    zh: 得物
+    en: Dewu
+    zh_sort: dewu
+    en_sort: dewu
+presets:
+- key: dewu_vip
+  name: 得物会员
+  company: dewu
+  category: shopping
+  icon: bag
+  color: '#00CCFF'
+  url: https://www.dewu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - 得物省钱卡
+  - 得物会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 得物会员 连续包月
+  - label: 年卡
+    price: 168.0
+    unit: year
+    display_name: 得物会员 年卡

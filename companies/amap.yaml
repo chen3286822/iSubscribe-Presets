@@ -1,0 +1,26 @@
+companies:
+  amap:
+    zh: 高德
+    en: Amap
+    zh_sort: gaode
+    en_sort: amap
+presets:
+- key: amap_ride
+  name: 高德打车会员
+  company: amap
+  category: tools
+  icon: search
+  color: '#2173DF'
+  url: https://www.autonavi.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.9
+  supports_stacked_tiers: false
+  aliases:
+  - 高德打车月卡
+  plans:
+  - label: 连续包月
+    price: 19.9
+    unit: month
+    display_name: 高德打车会员 连续包月

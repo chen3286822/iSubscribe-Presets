@@ -1,0 +1,28 @@
+companies:
+  didi:
+    zh: 滴滴出行
+    en: DiDi
+    zh_sort: didichuxing
+    en_sort: didi
+presets:
+- key: qingju_bike_monthly
+  name: 滴滴青桔骑行月卡
+  company: didi
+  category: tools
+  icon: phone
+  color: '#FF6B00'
+  url: https://www.didiglobal.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 青桔骑行月卡
+  - 滴滴青桔月卡
+  - 青桔单车月卡
+  plans:
+  - label: 骑行月卡
+    price: 25.0
+    unit: month
+    display_name: 滴滴青桔骑行月卡

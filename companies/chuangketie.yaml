@@ -1,0 +1,30 @@
+companies:
+  chuangketie:
+    zh: 创客贴
+    en: Chuangketie
+    zh_sort: chuangketie
+    en_sort: chuangketie
+presets:
+- key: chuangketie
+  name: 创客贴会员
+  company: chuangketie
+  category: tools
+  icon: palette
+  color: '#FF4D4F'
+  url: https://www.chuangkit.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 369.0
+  supports_stacked_tiers: false
+  aliases:
+  - 创客贴VIP
+  plans:
+  - label: 连续包月
+    price: 39.0
+    unit: month
+    display_name: 创客贴会员 连续包月
+  - label: 年卡
+    price: 369.0
+    unit: year
+    display_name: 创客贴会员 年卡

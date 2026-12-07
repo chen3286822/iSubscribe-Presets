@@ -1,0 +1,31 @@
+companies:
+  qiyou:
+    zh: 奇游
+    en: Qiyou
+    zh_sort: qiyou
+    en_sort: qiyou
+presets:
+- key: qiyou_accelerator
+  name: 奇游联机宝加速器会员
+  company: qiyou
+  category: gaming
+  icon: game
+  color: '#00C3FF'
+  url: https://www.qiyou.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 35.0
+  supports_stacked_tiers: false
+  aliases:
+  - 奇游加速器
+  - 联机宝
+  plans:
+  - label: 连续包月
+    price: 35.0
+    unit: month
+    display_name: 奇游加速器会员 连续包月
+  - label: 年卡
+    price: 298.0
+    unit: year
+    display_name: 奇游加速器会员 年卡

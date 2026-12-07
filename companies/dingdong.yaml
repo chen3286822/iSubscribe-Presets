@@ -1,0 +1,35 @@
+companies:
+  dingdong:
+    zh: 叮咚买菜
+    en: Dingdong Maicai
+    zh_sort: dingdongmaicai
+    en_sort: dingdong maicai
+presets:
+- key: dingdong_green_card
+  name: 叮咚买菜绿卡会员
+  company: dingdong
+  category: shopping
+  icon: bag
+  color: '#39B54A'
+  url: https://www.dingdongmcc.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.9
+  supports_stacked_tiers: false
+  aliases:
+  - 叮咚买菜绿卡
+  plans:
+  - label: 月卡
+    price: 19.9
+    unit: month
+    display_name: 叮咚买菜绿卡会员 月卡
+  - label: 季卡
+    price: 58.0
+    unit: month
+    count: 3
+    display_name: 叮咚买菜绿卡会员 季卡
+  - label: 年卡
+    price: 188.0
+    unit: year
+    display_name: 叮咚买菜绿卡会员 年卡

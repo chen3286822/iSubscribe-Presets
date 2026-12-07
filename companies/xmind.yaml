@@ -1,0 +1,32 @@
+companies:
+  xmind:
+    zh: Xmind
+    en: Xmind
+    zh_sort: xmind
+    en_sort: xmind
+presets:
+- key: xmind
+  name: Xmind 思维导图会员
+  company: xmind
+  category: tools
+  icon: doc
+  color: '#336699'
+  url: https://www.xmind.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 398.0
+  supports_stacked_tiers: false
+  aliases:
+  - Xmind会员
+  - Xmind Pro
+  plans:
+  - label: 半年卡
+    price: 238.0
+    unit: month
+    count: 6
+    display_name: Xmind 思维导图会员 半年卡
+  - label: 年卡
+    price: 398.0
+    unit: year
+    display_name: Xmind 思维导图会员 年卡

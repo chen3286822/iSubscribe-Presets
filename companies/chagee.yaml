@@ -1,0 +1,27 @@
+companies:
+  chagee:
+    zh: 霸王茶姬
+    en: CHAGEE
+    zh_sort: bawangchaji
+    en_sort: chagee
+presets:
+- key: chagee_membership
+  name: 霸王茶姬会员卡
+  company: chagee
+  category: dining
+  icon: dining
+  color: '#FFD700'
+  url: https://www.chagee.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - 霸王茶姬会员
+  - 霸王茶姬月卡
+  plans:
+  - label: 月卡
+    price: 20.0
+    unit: month
+    display_name: 霸王茶姬会员卡 月卡

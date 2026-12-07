@@ -1,0 +1,27 @@
+companies:
+  heytea:
+    zh: 喜茶
+    en: HEYTEA
+    zh_sort: xicha
+    en_sort: heytea
+presets:
+- key: heytea_membership
+  name: 喜茶会员卡
+  company: heytea
+  category: dining
+  icon: dining
+  color: '#282828'
+  url: https://www.heytea.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 28.0
+  supports_stacked_tiers: false
+  aliases:
+  - 喜茶会员
+  - 喜茶尊享卡
+  plans:
+  - label: 月卡
+    price: 28.0
+    unit: month
+    display_name: 喜茶会员卡 月卡

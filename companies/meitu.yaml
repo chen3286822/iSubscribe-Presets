@@ -1,0 +1,31 @@
+companies:
+  meitu:
+    zh: 美图
+    en: Meitu
+    zh_sort: meituxiuxiu
+    en_sort: meitu
+presets:
+- key: meituxiuxiu_vip
+  name: 美图秀秀粉钻 VIP
+  company: meitu
+  category: tools
+  icon: palette
+  color: '#FF69B4'
+  url: https://xiuxiu.meitu.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 188.0
+  supports_stacked_tiers: false
+  aliases:
+  - 美图粉钻VIP
+  - 美图秀秀会员
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 美图秀秀粉钻 VIP 连续包月
+  - label: 年卡
+    price: 188.0
+    unit: year
+    display_name: 美图秀秀粉钻 VIP 年卡

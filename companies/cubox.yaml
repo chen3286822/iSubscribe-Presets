@@ -1,0 +1,27 @@
+companies:
+  cubox:
+    zh: Cubox
+    en: Cubox
+    zh_sort: cubox
+    en_sort: cubox
+presets:
+- key: cubox_pro
+  name: Cubox 稍后阅读 Pro
+  company: cubox
+  category: tools
+  icon: search
+  color: '#4F46E5'
+  url: https://cubox.pro
+  currency: CNY
+  unit: year
+  count: 1
+  price: 118.0
+  supports_stacked_tiers: false
+  aliases:
+  - Cubox
+  - Cubox稍后阅读
+  plans:
+  - label: 年卡
+    price: 118.0
+    unit: year
+    display_name: Cubox 稍后阅读 Pro 年卡

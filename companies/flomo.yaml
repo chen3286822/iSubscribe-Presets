@@ -1,0 +1,27 @@
+companies:
+  flomo:
+    zh: 浮墨笔记
+    en: Flomo
+    zh_sort: fuminote
+    en_sort: flomo
+presets:
+- key: flomo_pro
+  name: Flomo 浮墨笔记 Pro
+  company: flomo
+  category: tools
+  icon: doc
+  color: '#10B981'
+  url: https://v.flomoapp.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - Flomo
+  - 浮墨笔记
+  plans:
+  - label: 年卡
+    price: 99.0
+    unit: year
+    display_name: Flomo 浮墨笔记 Pro 年卡

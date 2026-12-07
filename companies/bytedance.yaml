@@ -277,3 +277,51 @@ presets:
     price: 199.0
     unit: year
     display_name: 幕布高级版 年卡
+- key: xingtu_vip
+  name: 醒图 VIP
+  company: bytedance
+  category: tools
+  icon: palette
+  color: '#FF2442'
+  url: https://www.xingtu.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 醒图会员
+  - 醒图VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 醒图 VIP 连续包月
+  - label: 连续包年
+    price: 128.0
+    unit: year
+    display_name: 醒图 VIP 连续包年
+- key: jianying_vip
+  name: 剪映 VIP
+  company: bytedance
+  category: entertainment
+  icon: film
+  color: '#000000'
+  url: https://lv.ulikecam.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 剪映会员
+  - 剪映PRO
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 剪映 VIP 连续包月
+  - label: 连续包年
+    price: 238.0
+    unit: year
+    display_name: 剪映 VIP 连续包年

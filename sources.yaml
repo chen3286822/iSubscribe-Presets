@@ -383,3 +383,215 @@ sources:
 - key: js_design
   pricing_url: https://js.design/
   region_note: CN CNY standard plans
+- key: xmind
+  pricing_url: https://www.xmind.cn
+  app_store_id: '1286983622'
+  country: cn
+  region_note: CN CNY standard plans
+- key: chuangketie
+  pricing_url: https://www.chuangkit.com
+  app_store_id: '1454506905'
+  country: cn
+  region_note: CN CNY standard plans
+- key: gaoding
+  pricing_url: https://www.gaoding.com
+  app_store_id: '1113276760'
+  country: cn
+  region_note: CN CNY standard plans
+- key: canva_cn
+  pricing_url: https://www.canva.cn
+  app_store_id: '897446215'
+  country: cn
+  region_note: CN CNY standard plans
+- key: meituxiuxiu_vip
+  pricing_url: https://xiuxiu.meitu.com
+  region_note: CN CNY standard plans
+- key: xingtu_vip
+  pricing_url: https://www.xingtu.cn/
+  app_store_id: '1500526240'
+  country: cn
+  region_note: CN CNY standard plans
+- key: jianying_vip
+  pricing_url: https://lv.ulikecam.com/
+  app_store_id: '1458072671'
+  country: cn
+  region_note: CN CNY standard plans
+- key: bijian_vip
+  pricing_url: https://bcut.bilibili.com/
+  app_store_id: '1299589486'
+  country: cn
+  region_note: CN CNY standard plans
+- key: wondershare_filmora_cn
+  pricing_url: https://miaoying.wondershare.cn/
+  app_store_id: '6443615873'
+  country: cn
+  region_note: CN CNY standard plans
+- key: video_editor_plugins_cn
+  pricing_url: https://www.ejiayin.net/
+  region_note: CN CNY standard plans
+- key: dida365_pro
+  pricing_url: https://dida365.com
+  app_store_id: '626144601'
+  country: cn
+  region_note: CN CNY standard plans
+- key: jijiandaiban_vip
+  pricing_url: https://www.dida365.com
+  app_store_id: '993066159'
+  country: cn
+  region_note: CN CNY standard plans
+- key: flomo_pro
+  pricing_url: https://v.flomoapp.com
+  app_store_id: '1552314395'
+  country: cn
+  region_note: CN CNY standard plans
+- key: cubox_pro
+  pricing_url: https://cubox.pro
+  app_store_id: '1113361350'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qianji_vip
+  pricing_url: https://qianji.app
+  app_store_id: '1473785373'
+  country: cn
+  region_note: CN CNY standard plans
+- key: ningmeng_jizhang
+  pricing_url: https://qian.netease.com/
+  app_store_id: '1614624894'
+  country: cn
+  region_note: CN CNY standard plans
+- key: sogou_input_vip
+  pricing_url: https://pinyin.sogou.com/
+  app_store_id: '917670924'
+  country: cn
+  region_note: CN CNY standard plans
+- key: metro_plus
+  pricing_url: https://www.metro.cn/
+  region_note: CN CNY standard plans
+- key: dingdong_green_card
+  pricing_url: https://www.dingdongmcc.com/
+  region_note: CN CNY standard plans
+- key: pupu_vip
+  pricing_url: https://www.pupu.cn/
+  app_store_id: '1144025167'
+  country: cn
+  region_note: CN CNY standard plans
+- key: xiaoxiang_supermarket
+  pricing_url: https://i.meituan.com
+  app_store_id: '1444411068'
+  country: cn
+  region_note: CN CNY standard plans
+- key: vip_super_vip
+  pricing_url: https://www.vip.com
+  app_store_id: '417200582'
+  country: cn
+  region_note: CN CNY standard plans
+- key: dewu_vip
+  pricing_url: https://www.dewu.com
+  app_store_id: '1012871328'
+  country: cn
+  region_note: CN CNY standard plans
+- key: xianyu_player_card
+  pricing_url: https://2.taobao.com
+  region_note: CN CNY standard plans
+- key: xiaohongshu_vip
+  pricing_url: https://www.xiaohongshu.com
+  app_store_id: '741292507'
+  country: cn
+  region_note: CN CNY standard plans
+- key: ctrip_super_vip
+  pricing_url: https://www.trip.com
+  app_store_id: '379395415'
+  country: cn
+  region_note: CN CNY standard plans
+- key: fliggy_saving_card
+  pricing_url: https://www.fliggy.com
+  app_store_id: '453691481'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tongcheng_black_whale
+  pricing_url: https://www.ly.com
+  region_note: CN CNY standard plans
+- key: qunar_travel_card
+  pricing_url: https://www.qunar.com
+  region_note: CN CNY standard plans
+- key: qingju_bike_monthly
+  pricing_url: https://www.didiglobal.com
+  region_note: CN CNY standard plans
+- key: amap_ride
+  pricing_url: https://www.autonavi.com/
+  app_store_id: '461703208'
+  country: cn
+  region_note: CN CNY standard plans
+- key: hellobike_card
+  pricing_url: https://www.hellobike.com/
+  region_note: CN CNY standard plans
+- key: meituan_bike
+  pricing_url: https://i.meituan.com/
+  region_note: CN CNY standard plans
+- key: qingju_bike
+  pricing_url: https://www.didiglobal.com/
+  region_note: CN CNY standard plans
+- key: cotti_coffee_pass
+  pricing_url: https://www.cotticoffee.com/
+  region_note: CN CNY standard plans
+- key: starbucks_membership
+  pricing_url: https://www.starbucks.com.cn
+  app_store_id: '499819758'
+  country: cn
+  region_note: CN CNY standard plans
+- key: chagee_membership
+  pricing_url: https://www.chagee.cn
+  region_note: CN CNY standard plans
+- key: heytea_membership
+  pricing_url: https://www.heytea.com
+  region_note: CN CNY standard plans
+- key: nayuki_membership
+  pricing_url: https://www.nayuki.com
+  region_note: CN CNY standard plans
+- key: mxbc_sweet_card
+  pricing_url: https://www.mxbc.com
+  app_store_id: '1504835619'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tastings_vip
+  pricing_url: https://www.tastings.cn
+  region_note: CN CNY standard plans
+- key: dominos_vip
+  pricing_url: https://www.dominos.com.cn
+  app_store_id: '807389150'
+  country: cn
+  region_note: CN CNY standard plans
+- key: laoxiangji_monthly
+  pricing_url: https://www.lxj.com
+  region_note: CN CNY standard plans
+- key: yoshinoya_vip
+  pricing_url: https://www.yoshinoya.com.cn
+  region_note: CN CNY standard plans
+- key: leigod_time_card
+  pricing_url: https://www.leigod.com
+  app_store_id: '1613506145'
+  country: cn
+  region_note: CN CNY standard plans
+- key: xunyou_accelerator
+  pricing_url: https://www.xunyou.com/
+  app_store_id: '1032660607'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qiyou_accelerator
+  pricing_url: https://www.qiyou.cn/
+  app_store_id: '1195473969'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tencent_game_accelerator
+  pricing_url: https://jiasu.qq.com/
+  app_store_id: '1441393867'
+  country: cn
+  region_note: CN CNY standard plans
+- key: biubiu_accelerator
+  pricing_url: https://www.biubiu001.com/
+  app_store_id: '1452958918'
+  country: cn
+  region_note: CN CNY standard plans
+- key: taptap_vip
+  pricing_url: https://www.taptap.cn/
+  region_note: CN CNY standard plans

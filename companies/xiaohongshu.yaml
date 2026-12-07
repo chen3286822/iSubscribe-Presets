@@ -1,0 +1,31 @@
+companies:
+  xiaohongshu:
+    zh: 小红书
+    en: Xiaohongshu
+    zh_sort: xiaohongshu
+    en_sort: xiaohongshu
+presets:
+- key: xiaohongshu_vip
+  name: 小红书会员
+  company: xiaohongshu
+  category: social
+  icon: sparkles
+  color: '#FF2442'
+  url: https://www.xiaohongshu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 小红书会员
+  - 薯队长会员
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: 小红书会员 连续包月
+  - label: 年卡
+    price: 128.0
+    unit: year
+    display_name: 小红书会员 年卡

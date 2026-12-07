@@ -1,0 +1,28 @@
+companies:
+  qianji:
+    zh: 钱迹
+    en: Qianji
+    zh_sort: qianji
+    en_sort: qianji
+presets:
+- key: qianji_vip
+  name: 钱迹 VIP
+  company: qianji
+  category: tools
+  icon: credit_card
+  color: '#F59E0B'
+  url: https://qianji.app
+  currency: CNY
+  unit: year
+  count: 1
+  price: 78.0
+  supports_stacked_tiers: false
+  aliases:
+  - 钱迹
+  - 随手记
+  - 鲨鱼记账
+  plans:
+  - label: 年卡
+    price: 78.0
+    unit: year
+    display_name: 钱迹 VIP 年卡

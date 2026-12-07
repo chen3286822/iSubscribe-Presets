@@ -1,0 +1,27 @@
+companies:
+  nayuki:
+    zh: 奈雪的茶
+    en: Nayuki
+    zh_sort: naixuedecha
+    en_sort: nayuki
+presets:
+- key: nayuki_membership
+  name: 奈雪的茶会员卡
+  company: nayuki
+  category: dining
+  icon: dining
+  color: '#76D7C4'
+  url: https://www.nayuki.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 奈雪会员
+  - 奈雪月卡
+  plans:
+  - label: 月卡
+    price: 25.0
+    unit: month
+    display_name: 奈雪的茶会员卡 月卡

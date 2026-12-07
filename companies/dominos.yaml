@@ -1,0 +1,27 @@
+companies:
+  dominos:
+    zh: 达美乐比萨
+    en: Domino's Pizza
+    zh_sort: dameile
+    en_sort: dominos pizza
+presets:
+- key: dominos_vip
+  name: 达美乐比萨会员
+  company: dominos
+  category: dining
+  icon: dining
+  color: '#006491'
+  url: https://www.dominos.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: false
+  aliases:
+  - 达美乐
+  - 达美乐会员
+  plans:
+  - label: 月卡
+    price: 19.0
+    unit: month
+    display_name: 达美乐比萨会员 月卡

@@ -1,0 +1,35 @@
+companies:
+  pupu:
+    zh: 朴朴超市
+    en: Pupu
+    zh_sort: pupu
+    en_sort: pupu
+presets:
+- key: pupu_vip
+  name: 朴朴超市会员
+  company: pupu
+  category: shopping
+  icon: bag
+  color: '#FF5722'
+  url: https://www.pupu.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - 朴朴会员
+  plans:
+  - label: 月卡
+    price: 20.0
+    unit: month
+    display_name: 朴朴超市会员 月卡
+  - label: 季卡
+    price: 58.0
+    unit: month
+    count: 3
+    display_name: 朴朴超市会员 季卡
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 朴朴超市会员 年卡
