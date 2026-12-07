@@ -1,0 +1,36 @@
+companies:
+  tantan:
+    zh: 探探
+    en: Tantan
+    zh_sort: tantan
+    en_sort: tantan
+presets:
+- key: tantan_vip
+  name: 探探 VIP
+  company: tantan
+  category: social
+  icon: social
+  color: '#E91E63'
+  url: https://tantanapp.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 探探
+  - Tantan
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 探探 VIP 连续包月
+  - label: 连续包季
+    price: 68.0
+    unit: month
+    count: 3
+    display_name: 探探 VIP 连续包季
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 探探 VIP 年卡

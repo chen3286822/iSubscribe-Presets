@@ -1,0 +1,32 @@
+companies:
+  maimemo:
+    zh: 墨墨背单词
+    en: MaiMemo
+    zh_sort: momobeidanci
+    en_sort: maimemo
+presets:
+- key: maimemo_vip
+  name: 墨墨背单词会员
+  company: maimemo
+  category: music-reading
+  icon: book
+  color: '#4A90E2'
+  url: https://www.maimemo.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 388.0
+  supports_stacked_tiers: false
+  aliases:
+  - 墨墨背单词
+  - 墨墨背单词VIP
+  plans:
+  - label: 半年卡
+    price: 238.0
+    unit: month
+    count: 6
+    display_name: 墨墨背单词会员 半年卡
+  - label: 年卡
+    price: 388.0
+    unit: year
+    display_name: 墨墨背单词会员 年卡

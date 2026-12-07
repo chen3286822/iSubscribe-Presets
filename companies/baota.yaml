@@ -1,0 +1,54 @@
+companies:
+  baota:
+    zh: 宝塔面板
+    en: Baota Panel
+    zh_sort: baota
+    en_sort: baota
+presets:
+- key: baota_professional
+  name: 宝塔面板专业版
+  company: baota
+  category: tools
+  icon: code
+  color: '#20A53A'
+  url: https://www.bt.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 1580.0
+  supports_stacked_tiers: false
+  aliases:
+  - 宝塔专业版
+  - BT面板专业版
+  plans:
+  - label: 专业版 月卡
+    price: 188.0
+    unit: month
+    display_name: 宝塔面板专业版 月卡
+  - label: 专业版 年卡
+    price: 1580.0
+    unit: year
+    display_name: 宝塔面板专业版 年卡
+- key: 1panel_pro
+  name: 1Panel 专业版
+  company: baota
+  category: tools
+  icon: code
+  color: '#007DFA'
+  url: https://1panel.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 388.0
+  supports_stacked_tiers: false
+  aliases:
+  - 1Panel Professional
+  plans:
+  - label: 专业版年卡
+    price: 388.0
+    unit: year
+    display_name: 1Panel 专业版 年卡
+  - label: 专业版永久
+    price: 1280.0
+    unit: once
+    display_name: 1Panel 专业版 永久授权

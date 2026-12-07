@@ -1,0 +1,31 @@
+companies:
+  shimo:
+    zh: 石墨
+    en: Shimo
+    zh_sort: shimo
+    en_sort: shimo
+presets:
+- key: shimo_docs
+  name: 石墨文档会员
+  company: shimo
+  category: tools
+  icon: doc
+  color: '#2062E6'
+  url: https://shimo.im/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 石墨文档高级版
+  - 石墨文档VIP
+  plans:
+  - label: 连续包月
+    price: 9.9
+    unit: month
+    display_name: 石墨文档高级版 连续包月
+  - label: 年卡
+    price: 180.0
+    unit: year
+    display_name: 石墨文档高级版 年卡

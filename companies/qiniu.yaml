@@ -1,0 +1,35 @@
+companies:
+  qiniu:
+    zh: 七牛云
+    en: Qiniu Cloud
+    zh_sort: qiniuyun
+    en_sort: qiniu
+presets:
+- key: qiniu_oss
+  name: 七牛云对象存储资源包
+  company: qiniu
+  category: cloud
+  icon: server
+  color: '#007AFF'
+  url: https://www.qiniu.com/products/kodo
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - 七牛云对象存储
+  - Kodo存储包
+  plans:
+  - label: 标准存储包 40GB/1年
+    price: 99.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 40GB/1年
+  - label: 标准存储包 100GB/1年
+    price: 238.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 100GB/1年
+  - label: 标准存储包 500GB/1年
+    price: 1150.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 500GB/1年

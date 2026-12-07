@@ -1,0 +1,31 @@
+companies:
+  codoon:
+    zh: 咕咚
+    en: Codoon
+    zh_sort: gudong
+    en_sort: codoon
+presets:
+- key: codoon_vip
+  name: 咕咚会员
+  company: codoon
+  category: fitness
+  icon: fitness
+  color: '#00BFFF'
+  url: https://www.codoon.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - 咕咚SVIP
+  - 咕咚运动会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 咕咚会员 连续包月
+  - label: 年卡
+    price: 149.0
+    unit: year
+    display_name: 咕咚会员 年卡

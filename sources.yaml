@@ -595,3 +595,172 @@ sources:
 - key: taptap_vip
   pricing_url: https://www.taptap.cn/
   region_note: CN CNY standard plans
+- key: xiaohongshu_member
+  pricing_url: https://www.xiaohongshu.com
+  app_store_id: '741292507'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qingju_card
+  pricing_url: https://www.didiglobal.com
+  region_note: CN CNY standard plans
+- key: tencent_start_cloud_game
+  pricing_url: https://start.qq.com
+  app_store_id: '6756707424'
+  country: cn
+  region_note: CN CNY standard plans
+- key: netease_cloud_game
+  pricing_url: https://cg.163.com
+  app_store_id: '1600879249'
+  country: cn
+  region_note: CN CNY standard plans
+- key: wuthering_waves_lunars_observer
+  pricing_url: https://mc.kurogames.com
+  region_note: CN CNY standard plans
+- key: honor_of_kings_battle_pass
+  pricing_url: https://pvp.qq.com/
+  app_store_id: '989673964'
+  country: cn
+  region_note: CN CNY standard plans
+- key: peacekeeper_elite_manual
+  pricing_url: https://gp.qq.com/
+  region_note: CN CNY standard plans
+- key: qq_svip
+  pricing_url: https://vip.qq.com/
+  app_store_id: '444934666'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qq_yellow_diamond
+  pricing_url: https://vip.qq.com/
+  app_store_id: '444934666'
+  country: cn
+  region_note: CN CNY standard plans
+- key: qq_green_diamond
+  pricing_url: https://y.qq.com/
+  region_note: CN CNY standard plans
+- key: huawei_cloud__l
+  pricing_url: https://www.huaweicloud.com/
+  region_note: CN CNY standard plans
+- key: volcengine_cloud_server
+  pricing_url: https://www.volcengine.com/
+  region_note: CN CNY standard plans
+- key: qiniu_oss
+  pricing_url: https://www.qiniu.com/products/kodo
+  region_note: CN CNY standard plans
+- key: upyun_cdn
+  pricing_url: https://www.upyun.com/products/cdn
+  region_note: CN CNY standard plans
+- key: baota_professional
+  pricing_url: https://www.bt.cn
+  app_store_id: '1513713028'
+  country: cn
+  region_note: CN CNY standard plans
+- key: 1panel_pro
+  pricing_url: https://1panel.cn
+  app_store_id: '6742480037'
+  country: cn
+  region_note: CN CNY standard plans
+- key: china_broadnet_5g
+  pricing_url: https://www.10999.com.cn
+  app_store_id: '583700738'
+  country: cn
+  region_note: CN CNY standard plans
+- key: great_wall_broadband
+  pricing_url: https://www.gwbn.com.cn
+  app_store_id: '1596195204'
+  country: cn
+  region_note: CN CNY standard plans
+- key: ali_small_phone
+  pricing_url: https://www.taobao.com
+  app_store_id: '922830198'
+  country: cn
+  region_note: CN CNY standard plans
+- key: mint_health_vip
+  pricing_url: https://www.boohee.com
+  app_store_id: '457856023'
+  country: cn
+  region_note: CN CNY standard plans
+- key: daily_yoga
+  pricing_url: https://www.dailyyoga.com.cn
+  app_store_id: '540679302'
+  country: cn
+  region_note: CN CNY standard plans
+- key: super_monkey_card
+  pricing_url: https://www.supermonkey.com.cn
+  app_store_id: '1527387482'
+  country: cn
+  region_note: CN CNY standard plans
+- key: codoon_vip
+  pricing_url: https://www.codoon.com
+  app_store_id: '453480684'
+  country: cn
+  region_note: CN CNY standard plans
+- key: baicizhan_vip
+  pricing_url: https://www.baicizhan.com
+  app_store_id: '557545298'
+  country: cn
+  region_note: CN CNY standard plans
+- key: maimemo_vip
+  pricing_url: https://www.maimemo.com
+  app_store_id: '888483369'
+  country: cn
+  region_note: CN CNY standard plans
+- key: shanbay_words
+  pricing_url: https://www.shanbay.com/
+  app_store_id: '698013609'
+  country: cn
+  region_note: CN CNY standard plans
+- key: bubei_words
+  pricing_url: https://bubei.com/
+  app_store_id: '698570469'
+  country: cn
+  region_note: CN CNY standard plans
+- key: eudic_pro
+  pricing_url: https://www.eudic.net/
+  app_store_id: '367278030'
+  country: cn
+  region_note: CN CNY standard plans
+- key: youdao_dict_vip
+  pricing_url: https://dict.youdao.com/
+  app_store_id: '353115739'
+  country: cn
+  region_note: CN CNY standard plans
+- key: liulishuo_vip
+  pricing_url: https://www.liulishuo.com/
+  app_store_id: '597364850'
+  country: cn
+  region_note: CN CNY standard plans
+- key: duolingo_super_cn
+  pricing_url: https://www.duolingo.com
+  app_store_id: '570060128'
+  country: cn
+  region_note: CN CNY standard plans
+- key: soul_super_xingren
+  pricing_url: https://www.soulapp.cn
+  app_store_id: '1032287195'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tantan_vip
+  pricing_url: https://tantanapp.com
+  app_store_id: '861891048'
+  country: cn
+  region_note: CN CNY standard plans
+- key: momo_vip
+  pricing_url: https://www.immomo.com
+  app_store_id: '448165862'
+  country: cn
+  region_note: CN CNY standard plans
+- key: douban_member
+  pricing_url: https://www.douban.com
+  app_store_id: '907002334'
+  country: cn
+  region_note: CN CNY standard plans
+- key: tencent_docs
+  pricing_url: https://docs.qq.com/
+  app_store_id: '1370780836'
+  country: cn
+  region_note: CN CNY standard plans
+- key: shimo_docs
+  pricing_url: https://shimo.im/
+  app_store_id: '1013727678'
+  country: cn
+  region_note: CN CNY standard plans

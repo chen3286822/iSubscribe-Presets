@@ -55,3 +55,23 @@ presets:
   - zql
   - zzz
   - mihoyo
+- key: wuthering_waves_lunars_observer
+  name: 鸣潮 月相观测卡
+  company: mihoyo
+  category: gaming
+  icon: game
+  color: '#333333'
+  url: https://mc.kurogames.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 鸣潮 月相观测卡
+  - 鸣潮月卡
+  plans:
+  - label: 月相观测卡
+    price: 30.0
+    unit: month
+    display_name: 鸣潮 月相观测卡

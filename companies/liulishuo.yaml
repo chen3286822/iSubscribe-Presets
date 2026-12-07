@@ -1,0 +1,31 @@
+companies:
+  liulishuo:
+    zh: 流利说英语会员
+    en: 流利说英语会员
+    zh_sort: liulishuo
+    en_sort: liulishuo
+presets:
+- key: liulishuo_vip
+  name: 流利说英语会员
+  company: liulishuo
+  category: music-reading
+  icon: book
+  color: '#F39C12'
+  url: https://www.liulishuo.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 398.0
+  supports_stacked_tiers: false
+  aliases:
+  - 英语流利说
+  - 流利说会员
+  plans:
+  - label: 连续包月
+    price: 48.0
+    unit: month
+    display_name: 流利说英语会员 连续包月
+  - label: 年卡
+    price: 398.0
+    unit: year
+    display_name: 流利说英语会员 年卡

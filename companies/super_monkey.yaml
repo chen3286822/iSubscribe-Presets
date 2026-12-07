@@ -1,0 +1,31 @@
+companies:
+  super_monkey:
+    zh: 超级猩猩
+    en: SuperMonkey
+    zh_sort: chaojixingxing
+    en_sort: supermonkey
+presets:
+- key: super_monkey_card
+  name: 超级猩猩超猩卡
+  company: super_monkey
+  category: fitness
+  icon: fitness
+  color: '#FFCC00'
+  url: https://www.supermonkey.com.cn
+  currency: CNY
+  unit: once
+  count: 1
+  price: 1000.0
+  supports_stacked_tiers: false
+  aliases:
+  - 超猩卡
+  - 超级猩猩充值卡
+  plans:
+  - label: 1000元面值
+    price: 1000.0
+    unit: once
+    display_name: 超级猩猩超猩卡 1000元面值
+  - label: 2000元面值
+    price: 2000.0
+    unit: once
+    display_name: 超级猩猩超猩卡 2000元面值
