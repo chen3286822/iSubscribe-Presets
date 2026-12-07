@@ -1,0 +1,31 @@
+companies:
+  wondershare_filmora_cn:
+    zh: 万兴喵影会员
+    en: 万兴喵影会员
+    zh_sort: wondershare_filmora_cn
+    en_sort: wondershare_filmora_cn
+presets:
+- key: wondershare_filmora_cn
+  name: 万兴喵影会员
+  company: wondershare_filmora_cn
+  category: entertainment
+  icon: film
+  color: '#FF5722'
+  url: https://miaoying.wondershare.cn/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 299.0
+  supports_stacked_tiers: false
+  aliases:
+  - 万兴喵影
+  - 喵影会员
+  plans:
+  - label: 年度会员
+    price: 299.0
+    unit: year
+    display_name: 万兴喵影会员 年度会员
+  - label: 永久买断
+    price: 599.0
+    unit: once
+    display_name: 万兴喵影会员 永久买断

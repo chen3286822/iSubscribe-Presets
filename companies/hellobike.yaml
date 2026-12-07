@@ -1,0 +1,27 @@
+companies:
+  hellobike:
+    zh: 哈啰
+    en: Hello
+    zh_sort: haluo
+    en_sort: hello
+presets:
+- key: hellobike_card
+  name: 哈啰单车月卡
+  company: hellobike
+  category: tools
+  icon: credit_card
+  color: '#12C889'
+  url: https://www.hellobike.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 哈啰月卡
+  - 哈啰单车骑行卡
+  plans:
+  - label: 30天卡
+    price: 25.0
+    unit: month
+    display_name: 哈啰单车月卡 30天卡

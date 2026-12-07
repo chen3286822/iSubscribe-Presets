@@ -1,0 +1,28 @@
+companies:
+  trip_com:
+    zh: 携程
+    en: Trip.com
+    zh_sort: xiecheng
+    en_sort: trip.com
+presets:
+- key: ctrip_super_vip
+  name: 携程超级会员
+  company: trip_com
+  category: shopping
+  icon: bag
+  color: '#0086F0'
+  url: https://www.trip.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 299.0
+  supports_stacked_tiers: false
+  aliases:
+  - 携程超级会员
+  - 携程黑钻
+  - 携程会员
+  plans:
+  - label: 超级会员年卡
+    price: 299.0
+    unit: year
+    display_name: 携程超级会员 年卡

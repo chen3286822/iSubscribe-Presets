@@ -335,3 +335,51 @@ presets:
     price: 198.0
     unit: year
     display_name: 微云会员 年卡
+- key: sogou_input_vip
+  name: 搜狗输入法会员
+  company: tencent
+  category: tools
+  icon: sparkles
+  color: '#3B82F6'
+  url: https://pinyin.sogou.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 98.0
+  supports_stacked_tiers: false
+  aliases:
+  - 搜狗输入法超级会员
+  - 搜狗输入法皮肤
+  plans:
+  - label: 连续包月
+    price: 12.0
+    unit: month
+    display_name: 搜狗输入法会员 连续包月
+  - label: 年卡
+    price: 98.0
+    unit: year
+    display_name: 搜狗输入法会员 年卡
+- key: tencent_game_accelerator
+  name: 腾讯网游加速器会员
+  company: tencent
+  category: gaming
+  icon: game
+  color: '#0052D9'
+  url: https://jiasu.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 腾讯网游加速器
+  - 腾讯加速器
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 腾讯网游加速器会员 连续包月
+  - label: 年卡
+    price: 268.0
+    unit: year
+    display_name: 腾讯网游加速器会员 年卡

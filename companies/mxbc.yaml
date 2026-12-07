@@ -1,0 +1,28 @@
+companies:
+  mxbc:
+    zh: 蜜雪冰城
+    en: Mixue
+    zh_sort: mixuebingcheng
+    en_sort: mixue
+presets:
+- key: mxbc_sweet_card
+  name: 蜜雪冰城甜蜜卡
+  company: mxbc
+  category: dining
+  icon: dining
+  color: '#E74C3C'
+  url: https://www.mxbc.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - 蜜雪冰城会员
+  - 甜蜜卡
+  - 蜜雪冰城月卡
+  plans:
+  - label: 月卡
+    price: 10.0
+    unit: month
+    display_name: 蜜雪冰城甜蜜卡 月卡

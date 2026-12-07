@@ -1,0 +1,28 @@
+companies:
+  starbucks:
+    zh: 星巴克
+    en: Starbucks
+    zh_sort: xingbake
+    en_sort: starbucks
+presets:
+- key: starbucks_membership
+  name: 星巴克 星享卡
+  company: starbucks
+  category: dining
+  icon: dining
+  color: '#006241'
+  url: https://www.starbucks.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 星巴克会员
+  - 星享卡
+  - 星巴克月卡
+  plans:
+  - label: 月卡
+    price: 30.0
+    unit: month
+    display_name: 星巴克 星享卡月卡

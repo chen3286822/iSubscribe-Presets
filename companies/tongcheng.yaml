@@ -1,0 +1,27 @@
+companies:
+  tongcheng:
+    zh: 同程旅行
+    en: Tongcheng Travel
+    zh_sort: tongchenglvxing
+    en_sort: tongcheng travel
+presets:
+- key: tongcheng_black_whale
+  name: 同程旅行黑鲸会员
+  company: tongcheng
+  category: shopping
+  icon: bag
+  color: '#2D62FF'
+  url: https://www.ly.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 同程黑鲸会员
+  - 同程旅行黑鲸会员
+  plans:
+  - label: 黑鲸会员年卡
+    price: 198.0
+    unit: year
+    display_name: 同程旅行黑鲸会员 年卡

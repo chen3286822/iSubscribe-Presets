@@ -276,3 +276,44 @@ presets:
     price: 188.0
     unit: year
     display_name: UC 网盘会员 年卡
+- key: xianyu_player_card
+  name: 闲鱼玩家卡
+  company: alibaba
+  category: shopping
+  icon: bag
+  color: '#FF6600'
+  url: https://2.taobao.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 闲鱼省心卖
+  - 闲鱼玩家卡
+  plans:
+  - label: 月卡
+    price: 30.0
+    unit: month
+    display_name: 闲鱼玩家卡 月卡
+- key: fliggy_saving_card
+  name: 飞猪省钱卡
+  company: alibaba
+  category: shopping
+  icon: bag
+  color: '#FF5000'
+  url: https://www.fliggy.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 29.9
+  supports_stacked_tiers: false
+  aliases:
+  - 飞猪省钱卡
+  - 飞猪F3
+  - 飞猪F4
+  plans:
+  - label: 省钱卡月卡
+    price: 29.9
+    unit: month
+    display_name: 飞猪省钱卡 月卡

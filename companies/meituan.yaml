@@ -21,3 +21,48 @@ presets:
   - mt
   - 外卖
   - 神会员
+- key: xiaoxiang_supermarket
+  name: 小象超市会员
+  company: meituan
+  category: shopping
+  icon: bag
+  color: '#FFC107'
+  url: https://i.meituan.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 小象超市
+  - 美团买菜会员
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: 小象超市会员 连续包月
+  - label: 季卡
+    price: 45.0
+    unit: month
+    count: 3
+    display_name: 小象超市会员 季卡
+- key: meituan_bike
+  name: 美团单车月卡
+  company: meituan
+  category: tools
+  icon: bag
+  color: '#FFC300'
+  url: https://i.meituan.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 美团骑行卡
+  - 美团单车月卡
+  plans:
+  - label: 30天卡
+    price: 25.0
+    unit: month
+    display_name: 美团单车月卡 30天卡

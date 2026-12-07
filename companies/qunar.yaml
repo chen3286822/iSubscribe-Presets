@@ -1,0 +1,27 @@
+companies:
+  qunar:
+    zh: 去哪儿
+    en: Qunar
+    zh_sort: qunaer
+    en_sort: qunar
+presets:
+- key: qunar_travel_card
+  name: 去哪儿旅行卡
+  company: qunar
+  category: shopping
+  icon: bag
+  color: '#3CC51F'
+  url: https://www.qunar.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - 去哪儿旅行卡
+  - 去哪儿超级卡
+  plans:
+  - label: 旅行卡年卡
+    price: 149.0
+    unit: year
+    display_name: 去哪儿旅行卡 年卡

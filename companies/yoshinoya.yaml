@@ -1,0 +1,27 @@
+companies:
+  yoshinoya:
+    zh: 吉野家
+    en: Yoshinoya
+    zh_sort: jiyingye
+    en_sort: yoshinoya
+presets:
+- key: yoshinoya_vip
+  name: 吉野家会员卡
+  company: yoshinoya
+  category: dining
+  icon: dining
+  color: '#F44336'
+  url: https://www.yoshinoya.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 10.0
+  supports_stacked_tiers: false
+  aliases:
+  - 吉野家
+  - 吉野家会员
+  plans:
+  - label: 月卡
+    price: 10.0
+    unit: month
+    display_name: 吉野家会员卡 月卡

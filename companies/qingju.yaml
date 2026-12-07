@@ -1,0 +1,27 @@
+companies:
+  qingju:
+    zh: 青桔
+    en: Qingju
+    zh_sort: qingju
+    en_sort: qingju
+presets:
+- key: qingju_bike
+  name: 青桔单车月卡
+  company: qingju
+  category: tools
+  icon: credit_card
+  color: '#2FC25B'
+  url: https://www.didiglobal.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 青桔骑行卡
+  - 青桔单车月卡
+  plans:
+  - label: 30天卡
+    price: 25.0
+    unit: month
+    display_name: 青桔单车月卡 30天卡

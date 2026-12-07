@@ -1,0 +1,30 @@
+companies:
+  gaoding:
+    zh: 稿定设计
+    en: Gaoding
+    zh_sort: gaodingsheji
+    en_sort: gaoding
+presets:
+- key: gaoding
+  name: 稿定设计会员
+  company: gaoding
+  category: tools
+  icon: palette
+  color: '#2F80ED'
+  url: https://www.gaoding.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 399.0
+  supports_stacked_tiers: false
+  aliases:
+  - 稿定设计VIP
+  plans:
+  - label: 连续包月
+    price: 45.0
+    unit: month
+    display_name: 稿定设计会员 连续包月
+  - label: 年卡
+    price: 399.0
+    unit: year
+    display_name: 稿定设计会员 年卡

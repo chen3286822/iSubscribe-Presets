@@ -1,0 +1,36 @@
+companies:
+  xunyou:
+    zh: 迅游
+    en: Xunyou
+    zh_sort: xunyou
+    en_sort: xunyou
+presets:
+- key: xunyou_accelerator
+  name: 迅游加速器会员
+  company: xunyou
+  category: gaming
+  icon: game
+  color: '#FF6600'
+  url: https://www.xunyou.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 迅游加速器
+  - 迅游VIP
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 迅游加速器会员 连续包月
+  - label: 季卡
+    price: 88.0
+    unit: month
+    count: 3
+    display_name: 迅游加速器会员 季卡
+  - label: 年卡
+    price: 268.0
+    unit: year
+    display_name: 迅游加速器会员 年卡

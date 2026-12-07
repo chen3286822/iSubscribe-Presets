@@ -1,0 +1,36 @@
+companies:
+  leigod:
+    zh: 雷神加速器
+    en: Leigod
+    zh_sort: leishen
+    en_sort: leigod
+presets:
+- key: leigod_time_card
+  name: 雷神加速器时长包
+  company: leigod
+  category: network
+  icon: wifi
+  color: '#1E88E5'
+  url: https://www.leigod.com
+  currency: CNY
+  unit: once
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - 雷神加速器
+  - 雷神时长包
+  plans:
+  - label: 季度卡
+    price: 99.0
+    unit: month
+    display_name: 雷神加速器 季度卡
+  - label: 半年卡
+    price: 169.0
+    unit: month
+    count: 6
+    display_name: 雷神加速器 半年卡
+  - label: 年卡
+    price: 279.0
+    unit: year
+    display_name: 雷神加速器 年卡
