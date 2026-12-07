@@ -17,9 +17,13 @@ on:
         required: true
         default: '50'
       batch_size:
-        description: 'Services per LLM request (default 8)'
+        description: 'Services per LLM request (default 5)'
         required: true
-        default: '8'
+        default: '5'
+      delay:
+        description: 'Seconds to wait between LLM requests (default 4)'
+        required: true
+        default: '4'
       enrich_appstore:
         description: 'Lookup Apple App Store IDs and register into sources.yaml'
         type: boolean
@@ -68,6 +72,7 @@ jobs:
             --catalog "${{ github.event.inputs.catalog }}" \
             --limit "${{ github.event.inputs.limit }}" \
             --batch-size "${{ github.event.inputs.batch_size }}" \
+            --delay "${{ github.event.inputs.delay }}" \
             $EXTRA_FLAGS \
             --report expand_report.md
 

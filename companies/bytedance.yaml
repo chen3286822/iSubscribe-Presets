@@ -52,26 +52,6 @@ presets:
   - 汽水
   - qs
   - 抖音音乐
-- key: hailuo_ai
-  name: 海螺 AI
-  company: bytedance
-  category: ai
-  icon: sparkles
-  color: '#10B981'
-  url: https://hailuoai.com
-  currency: CNY
-  unit: month
-  count: 1
-  price: 59.0
-  supports_stacked_tiers: false
-  aliases:
-  - 海螺AI
-  - MiniMax
-  - 海螺视频
-  plans:
-  - label: 基础会员
-    price: 59.0
-    display_name: 海螺AI基础会员月付
 - key: jimeng
   name: 即梦 AI
   company: bytedance
@@ -91,16 +71,20 @@ presets:
   plans:
   - label: 基础会员
     price: 63.0
-    display_name: 基础会员 (折算月付)
+    unit: month
+    display_name: 即梦 AI 基础会员
   - label: 标准会员
     price: 190.0
-    display_name: 标准会员 (折算月付)
+    unit: month
+    display_name: 即梦 AI 标准会员
   - label: 高级会员
     price: 409.0
-    display_name: 高级会员 (折算月付)
+    unit: month
+    display_name: 即梦 AI 高级会员
   - label: 超级会员
     price: 1667.0
-    display_name: 超级会员 (折算月付)
+    unit: month
+    display_name: 即梦 AI 超级会员
 - key: douyin_lite_drama
   name: 抖音极速/短剧会员
   company: bytedance
@@ -119,7 +103,9 @@ presets:
   plans:
   - label: 连续包月
     price: 19.9
-    display_name: 短剧VIP连续包月
+    unit: month
+    display_name: 抖音短剧 VIP 连续包月
   - label: 连续包年
     price: 168.0
-    display_name: 短剧VIP连续包年
+    unit: year
+    display_name: 抖音短剧 VIP 连续包年

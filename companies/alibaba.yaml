@@ -204,9 +204,7 @@ presets:
   - Qwen
   - 通义千问会员
   plans:
-  - label: 个人版首月
-    price: 29.9
-    display_name: 个人版首月优惠
   - label: 个人版
     price: 59.0
-    display_name: 个人版月付
+    unit: month
+    display_name: 通义千问 个人版

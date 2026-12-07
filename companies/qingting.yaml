@@ -1,0 +1,35 @@
+companies:
+  qingting:
+    zh: 蜻蜓 FM
+    en: Qingting FM
+    zh_sort: qingting
+    en_sort: qingting
+presets:
+- key: qingting_fm
+  name: 蜻蜓 FM 会员
+  company: qingting
+  category: music-reading
+  icon: music
+  color: '#FF6600'
+  url: https://www.qingting.fm/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 蜻蜓FM
+  - 蜻蜓FM会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 蜻蜓 FM 连续包月
+  - label: VIP 月卡
+    price: 25.0
+    unit: month
+    display_name: 蜻蜓 FM VIP 月卡
+  - label: VIP 年卡
+    price: 198.0
+    unit: year
+    display_name: 蜻蜓 FM VIP 年卡

@@ -23,7 +23,9 @@ presets:
   plans:
   - label: 连续包月
     price: 25.0
-    display_name: 连续包月
+    unit: month
+    display_name: 央视频会员 连续包月
   - label: 连续包年
     price: 238.0
-    display_name: 连续包年
+    unit: year
+    display_name: 央视频会员 连续包年

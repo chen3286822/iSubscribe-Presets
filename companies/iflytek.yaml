@@ -1,0 +1,26 @@
+companies:
+  iflytek:
+    zh: 科大讯飞
+    en: iFLYTEK
+    zh_sort: kedaxunfei
+    en_sort: iflytek
+presets:
+- key: xunfei_xinghuo
+  name: 讯飞星火
+  company: iflytek
+  category: ai
+  icon: sparkles
+  color: '#0052D9'
+  url: https://xinghuo.xfyun.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 讯飞星火
+  - 星火大模型
+  plans:
+  - label: 标准会员
+    price: 59.0
+    display_name: 讯飞星火会员

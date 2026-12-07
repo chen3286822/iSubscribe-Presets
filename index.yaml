@@ -30,6 +30,8 @@ includes:
 - companies/github.yaml
 - companies/google.yaml
 - companies/hupu.yaml
+- companies/iflytek.yaml
+- companies/intsig.yaml
 - companies/iqiyi.yaml
 - companies/jd.yaml
 - companies/jianguoyun.yaml
@@ -37,13 +39,16 @@ includes:
 - companies/kfc.yaml
 - companies/kingsoft.yaml
 - companies/leoao.yaml
+- companies/lizhi.yaml
 - companies/luckin.yaml
 - companies/mango_tv.yaml
 - companies/mcdonalds.yaml
 - companies/meituan.yaml
+- companies/metaso.yaml
 - companies/microsoft.yaml
 - companies/midjourney.yaml
 - companies/mihoyo.yaml
+- companies/minimax.yaml
 - companies/moonshot.yaml
 - companies/netease.yaml
 - companies/netflix.yaml
@@ -54,9 +59,11 @@ includes:
 - companies/pinduoduo.yaml
 - companies/pizzahut.yaml
 - companies/proton.yaml
+- companies/qingting.yaml
 - companies/raycast.yaml
 - companies/sams_club.yaml
 - companies/setapp.yaml
+- companies/sohu.yaml
 - companies/sony.yaml
 - companies/spotify.yaml
 - companies/tailscale.yaml
@@ -66,3 +73,4 @@ includes:
 - companies/ximalaya.yaml
 - companies/xunji.yaml
 - companies/zhihu.yaml
+- companies/zhipu.yaml

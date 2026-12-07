@@ -1,0 +1,26 @@
+companies:
+  metaso:
+    zh: 秘塔科技
+    en: Metaso
+    zh_sort: mita
+    en_sort: metaso
+presets:
+- key: metaso
+  name: 秘塔 AI 搜索
+  company: metaso
+  category: ai
+  icon: search
+  color: '#4F46E5'
+  url: https://metaso.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 49.0
+  supports_stacked_tiers: false
+  aliases:
+  - 秘塔AI搜索
+  - 秘塔搜索
+  plans:
+  - label: VIP 会员
+    price: 49.0
+    display_name: 秘塔 AI 搜索 VIP

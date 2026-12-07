@@ -1,0 +1,35 @@
+companies:
+  lizhi:
+    zh: 荔枝
+    en: Lizhi
+    zh_sort: lizhi
+    en_sort: lizhi
+presets:
+- key: lizhi_podcast
+  name: 荔枝播客会员
+  company: lizhi
+  category: music-reading
+  icon: music
+  color: '#E53935'
+  url: https://www.lizhi.fm/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 荔枝播客
+  - 荔枝FM
+  plans:
+  - label: 连续包月
+    price: 12.0
+    unit: month
+    display_name: 荔枝播客 连续包月
+  - label: VIP 月卡
+    price: 18.0
+    unit: month
+    display_name: 荔枝播客 VIP 月卡
+  - label: VIP 年卡
+    price: 148.0
+    unit: year
+    display_name: 荔枝播客 VIP 年卡

@@ -1,0 +1,31 @@
+companies:
+  sohu:
+    zh: 搜狐
+    en: Sohu
+    zh_sort: souhu
+    en_sort: sohu
+presets:
+- key: sohu_video
+  name: 搜狐视频会员
+  company: sohu
+  category: entertainment
+  icon: film
+  color: '#FF6600'
+  url: https://tv.sohu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - 搜狐视频
+  - 搜狐视频黄金会员
+  plans:
+  - label: 连续包月
+    price: 20.0
+    unit: month
+    display_name: 搜狐视频黄金会员 连续包月
+  - label: 连续包年
+    price: 198.0
+    unit: year
+    display_name: 搜狐视频黄金会员 连续包年

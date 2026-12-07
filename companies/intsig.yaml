@@ -1,0 +1,31 @@
+companies:
+  intsig:
+    zh: 合合信息 (扫描全能王)
+    en: IntSig (CamScanner)
+    zh_sort: hehe
+    en_sort: intsig
+presets:
+- key: camscanner
+  name: 扫描全能王 CamScanner
+  company: intsig
+  category: tools
+  icon: doc
+  color: '#1296DB'
+  url: https://www.camscanner.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 扫描全能王
+  - CamScanner
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 扫描全能王 VIP 连续包月
+  - label: 连续包年
+    price: 288.0
+    unit: year
+    display_name: 扫描全能王 VIP 连续包年

@@ -54,7 +54,9 @@ presets:
   plans:
   - label: 连续包月
     price: 35.0
-    display_name: 体育会员连续包月
+    unit: month
+    display_name: 爱奇艺体育会员 连续包月
   - label: 连续包年
     price: 318.0
-    display_name: 体育会员连续包年
+    unit: year
+    display_name: 爱奇艺体育会员 连续包年

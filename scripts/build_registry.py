@@ -25,6 +25,21 @@ DIST_MANIFEST = DIST_DIR / "manifest.json"
 VALID_UNITS = {"day", "week", "month", "year", "once"}
 HEX_COLOR_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 CURRENCY_RE = re.compile(r"^[A-Z]{3}$")
+ANNUAL_HINT_RE = re.compile(r"(年卡|包年|年付|\bannual\b|\byearly\b)", re.IGNORECASE)
+MONTHLY_HINT_RE = re.compile(r"(月卡|包月|月付|\bmonthly\b)", re.IGNORECASE)
+BARE_DISPLAY_NAMES = {
+    "连续包月",
+    "连续包年",
+    "包月",
+    "包年",
+    "月卡",
+    "年卡",
+    "季卡",
+    "vip月卡",
+    "vip年卡",
+    "vip连续包月",
+    "vip连续包年",
+}
 
 
 class CleanYamlDumper(yaml.SafeDumper):
@@ -71,9 +86,22 @@ def validate_preset_item(
         errors.append(f"{source_label} ({key}): missing non-empty 'name'")
 
     company = str(preset.get("company", "generic")).strip() or "generic"
+    url = str(preset.get("url", "")).strip()
+    if company == "generic" and url:
+        errors.append(
+            f"{source_label} ({key}): branded services with url '{url}' must not use company 'generic'"
+        )
     if company != "generic" and company not in companies:
         errors.append(
             f"{source_label} ({key}): company '{company}' is not defined in companies"
+        )
+
+    tiers = preset.get("tiers") or []
+    if preset.get("supports_stacked_tiers") is True and (
+        not isinstance(tiers, list) or len(tiers) < 2
+    ):
+        errors.append(
+            f"{source_label} ({key}): supports_stacked_tiers=true requires at least 2 tiers"
         )
 
     unit = str(preset.get("unit", "month")).strip()
@@ -136,6 +164,22 @@ def validate_preset_item(
             ):
                 errors.append(
                     f"{source_label} ({key}): plans[{idx}] invalid currency '{plan['currency']}'"
+                )
+
+            eff_unit = str(plan.get("unit") or unit).strip()
+            dn = str(plan.get("display_name") or plan.get("displayName") or "").strip()
+            hint_text = f"{label} {dn}"
+            if ANNUAL_HINT_RE.search(hint_text) and eff_unit != "year":
+                errors.append(
+                    f"{source_label} ({key}): plans[{idx}] '{label}' indicates annual billing but effective unit is '{eff_unit}'"
+                )
+            elif MONTHLY_HINT_RE.search(hint_text) and eff_unit != "month":
+                errors.append(
+                    f"{source_label} ({key}): plans[{idx}] '{label}' indicates monthly billing but effective unit is '{eff_unit}'"
+                )
+            if dn and dn.lower().replace(" ", "") in BARE_DISPLAY_NAMES:
+                errors.append(
+                    f"{source_label} ({key}): plans[{idx}] display_name '{dn}' must include the brand/service name"
                 )
 
     return errors

@@ -1,0 +1,26 @@
+companies:
+  zhipu:
+    zh: 智谱 AI
+    en: Zhipu AI
+    zh_sort: zhipu
+    en_sort: zhipu
+presets:
+- key: zhipu_qingyan
+  name: 智谱清言
+  company: zhipu
+  category: ai
+  icon: sparkles
+  color: '#3B82F6'
+  url: https://chatglm.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 50.0
+  supports_stacked_tiers: false
+  aliases:
+  - 智谱清言
+  - ChatGLM
+  plans:
+  - label: 会员月卡
+    price: 50.0
+    display_name: 智谱清言会员月卡

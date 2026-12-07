@@ -1,0 +1,27 @@
+companies:
+  minimax:
+    zh: MiniMax (海螺)
+    en: MiniMax
+    zh_sort: minimax
+    en_sort: minimax
+presets:
+- key: hailuo_ai
+  name: 海螺 AI
+  company: minimax
+  category: ai
+  icon: sparkles
+  color: '#10B981'
+  url: https://hailuoai.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 海螺AI
+  - MiniMax
+  - 海螺视频
+  plans:
+  - label: 基础会员
+    price: 59.0
+    display_name: 海螺 AI 基础会员

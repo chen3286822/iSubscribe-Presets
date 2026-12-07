@@ -2,7 +2,7 @@ companies:
   '115':
     zh: 115网盘
     en: '115'
-    zh_sort: yiyao
+    zh_sort: '115'
     en_sort: '115'
 presets:
 - key: 115_vip
@@ -16,14 +16,16 @@ presets:
   unit: year
   count: 1
   price: 500.0
-  supports_stacked_tiers: true
+  supports_stacked_tiers: false
   aliases:
   - 115网盘
   - 115VIP
   plans:
   - label: 连续包月
     price: 40.0
-    display_name: VIP 连续包月
-  - label: 包年VIP
+    unit: month
+    display_name: 115 网盘 VIP 连续包月
+  - label: 包年 VIP
     price: 500.0
-    display_name: VIP 年卡
+    unit: year
+    display_name: 115 网盘 VIP 年卡

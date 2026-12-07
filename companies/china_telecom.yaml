@@ -44,14 +44,16 @@ presets:
   unit: month
   count: 1
   price: 19.0
-  supports_stacked_tiers: true
+  supports_stacked_tiers: false
   aliases:
   - 天翼云盘
   - 中国电信云盘
   plans:
   - label: 黄金会员月卡
     price: 19.0
-    display_name: 黄金会员（月）
+    unit: month
+    display_name: 天翼云盘 黄金会员月卡
   - label: 黄金会员年卡
     price: 199.0
-    display_name: 黄金会员（年）
+    unit: year
+    display_name: 天翼云盘 黄金会员年卡

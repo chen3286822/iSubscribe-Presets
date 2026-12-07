@@ -18,8 +18,17 @@ from typing import Any
 
 import yaml
 
-from build_registry import dump_yaml, load_and_validate_registry, validate_preset_item
+from build_registry import (
+    ANNUAL_HINT_RE,
+    BARE_DISPLAY_NAMES,
+    MONTHLY_HINT_RE,
+    dump_yaml,
+    load_and_validate_registry,
+    validate_preset_item,
+)
 from check_updates import USER_AGENT, fetch_url_text
+
+QUARTERLY_HINT_RE = re.compile(r"(季卡|包季|\bquarterly\b)", re.IGNORECASE)
 
 
 REGISTRY_DIR = Path(__file__).resolve().parents[1]
@@ -169,10 +178,12 @@ def call_llm_batch(
         f"Allowed icons: {', '.join(VALID_ICONS)}.\n"
         "Allowed units: day, week, month, year, once.\n"
         "Rules:\n"
-        "1. Reuse an existing company_key from existing_companies whenever the service belongs to that company.\n"
-        "2. For region='cn', prefer CNY and Mainland China official pricing; for region='global', prefer USD/HKD/EUR standard list pricing.\n"
-        "3. Include realistic current plans[] (up to 4 common consumer tiers) whenever the service has multiple tiers.\n"
-        "4. Return STRICT JSON ONLY matching:\n"
+        "1. Only reuse an existing company_key from existing_companies if the service is TRULY owned by that parent company. NEVER force an unrelated brand into an existing company, and NEVER put branded services into 'generic'.\n"
+        "2. For region='cn', prefer CNY and Mainland China official list pricing; for region='global', prefer USD/HKD/EUR standard list pricing. Do NOT include temporary first-month promo/trial discount plans.\n"
+        "3. Include realistic standard plans[] (up to 4 common tiers). Whenever a plan's billing cycle differs from the outer preset unit (e.g., an annual plan inside a monthly preset), you MUST explicitly set `unit: \"year\"` (or `\"month\"`) on that plan!\n"
+        "4. Every plan's `display_name` MUST include the brand/service name (e.g. '小宇宙播客会员 年卡', NEVER bare '连续包月' or 'VIP年卡').\n"
+        "5. Set `supports_stacked_tiers: false` unless the service genuinely has >=2 stacked hierarchical membership tiers (e.g. SVIP containing VIP) AND you provide those tiers in `tiers[]`.\n"
+        "6. Return STRICT JSON ONLY matching:\n"
         '{"items": [\n'
         "  {\n"
         '    "company_key": "lowercase_snake_id",\n'
@@ -191,7 +202,7 @@ def call_llm_batch(
         '      "price": 10.0,\n'
         '      "supports_stacked_tiers": false,\n'
         '      "aliases": ["alias1", "alias2"],\n'
-        '      "plans": [{"label": "Pro", "price": 10.0, "display_name": "..."}]\n'
+        '      "plans": [{"label": "连续包月", "price": 18.0, "unit": "month", "display_name": "服务名 连续包月"}, {"label": "年卡", "price": 168.0, "unit": "year", "display_name": "服务名 年卡"}]\n'
         "    }\n"
         "  }\n"
         "]}"
@@ -230,7 +241,8 @@ def call_llm_batch(
     payload = json.dumps(body_obj).encode("utf-8")
     last_exc: Exception | None = None
     body: dict[str, Any] | None = None
-    for attempt in range(3):
+    backoff_delays = [6, 14, 28]
+    for attempt in range(4):
         req = urllib.request.Request(
             endpoint,
             data=payload,
@@ -247,14 +259,18 @@ def call_llm_batch(
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:350]
             last_exc = RuntimeError(f"HTTP {exc.code}: {detail}")
-            if exc.code in {429, 503} and attempt < 2:
-                time.sleep(5 * (attempt + 1))
+            if exc.code in {429, 503} and attempt < 3:
+                wait_s = backoff_delays[attempt]
+                print(f"  Retrying batch after HTTP {exc.code} in {wait_s}s...")
+                time.sleep(wait_s)
                 continue
             raise last_exc from exc
         except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
             last_exc = exc
-            if attempt < 2:
-                time.sleep(5 * (attempt + 1))
+            if attempt < 3:
+                wait_s = backoff_delays[attempt]
+                print(f"  Retrying batch after {type(exc).__name__} in {wait_s}s...")
+                time.sleep(wait_s)
                 continue
             raise
 
@@ -270,6 +286,52 @@ def call_llm_batch(
     if isinstance(parsed, dict) and "preset" in parsed:
         return [parsed]
     return []
+
+
+def call_llm_batch_with_split(
+    *,
+    api_key: str,
+    base_url: str,
+    model: str,
+    batch_items: list[dict[str, str]],
+    existing_company_keys: list[str],
+    delay: float,
+) -> tuple[list[dict[str, Any]], int]:
+    """Calls call_llm_batch; if a larger batch fails after retries, splits into sub-batches of 2."""
+    try:
+        items = call_llm_batch(
+            api_key=api_key,
+            base_url=base_url,
+            model=model,
+            batch_items=batch_items,
+            existing_company_keys=existing_company_keys,
+        )
+        return items, 0
+    except Exception as exc:
+        if len(batch_items) < 4:
+            print(f"  WARN: Batch LLM call failed: {exc}")
+            return [], len(batch_items)
+        print(f"  WARN: Batch of {len(batch_items)} failed ({exc}); splitting into sub-batches of 2...")
+        collected: list[dict[str, Any]] = []
+        failed = 0
+        for sub_start in range(0, len(batch_items), 2):
+            sub_chunk = batch_items[sub_start : sub_start + 2]
+            if delay > 0:
+                time.sleep(delay)
+            try:
+                collected.extend(
+                    call_llm_batch(
+                        api_key=api_key,
+                        base_url=base_url,
+                        model=model,
+                        batch_items=sub_chunk,
+                        existing_company_keys=existing_company_keys,
+                    )
+                )
+            except Exception as sub_exc:
+                print(f"  WARN: Sub-batch failed ({', '.join(x['name'] for x in sub_chunk)}): {sub_exc}")
+                failed += len(sub_chunk)
+        return collected, failed
 
 
 def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
@@ -300,6 +362,14 @@ def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
     except (TypeError, ValueError):
         out["price"] = 0.0
 
+    tiers = out.get("tiers")
+    if isinstance(tiers, list) and len(tiers) >= 2:
+        out["tiers"] = [str(t).strip() for t in tiers if str(t).strip()]
+        out["supports_stacked_tiers"] = len(out["tiers"]) >= 2
+    else:
+        out.pop("tiers", None)
+        out["supports_stacked_tiers"] = False
+
     clean_plans = []
     for pl in out.get("plans") or []:
         if not isinstance(pl, dict):
@@ -314,16 +384,33 @@ def sanitize_preset(preset: dict[str, Any], company_key: str) -> dict[str, Any]:
         p_out: dict[str, Any] = {"label": label, "price": p_price}
         if pl.get("currency"):
             p_out["currency"] = str(pl["currency"]).strip().upper()[:3]
+
+        raw_dn = str(pl.get("display_name") or pl.get("displayName") or "").strip()
+        hint_text = f"{label} {raw_dn}"
         if pl.get("unit") in {"day", "week", "month", "year", "once"}:
             p_out["unit"] = pl["unit"]
-        if pl.get("count") is not None:
+        elif ANNUAL_HINT_RE.search(hint_text):
+            p_out["unit"] = "year"
+        elif QUARTERLY_HINT_RE.search(hint_text):
+            p_out["unit"] = "month"
+            p_out["count"] = 3
+        elif MONTHLY_HINT_RE.search(hint_text):
+            p_out["unit"] = "month"
+        else:
+            p_out["unit"] = out["unit"]
+
+        if pl.get("count") is not None and "count" not in p_out:
             try:
                 p_out["count"] = max(1, int(pl["count"]))
             except (TypeError, ValueError):
                 pass
-        dn = pl.get("display_name") or pl.get("displayName")
-        if dn:
-            p_out["display_name"] = str(dn).strip()
+
+        if raw_dn:
+            if raw_dn.lower().replace(" ", "") in BARE_DISPLAY_NAMES:
+                svc_name = str(out.get("name", "")).strip()
+                p_out["display_name"] = f"{svc_name} {raw_dn}".strip() if svc_name else raw_dn
+            else:
+                p_out["display_name"] = raw_dn
         clean_plans.append(p_out)
     if clean_plans:
         out["plans"] = clean_plans
@@ -376,14 +463,14 @@ def main() -> int:
     parser.add_argument(
         "--batch-size",
         type=int,
-        default=8,
-        help="Services generated per LLM request (default: 8)",
+        default=5,
+        help="Services generated per LLM request (default: 5)",
     )
     parser.add_argument(
         "--delay",
         type=float,
-        default=3.0,
-        help="Seconds to wait between LLM batch calls (default: 3.0)",
+        default=4.0,
+        help="Seconds to wait between LLM batch calls (default: 4.0)",
     )
     parser.add_argument(
         "--enrich-appstore",
@@ -457,17 +544,16 @@ def main() -> int:
             f"Generating batch {start // batch_size + 1} "
             f"({len(chunk)} items: {', '.join(x['name'] for x in chunk)})..."
         )
-        try:
-            generated_items = call_llm_batch(
-                api_key=api_key,
-                base_url=base_url,
-                model=model,
-                batch_items=chunk,
-                existing_company_keys=sorted(existing_companies.keys()),
-            )
-        except Exception as exc:
-            print(f"  WARN: Batch LLM call failed: {exc}")
-            failed_count += len(chunk)
+        generated_items, sub_failed = call_llm_batch_with_split(
+            api_key=api_key,
+            base_url=base_url,
+            model=model,
+            batch_items=chunk,
+            existing_company_keys=sorted(existing_companies.keys()),
+            delay=args.delay,
+        )
+        failed_count += sub_failed
+        if not generated_items:
             continue
 
         batch_by_company: dict[Path, dict[str, Any]] = {}
@@ -483,9 +569,18 @@ def main() -> int:
                     failed_count += 1
                     continue
 
+                if c_key == "generic" and str(raw_preset.get("url", "")).strip():
+                    raw_k = re.sub(
+                        r"[^a-z0-9_]+",
+                        "_",
+                        str(raw_preset.get("key", "")).strip().lower(),
+                    ).strip("_")
+                    c_key = re.sub(r"_(vip|svip|pro|plus|membership)$", "", raw_k) or raw_k
+
                 c_info = g.get("company_info")
-                if not isinstance(c_info, dict):
-                    c_info = {"zh": c_key, "en": c_key}
+                if not isinstance(c_info, dict) or c_key != str(g.get("company_key", "")).strip().lower():
+                    svc_label = str(raw_preset.get("name") or c_key).strip()
+                    c_info = {"zh": svc_label, "en": svc_label}
                 c_info_clean = {
                     "zh": str(c_info.get("zh") or c_info.get("en") or c_key).strip(),
                     "en": str(c_info.get("en") or c_info.get("zh") or c_key).strip(),
