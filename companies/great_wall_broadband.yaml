@@ -1,0 +1,26 @@
+companies:
+  great_wall_broadband:
+    zh: 长城宽带
+    en: Great Wall Broadband
+    zh_sort: changchengkuandai
+    en_sort: great_wall_broadband
+presets:
+- key: great_wall_broadband
+  name: 长城宽带 / 鹏博士宽带
+  company: great_wall_broadband
+  category: network
+  icon: wifi
+  color: '#005BAC'
+  url: https://www.gwbn.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 600.0
+  supports_stacked_tiers: false
+  aliases:
+  - 鹏博士宽带
+  plans:
+  - label: 包年套餐
+    price: 600.0
+    unit: year
+    display_name: 长城宽带 包年套餐

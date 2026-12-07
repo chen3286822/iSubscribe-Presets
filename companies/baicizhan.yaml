@@ -1,0 +1,55 @@
+companies:
+  baicizhan:
+    zh: 百词斩
+    en: Baicizhan
+    zh_sort: baicizhan
+    en_sort: baicizhan
+presets:
+- key: baicizhan_vip
+  name: 百词斩会员
+  company: baicizhan
+  category: music-reading
+  icon: book
+  color: '#FF6B6B'
+  url: https://www.baicizhan.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 百词斩
+  - 百词斩VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 百词斩会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 百词斩会员 年卡
+- key: bubei_words
+  name: 不背单词会员
+  company: baicizhan
+  category: music-reading
+  icon: book
+  color: '#2ECC71'
+  url: https://bubei.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 148.0
+  supports_stacked_tiers: false
+  aliases:
+  - 不背单词
+  - 不背单词VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 不背单词 连续包月
+  - label: 年卡
+    price: 148.0
+    unit: year
+    display_name: 不背单词 年卡

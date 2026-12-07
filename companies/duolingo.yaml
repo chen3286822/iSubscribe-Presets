@@ -1,0 +1,31 @@
+companies:
+  duolingo:
+    zh: 多邻国
+    en: Duolingo
+    zh_sort: duolinguo
+    en_sort: duolingo
+presets:
+- key: duolingo_super_cn
+  name: 多邻国 Super
+  company: duolingo
+  category: ai
+  icon: brain
+  color: '#58CC02'
+  url: https://www.duolingo.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 368.0
+  supports_stacked_tiers: false
+  aliases:
+  - Duolingo Super
+  - 多邻国高级版
+  plans:
+  - label: 个人年卡
+    price: 368.0
+    unit: year
+    display_name: 多邻国 Super 个人年卡
+  - label: 家庭年卡
+    price: 498.0
+    unit: year
+    display_name: 多邻国 Super 家庭年卡

@@ -317,3 +317,22 @@ presets:
     price: 29.9
     unit: month
     display_name: 飞猪省钱卡 月卡
+- key: ali_small_phone
+  name: 阿里小号
+  company: alibaba
+  category: telecom
+  icon: phone
+  color: '#FF6A00'
+  url: https://www.taobao.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 35.0
+  supports_stacked_tiers: false
+  aliases:
+  - 移动和多号
+  plans:
+  - label: 年费套餐
+    price: 35.0
+    unit: year
+    display_name: 阿里小号 年费套餐

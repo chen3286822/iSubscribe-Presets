@@ -1,0 +1,37 @@
+companies:
+  momo:
+    zh: 陌陌
+    en: Momo
+    zh_sort: momo
+    en_sort: momo
+presets:
+- key: momo_vip
+  name: 陌陌会员
+  company: momo
+  category: social
+  icon: social
+  color: '#FF7700'
+  url: https://www.immomo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 陌陌
+  - Momo
+  - 陌陌会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 陌陌会员 连续包月
+  - label: 半年卡
+    price: 158.0
+    unit: month
+    count: 6
+    display_name: 陌陌会员 半年卡
+  - label: 年卡
+    price: 288.0
+    unit: year
+    display_name: 陌陌会员 年卡

@@ -44,6 +44,11 @@ companies:
     en: Apple
     zh_sort: apple
     en_sort: apple
+  baicizhan:
+    zh: 百词斩
+    en: Baicizhan
+    zh_sort: baicizhan
+    en_sort: baicizhan
   baidu:
     zh: 百度
     en: Baidu
@@ -54,6 +59,11 @@ companies:
     en: Baimiao
     zh_sort: baimiao
     en_sort: baimiao
+  baota:
+    zh: 宝塔面板
+    en: Baota Panel
+    zh_sort: baota
+    en_sort: baota
   bilibili:
     zh: 哔哩哔哩 (B站)
     en: Bilibili
@@ -89,6 +99,11 @@ companies:
     en: CHAGEE
     zh_sort: bawangchaji
     en_sort: chagee
+  china_broadnet:
+    zh: 中国广电
+    en: China Broadnet
+    zh_sort: zhongguoguangdian
+    en_sort: china_broadnet
   china_media_group:
     zh: 中央广播电视总台
     en: CMG
@@ -119,6 +134,11 @@ companies:
     en: Cloudflare
     zh_sort: cloudflare
     en_sort: cloudflare
+  codoon:
+    zh: 咕咚
+    en: Codoon
+    zh_sort: gudong
+    en_sort: codoon
   costco:
     zh: Costco 开市客
     en: Costco
@@ -134,6 +154,11 @@ companies:
     en: Cursor
     zh_sort: cursor
     en_sort: cursor
+  daily_yoga:
+    zh: 每日瑜伽
+    en: Daily Yoga
+    zh_sort: meiriyujia
+    en_sort: daily yoga
   dedao:
     zh: 得到
     en: Dedao
@@ -184,6 +209,16 @@ companies:
     en: Dropbox
     zh_sort: dropbox
     en_sort: dropbox
+  duolingo:
+    zh: 多邻国
+    en: Duolingo
+    zh_sort: duolinguo
+    en_sort: duolingo
+  eudic:
+    zh: 欧路词典专业版
+    en: 欧路词典专业版
+    zh_sort: eudic
+    en_sort: eudic
   fanshu:
     zh: 帆书
     en: Fanshu
@@ -229,6 +264,11 @@ companies:
     en: Google
     zh_sort: google
     en_sort: google
+  great_wall_broadband:
+    zh: 长城宽带
+    en: Great Wall Broadband
+    zh_sort: changchengkuandai
+    en_sort: great_wall_broadband
   hellobike:
     zh: 哈啰
     en: Hello
@@ -354,6 +394,11 @@ companies:
     en: Letv
     zh_sort: leshi
     en_sort: letv
+  liulishuo:
+    zh: 流利说英语会员
+    en: 流利说英语会员
+    zh_sort: liulishuo
+    en_sort: liulishuo
   lizhi:
     zh: 荔枝
     en: Lizhi
@@ -364,6 +409,11 @@ companies:
     en: Luckin Coffee
     zh_sort: ruixingkafei
     en_sort: luckin
+  maimemo:
+    zh: 墨墨背单词
+    en: MaiMemo
+    zh_sort: momobeidanci
+    en_sort: maimemo
   mango_tv:
     zh: 芒果 TV
     en: Mango TV
@@ -414,11 +464,21 @@ companies:
     en: MiniMax
     zh_sort: minimax
     en_sort: minimax
+  mint_health:
+    zh: 薄荷健康
+    en: Mint Health
+    zh_sort: bohejiankang
+    en_sort: mint_health
   modao:
     zh: 墨刀
     en: Mockplus
     zh_sort: m
     en_sort: mockplus
+  momo:
+    zh: 陌陌
+    en: Momo
+    zh_sort: momo
+    en_sort: momo
   moonshot:
     zh: 月之暗面 (Kimi)
     en: Moonshot AI
@@ -524,6 +584,11 @@ companies:
     en: Qingting FM
     zh_sort: qingting
     en_sort: qingting
+  qiniu:
+    zh: 七牛云
+    en: Qiniu Cloud
+    zh_sort: qiniuyun
+    en_sort: qiniu
   qiyou:
     zh: 奇游
     en: Qiyou
@@ -549,6 +614,11 @@ companies:
     en: Setapp
     zh_sort: setapp
     en_sort: setapp
+  shimo:
+    zh: 石墨
+    en: Shimo
+    zh_sort: shimo
+    en_sort: shimo
   sohu:
     zh: 搜狐
     en: Sohu
@@ -559,6 +629,11 @@ companies:
     en: Sony PlayStation
     zh_sort: suoni
     en_sort: sony
+  soul:
+    zh: Soul
+    en: Soul
+    zh_sort: soul
+    en_sort: soul
   spotify:
     zh: Spotify
     en: Spotify
@@ -569,6 +644,11 @@ companies:
     en: Starbucks
     zh_sort: xingbake
     en_sort: starbucks
+  super_monkey:
+    zh: 超级猩猩
+    en: SuperMonkey
+    zh_sort: chaojixingxing
+    en_sort: supermonkey
   synology:
     zh: 群晖
     en: Synology
@@ -579,6 +659,11 @@ companies:
     en: Tailscale
     zh_sort: tailscale
     en_sort: tailscale
+  tantan:
+    zh: 探探
+    en: Tantan
+    zh_sort: tantan
+    en_sort: tantan
   taptap:
     zh: TapTap
     en: TapTap
@@ -614,6 +699,11 @@ companies:
     en: TVB
     zh_sort: tvb
     en_sort: tvb
+  upyun:
+    zh: 又拍云
+    en: Upyun
+    zh_sort: youpaiyun
+    en_sort: upyun
   video_editor_plugins_cn:
     zh: Premiere / 达芬奇中国区插件
     en: Premiere / 达芬奇中国区插件
@@ -1079,6 +1169,25 @@ presets:
     price: 29.9
     unit: month
     display_name: 飞猪省钱卡 月卡
+- key: ali_small_phone
+  name: 阿里小号
+  company: alibaba
+  category: telecom
+  icon: phone
+  color: '#FF6A00'
+  url: https://www.taobao.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 35.0
+  supports_stacked_tiers: false
+  aliases:
+  - 移动和多号
+  plans:
+  - label: 年费套餐
+    price: 35.0
+    unit: year
+    display_name: 阿里小号 年费套餐
 - key: amap_ride
   name: 高德打车会员
   company: amap
@@ -1216,6 +1325,54 @@ presets:
   - label: 学生版
     price: 6.0
     display_name: Apple Music 学生版
+- key: baicizhan_vip
+  name: 百词斩会员
+  company: baicizhan
+  category: music-reading
+  icon: book
+  color: '#FF6B6B'
+  url: https://www.baicizhan.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 百词斩
+  - 百词斩VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 百词斩会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 百词斩会员 年卡
+- key: bubei_words
+  name: 不背单词会员
+  company: baicizhan
+  category: music-reading
+  icon: book
+  color: '#2ECC71'
+  url: https://bubei.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 148.0
+  supports_stacked_tiers: false
+  aliases:
+  - 不背单词
+  - 不背单词VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 不背单词 连续包月
+  - label: 年卡
+    price: 148.0
+    unit: year
+    display_name: 不背单词 年卡
 - key: baidu_pan
   name: 百度网盘
   company: baidu
@@ -1342,6 +1499,53 @@ presets:
     price: 45.0
     unit: year
     display_name: 白描会员 年卡
+- key: baota_professional
+  name: 宝塔面板专业版
+  company: baota
+  category: tools
+  icon: code
+  color: '#20A53A'
+  url: https://www.bt.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 1580.0
+  supports_stacked_tiers: false
+  aliases:
+  - 宝塔专业版
+  - BT面板专业版
+  plans:
+  - label: 专业版 月卡
+    price: 188.0
+    unit: month
+    display_name: 宝塔面板专业版 月卡
+  - label: 专业版 年卡
+    price: 1580.0
+    unit: year
+    display_name: 宝塔面板专业版 年卡
+- key: 1panel_pro
+  name: 1Panel 专业版
+  company: baota
+  category: tools
+  icon: code
+  color: '#007DFA'
+  url: https://1panel.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 388.0
+  supports_stacked_tiers: false
+  aliases:
+  - 1Panel Professional
+  plans:
+  - label: 专业版年卡
+    price: 388.0
+    unit: year
+    display_name: 1Panel 专业版 年卡
+  - label: 专业版永久
+    price: 1280.0
+    unit: once
+    display_name: 1Panel 专业版 永久授权
 - key: bilibili
   name: 哔哩哔哩
   company: bilibili
@@ -1801,6 +2005,30 @@ presets:
     price: 238.0
     unit: year
     display_name: 剪映 VIP 连续包年
+- key: volcengine_cloud_server
+  name: 火山引擎云服务器
+  company: bytedance
+  category: cloud
+  icon: server
+  color: '#165DFF'
+  url: https://www.volcengine.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 火山引擎云服务器
+  - Volcengine ECS
+  plans:
+  - label: 月付
+    price: 59.0
+    unit: month
+    display_name: 火山引擎云服务器 月付
+  - label: 年付
+    price: 590.0
+    unit: year
+    display_name: 火山引擎云服务器 年付
 - key: canva_cn
   name: Canva 可画中国版会员
   company: canva
@@ -1845,6 +2073,25 @@ presets:
     price: 20.0
     unit: month
     display_name: 霸王茶姬会员卡 月卡
+- key: china_broadnet_5g
+  name: 中国广电 5G 套餐
+  company: china_broadnet
+  category: telecom
+  icon: phone
+  color: '#E60012'
+  url: https://www.10999.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 118.0
+  supports_stacked_tiers: false
+  aliases:
+  - 广电5G套餐
+  plans:
+  - label: 118元套餐
+    price: 118.0
+    unit: month
+    display_name: 中国广电 5G 118元套餐
 - key: yangshipin
   name: 央视频会员
   company: china_media_group
@@ -2139,6 +2386,30 @@ presets:
   - cloudflare
   - cf
   - 域名
+- key: codoon_vip
+  name: 咕咚会员
+  company: codoon
+  category: fitness
+  icon: fitness
+  color: '#00BFFF'
+  url: https://www.codoon.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 149.0
+  supports_stacked_tiers: false
+  aliases:
+  - 咕咚SVIP
+  - 咕咚运动会员
+  plans:
+  - label: 连续包月
+    price: 19.0
+    unit: month
+    display_name: 咕咚会员 连续包月
+  - label: 年卡
+    price: 149.0
+    unit: year
+    display_name: 咕咚会员 年卡
 - key: costco
   name: Costco 开市客会员
   company: costco
@@ -2197,6 +2468,30 @@ presets:
   - label: Ultra
     price: 200.0
     display_name: Cursor Ultra
+- key: daily_yoga
+  name: 每日瑜伽会员
+  company: daily_yoga
+  category: fitness
+  icon: fitness
+  color: '#20B2AA'
+  url: https://www.dailyyoga.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 每日瑜伽
+  - Daily Yoga VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 每日瑜伽会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 每日瑜伽会员 年卡
 - key: dedao_member
   name: 得到 App 会员
   company: dedao
@@ -2388,6 +2683,30 @@ presets:
     price: 198.0
     unit: year
     display_name: 豆瓣时间会员 年卡
+- key: douban_member
+  name: 豆瓣时间/豆瓣会员
+  company: douban
+  category: music-reading
+  icon: book
+  color: '#007722'
+  url: https://www.douban.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 128.0
+  supports_stacked_tiers: false
+  aliases:
+  - 豆瓣会员
+  - 豆瓣时间年卡
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 豆瓣会员 连续包月
+  - label: 年卡
+    price: 128.0
+    unit: year
+    display_name: 豆瓣会员 年卡
 - key: dropbox
   name: Dropbox
   company: dropbox
@@ -2409,6 +2728,54 @@ presets:
   - label: Essentials 3TB
     price: 19.99
     display_name: Dropbox Essentials
+- key: duolingo_super_cn
+  name: 多邻国 Super
+  company: duolingo
+  category: ai
+  icon: brain
+  color: '#58CC02'
+  url: https://www.duolingo.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 368.0
+  supports_stacked_tiers: false
+  aliases:
+  - Duolingo Super
+  - 多邻国高级版
+  plans:
+  - label: 个人年卡
+    price: 368.0
+    unit: year
+    display_name: 多邻国 Super 个人年卡
+  - label: 家庭年卡
+    price: 498.0
+    unit: year
+    display_name: 多邻国 Super 家庭年卡
+- key: eudic_pro
+  name: 欧路词典专业版
+  company: eudic
+  category: music-reading
+  icon: book
+  color: '#3498DB'
+  url: https://www.eudic.net/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 98.0
+  supports_stacked_tiers: false
+  aliases:
+  - 欧路词典
+  - Eudic
+  plans:
+  - label: 年卡
+    price: 98.0
+    unit: year
+    display_name: 欧路词典专业版 年卡
+  - label: 终身卡
+    price: 198.0
+    unit: once
+    display_name: 欧路词典专业版 终身卡
 - key: fanshu_member
   name: 帆书（樊登读书）会员
   company: fanshu
@@ -2430,6 +2797,30 @@ presets:
     price: 365.0
     unit: year
     display_name: 帆书 樊登读书会员 年卡
+- key: shanbay_words
+  name: 扇贝单词会员
+  company: fanshu
+  category: music-reading
+  icon: book
+  color: '#FF6B6B'
+  url: https://www.shanbay.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 扇贝单词
+  - 扇贝单词VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 扇贝单词 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 扇贝单词 年卡
 - key: flomo_pro
   name: Flomo 浮墨笔记 Pro
   company: flomo
@@ -2677,6 +3068,25 @@ presets:
   - label: 学生版
     price: 7.99
     display_name: YouTube Premium 学生版
+- key: great_wall_broadband
+  name: 长城宽带 / 鹏博士宽带
+  company: great_wall_broadband
+  category: network
+  icon: wifi
+  color: '#005BAC'
+  url: https://www.gwbn.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 600.0
+  supports_stacked_tiers: false
+  aliases:
+  - 鹏博士宽带
+  plans:
+  - label: 包年套餐
+    price: 600.0
+    unit: year
+    display_name: 长城宽带 包年套餐
 - key: hellobike_card
   name: 哈啰单车月卡
   company: hellobike
@@ -2796,6 +3206,30 @@ presets:
     price: 68.0
     unit: month
     display_name: 华为云空间 2048GB包月
+- key: huawei_cloud__l
+  name: 华为云耀云服务器 L 实例
+  company: huawei
+  category: cloud
+  icon: server
+  color: '#CF0A2C'
+  url: https://www.huaweicloud.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 68.0
+  supports_stacked_tiers: false
+  aliases:
+  - 华为云耀L实例
+  - 华为云服务器L实例
+  plans:
+  - label: 月付
+    price: 68.0
+    unit: month
+    display_name: 华为云耀云服务器 L 实例 月付
+  - label: 年付
+    price: 612.0
+    unit: year
+    display_name: 华为云耀云服务器 L 实例 年付
 - key: hupu_vip
   name: 虎扑会员
   company: hupu
@@ -3296,6 +3730,30 @@ presets:
     price: 198.0
     unit: year
     display_name: 乐视视频会员 年卡
+- key: liulishuo_vip
+  name: 流利说英语会员
+  company: liulishuo
+  category: music-reading
+  icon: book
+  color: '#F39C12'
+  url: https://www.liulishuo.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 398.0
+  supports_stacked_tiers: false
+  aliases:
+  - 英语流利说
+  - 流利说会员
+  plans:
+  - label: 连续包月
+    price: 48.0
+    unit: month
+    display_name: 流利说英语会员 连续包月
+  - label: 年卡
+    price: 398.0
+    unit: year
+    display_name: 流利说英语会员 年卡
 - key: lizhi_podcast
   name: 荔枝播客会员
   company: lizhi
@@ -3361,6 +3819,31 @@ presets:
     price: 88.0
     unit: month
     display_name: 库迪咖啡畅饮卡 月度畅饮卡
+- key: maimemo_vip
+  name: 墨墨背单词会员
+  company: maimemo
+  category: music-reading
+  icon: book
+  color: '#4A90E2'
+  url: https://www.maimemo.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 388.0
+  supports_stacked_tiers: false
+  aliases:
+  - 墨墨背单词
+  - 墨墨背单词VIP
+  plans:
+  - label: 半年卡
+    price: 238.0
+    unit: month
+    count: 6
+    display_name: 墨墨背单词会员 半年卡
+  - label: 年卡
+    price: 388.0
+    unit: year
+    display_name: 墨墨背单词会员 年卡
 - key: mango_tv
   name: 芒果 TV
   company: mango_tv
@@ -3651,6 +4134,26 @@ presets:
   - zql
   - zzz
   - mihoyo
+- key: wuthering_waves_lunars_observer
+  name: 鸣潮 月相观测卡
+  company: mihoyo
+  category: gaming
+  icon: game
+  color: '#333333'
+  url: https://mc.kurogames.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 鸣潮 月相观测卡
+  - 鸣潮月卡
+  plans:
+  - label: 月相观测卡
+    price: 30.0
+    unit: month
+    display_name: 鸣潮 月相观测卡
 - key: hailuo_ai
   name: 海螺 AI
   company: minimax
@@ -3671,6 +4174,29 @@ presets:
   - label: 基础会员
     price: 59.0
     display_name: 海螺 AI 基础会员
+- key: mint_health_vip
+  name: 薄荷健康会员
+  company: mint_health
+  category: fitness
+  icon: fitness
+  color: '#00C29F'
+  url: https://www.boohee.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 薄荷健康VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 薄荷健康会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 薄荷健康会员 年卡
 - key: modao
   name: 墨刀个人版
   company: modao
@@ -3696,6 +4222,36 @@ presets:
     price: 219.0
     unit: year
     display_name: 墨刀个人版 年卡
+- key: momo_vip
+  name: 陌陌会员
+  company: momo
+  category: social
+  icon: social
+  color: '#FF7700'
+  url: https://www.immomo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 陌陌
+  - Momo
+  - 陌陌会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 陌陌会员 连续包月
+  - label: 半年卡
+    price: 158.0
+    unit: month
+    count: 6
+    display_name: 陌陌会员 半年卡
+  - label: 年卡
+    price: 288.0
+    unit: year
+    display_name: 陌陌会员 年卡
 - key: kimi
   name: Kimi 智能助手
   company: moonshot
@@ -3867,6 +4423,58 @@ presets:
     price: 68.0
     unit: year
     display_name: 柠檬记账 年卡
+- key: netease_cloud_game
+  name: 网易云游戏会员
+  company: netease
+  category: gaming
+  icon: game
+  color: '#C20C0C'
+  url: https://cg.163.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 网易云游戏会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 网易云游戏会员 连续包月
+  - label: 季卡
+    price: 88.0
+    unit: month
+    count: 3
+    display_name: 网易云游戏会员 季卡
+  - label: 年卡
+    price: 298.0
+    unit: year
+    display_name: 网易云游戏会员 年卡
+- key: youdao_dict_vip
+  name: 有道词典 VIP
+  company: netease
+  category: music-reading
+  icon: book
+  color: '#E74C3C'
+  url: https://dict.youdao.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 网易有道词典
+  - 有道词典会员
+  plans:
+  - label: 连续包月
+    price: 28.0
+    unit: month
+    display_name: 有道词典 VIP 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 有道词典 VIP 年卡
 - key: netflix
   name: Netflix
   company: netflix
@@ -4215,6 +4823,26 @@ presets:
     price: 25.0
     unit: month
     display_name: 青桔单车月卡 30天卡
+- key: qingju_card
+  name: 青桔骑行卡
+  company: qingju
+  category: tools
+  icon: bolt
+  color: '#20B2AA'
+  url: https://www.didiglobal.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 25.0
+  supports_stacked_tiers: false
+  aliases:
+  - 滴滴打车青桔骑行月卡
+  - 青桔骑行卡
+  plans:
+  - label: 骑行月卡
+    price: 25.0
+    unit: month
+    display_name: 青桔骑行卡 月卡
 - key: qingting_fm
   name: 蜻蜓 FM 会员
   company: qingting
@@ -4243,6 +4871,34 @@ presets:
     price: 198.0
     unit: year
     display_name: 蜻蜓 FM VIP 年卡
+- key: qiniu_oss
+  name: 七牛云对象存储资源包
+  company: qiniu
+  category: cloud
+  icon: server
+  color: '#007AFF'
+  url: https://www.qiniu.com/products/kodo
+  currency: CNY
+  unit: year
+  count: 1
+  price: 99.0
+  supports_stacked_tiers: false
+  aliases:
+  - 七牛云对象存储
+  - Kodo存储包
+  plans:
+  - label: 标准存储包 40GB/1年
+    price: 99.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 40GB/1年
+  - label: 标准存储包 100GB/1年
+    price: 238.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 100GB/1年
+  - label: 标准存储包 500GB/1年
+    price: 1150.0
+    unit: year
+    display_name: 七牛云对象存储 标准存储包 500GB/1年
 - key: qiyou_accelerator
   name: 奇游联机宝加速器会员
   company: qiyou
@@ -4336,6 +4992,30 @@ presets:
   price: 9.99
   aliases:
   - setapp
+- key: shimo_docs
+  name: 石墨文档会员
+  company: shimo
+  category: tools
+  icon: doc
+  color: '#2062E6'
+  url: https://shimo.im/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 18.0
+  supports_stacked_tiers: false
+  aliases:
+  - 石墨文档高级版
+  - 石墨文档VIP
+  plans:
+  - label: 连续包月
+    price: 9.9
+    unit: month
+    display_name: 石墨文档高级版 连续包月
+  - label: 年卡
+    price: 180.0
+    unit: year
+    display_name: 石墨文档高级版 年卡
 - key: sohu_video
   name: 搜狐视频会员
   company: sohu
@@ -4386,6 +5066,35 @@ presets:
   - label: 三档 高级
     price: 820.0
     display_name: PlayStation Plus 高级
+- key: soul_super_xingren
+  name: Soul 超级星人
+  company: soul
+  category: social
+  icon: social
+  color: '#6A0DAD'
+  url: https://www.soulapp.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 45.0
+  supports_stacked_tiers: false
+  aliases:
+  - Soul会员
+  - 超级星人
+  plans:
+  - label: 连续包月
+    price: 45.0
+    unit: month
+    display_name: Soul 超级星人 连续包月
+  - label: 连续包季
+    price: 128.0
+    unit: month
+    count: 3
+    display_name: Soul 超级星人 连续包季
+  - label: 连续包年
+    price: 388.0
+    unit: year
+    display_name: Soul 超级星人 连续包年
 - key: spotify
   name: Spotify
   company: spotify
@@ -4434,6 +5143,30 @@ presets:
     price: 30.0
     unit: month
     display_name: 星巴克 星享卡月卡
+- key: super_monkey_card
+  name: 超级猩猩超猩卡
+  company: super_monkey
+  category: fitness
+  icon: fitness
+  color: '#FFCC00'
+  url: https://www.supermonkey.com.cn
+  currency: CNY
+  unit: once
+  count: 1
+  price: 1000.0
+  supports_stacked_tiers: false
+  aliases:
+  - 超猩卡
+  - 超级猩猩充值卡
+  plans:
+  - label: 1000元面值
+    price: 1000.0
+    unit: once
+    display_name: 超级猩猩超猩卡 1000元面值
+  - label: 2000元面值
+    price: 2000.0
+    unit: once
+    display_name: 超级猩猩超猩卡 2000元面值
 - key: synology_c2_storage
   name: Synology C2 Storage
   company: synology
@@ -4473,6 +5206,35 @@ presets:
   - tailscale
   - ts
   - 组网
+- key: tantan_vip
+  name: 探探 VIP
+  company: tantan
+  category: social
+  icon: social
+  color: '#E91E63'
+  url: https://tantanapp.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 探探
+  - Tantan
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 探探 VIP 连续包月
+  - label: 连续包季
+    price: 68.0
+    unit: month
+    count: 3
+    display_name: 探探 VIP 连续包季
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 探探 VIP 年卡
 - key: taptap_vip
   name: TapTap 玩赏家
   company: taptap
@@ -4895,6 +5657,179 @@ presets:
     price: 268.0
     unit: year
     display_name: 腾讯网游加速器会员 年卡
+- key: tencent_start_cloud_game
+  name: 腾讯 START 云游戏会员
+  company: tencent
+  category: gaming
+  icon: game
+  color: '#0052D9'
+  url: https://start.qq.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 29.0
+  supports_stacked_tiers: false
+  aliases:
+  - 腾讯START云游戏
+  - START云游戏会员
+  plans:
+  - label: 连续包月
+    price: 29.0
+    unit: month
+    display_name: 腾讯 START 云游戏会员 连续包月
+  - label: 年卡
+    price: 299.0
+    unit: year
+    display_name: 腾讯 START 云游戏会员 年卡
+- key: honor_of_kings_battle_pass
+  name: 王者荣耀 战令
+  company: tencent
+  category: gaming
+  icon: game
+  color: '#1E3F66'
+  url: https://pvp.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 38.8
+  supports_stacked_tiers: false
+  aliases:
+  - 王者荣耀战令
+  - 荣耀战令
+  plans:
+  - label: 进阶版
+    price: 38.8
+    unit: once
+    display_name: 王者荣耀 战令进阶版
+  - label: 典藏进阶版
+    price: 128.0
+    unit: once
+    display_name: 王者荣耀 战令典藏进阶版
+- key: peacekeeper_elite_manual
+  name: 和平精英 精英手册
+  company: tencent
+  category: gaming
+  icon: game
+  color: '#2A3439'
+  url: https://gp.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 60.0
+  supports_stacked_tiers: false
+  aliases:
+  - 和平精英手册
+  - 精英手册
+  plans:
+  - label: 豪华版手册
+    price: 168.0
+    unit: once
+    display_name: 和平精英 精英手册豪华版
+  - label: 普通版手册
+    price: 60.0
+    unit: once
+    display_name: 和平精英 精英手册普通版
+- key: qq_svip
+  name: QQ 超级会员
+  company: tencent
+  category: social
+  icon: apps
+  color: '#12B7F5'
+  url: https://vip.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 20.0
+  supports_stacked_tiers: false
+  aliases:
+  - QQ会员
+  - QQ超级会员
+  - SVIP
+  plans:
+  - label: 连续包月
+    price: 15.0
+    unit: month
+    display_name: QQ超级会员 连续包月
+  - label: 年卡
+    price: 240.0
+    unit: year
+    display_name: QQ超级会员 年卡
+- key: qq_yellow_diamond
+  name: QQ 黄钻豪华版
+  company: tencent
+  category: social
+  icon: apps
+  color: '#F39C12'
+  url: https://vip.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 黄钻
+  - 黄钻豪华版
+  plans:
+  - label: 连续包月
+    price: 10.0
+    unit: month
+    display_name: QQ 黄钻豪华版 连续包月
+  - label: 年卡
+    price: 120.0
+    unit: year
+    display_name: QQ 黄钻豪华版 年卡
+- key: qq_green_diamond
+  name: QQ 绿钻豪华版
+  company: tencent
+  category: music-reading
+  icon: music
+  color: '#2ECC71'
+  url: https://y.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - QQ绿钻
+  - 绿钻豪华版
+  plans:
+  - label: 连续包月
+    price: 12.0
+    unit: month
+    display_name: QQ 绿钻豪华版 连续包月
+  - label: 年卡
+    price: 138.0
+    unit: year
+    display_name: QQ 绿钻豪华版 年卡
+- key: tencent_docs
+  name: 腾讯文档会员
+  company: tencent
+  category: tools
+  icon: doc
+  color: '#0052D9'
+  url: https://docs.qq.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 15.0
+  supports_stacked_tiers: false
+  aliases:
+  - 腾讯文档VIP
+  - 腾讯文档超级会员
+  plans:
+  - label: 连续包月
+    price: 12.0
+    unit: month
+    display_name: 腾讯文档会员 连续包月
+  - label: 月卡
+    price: 15.0
+    unit: month
+    display_name: 腾讯文档会员 月卡
+  - label: 年卡
+    price: 128.0
+    unit: year
+    display_name: 腾讯文档会员 年卡
 - key: jijiandaiban_vip
   name: 极简待办会员
   company: todo_todo
@@ -4980,6 +5915,34 @@ presets:
     price: 258.0
     unit: year
     display_name: 埋堆堆会员 年卡
+- key: upyun_cdn
+  name: 又拍云 CDN 资源包
+  company: upyun
+  category: cloud
+  icon: globe
+  color: '#1B3B6F'
+  url: https://www.upyun.com/products/cdn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 100.0
+  supports_stacked_tiers: false
+  aliases:
+  - 又拍云CDN
+  - 又拍云流量包
+  plans:
+  - label: CDN 流量包 100GB
+    price: 100.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 100GB
+  - label: CDN 流量包 1TB
+    price: 950.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 1TB
+  - label: CDN 流量包 10TB
+    price: 9000.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 10TB
 - key: video_editor_plugins_cn
   name: Premiere / 达芬奇中国区插件
   company: video_editor_plugins_cn
@@ -5158,6 +6121,30 @@ presets:
     display_name: 小红书会员 连续包月
   - label: 年卡
     price: 128.0
+    unit: year
+    display_name: 小红书会员 年卡
+- key: xiaohongshu_member
+  name: 小红书会员
+  company: xiaohongshu
+  category: social
+  icon: social
+  color: '#FF2442'
+  url: https://www.xiaohongshu.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.8
+  supports_stacked_tiers: false
+  aliases:
+  - 小红书薯队长
+  - 小红书会员
+  plans:
+  - label: 连续包月
+    price: 19.8
+    unit: month
+    display_name: 小红书会员 连续包月
+  - label: 年卡
+    price: 198.0
     unit: year
     display_name: 小红书会员 年卡
 - key: xiaomi_cloud

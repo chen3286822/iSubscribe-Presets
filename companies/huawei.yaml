@@ -32,3 +32,27 @@ presets:
     price: 68.0
     unit: month
     display_name: 华为云空间 2048GB包月
+- key: huawei_cloud__l
+  name: 华为云耀云服务器 L 实例
+  company: huawei
+  category: cloud
+  icon: server
+  color: '#CF0A2C'
+  url: https://www.huaweicloud.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 68.0
+  supports_stacked_tiers: false
+  aliases:
+  - 华为云耀L实例
+  - 华为云服务器L实例
+  plans:
+  - label: 月付
+    price: 68.0
+    unit: month
+    display_name: 华为云耀云服务器 L 实例 月付
+  - label: 年付
+    price: 612.0
+    unit: year
+    display_name: 华为云耀云服务器 L 实例 年付

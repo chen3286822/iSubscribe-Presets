@@ -26,3 +26,27 @@ presets:
     price: 365.0
     unit: year
     display_name: 帆书 樊登读书会员 年卡
+- key: shanbay_words
+  name: 扇贝单词会员
+  company: fanshu
+  category: music-reading
+  icon: book
+  color: '#FF6B6B'
+  url: https://www.shanbay.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 扇贝单词
+  - 扇贝单词VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 扇贝单词 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 扇贝单词 年卡

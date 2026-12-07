@@ -1,0 +1,36 @@
+companies:
+  soul:
+    zh: Soul
+    en: Soul
+    zh_sort: soul
+    en_sort: soul
+presets:
+- key: soul_super_xingren
+  name: Soul 超级星人
+  company: soul
+  category: social
+  icon: social
+  color: '#6A0DAD'
+  url: https://www.soulapp.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 45.0
+  supports_stacked_tiers: false
+  aliases:
+  - Soul会员
+  - 超级星人
+  plans:
+  - label: 连续包月
+    price: 45.0
+    unit: month
+    display_name: Soul 超级星人 连续包月
+  - label: 连续包季
+    price: 128.0
+    unit: month
+    count: 3
+    display_name: Soul 超级星人 连续包季
+  - label: 连续包年
+    price: 388.0
+    unit: year
+    display_name: Soul 超级星人 连续包年

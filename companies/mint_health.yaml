@@ -1,0 +1,30 @@
+companies:
+  mint_health:
+    zh: 薄荷健康
+    en: Mint Health
+    zh_sort: bohejiankang
+    en_sort: mint_health
+presets:
+- key: mint_health_vip
+  name: 薄荷健康会员
+  company: mint_health
+  category: fitness
+  icon: fitness
+  color: '#00C29F'
+  url: https://www.boohee.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 薄荷健康VIP
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 薄荷健康会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 薄荷健康会员 年卡

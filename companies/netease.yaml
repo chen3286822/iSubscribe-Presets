@@ -96,3 +96,55 @@ presets:
     price: 68.0
     unit: year
     display_name: 柠檬记账 年卡
+- key: netease_cloud_game
+  name: 网易云游戏会员
+  company: netease
+  category: gaming
+  icon: game
+  color: '#C20C0C'
+  url: https://cg.163.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - 网易云游戏会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    unit: month
+    display_name: 网易云游戏会员 连续包月
+  - label: 季卡
+    price: 88.0
+    unit: month
+    count: 3
+    display_name: 网易云游戏会员 季卡
+  - label: 年卡
+    price: 298.0
+    unit: year
+    display_name: 网易云游戏会员 年卡
+- key: youdao_dict_vip
+  name: 有道词典 VIP
+  company: netease
+  category: music-reading
+  icon: book
+  color: '#E74C3C'
+  url: https://dict.youdao.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 网易有道词典
+  - 有道词典会员
+  plans:
+  - label: 连续包月
+    price: 28.0
+    unit: month
+    display_name: 有道词典 VIP 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 有道词典 VIP 年卡

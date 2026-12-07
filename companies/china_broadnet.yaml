@@ -1,0 +1,26 @@
+companies:
+  china_broadnet:
+    zh: 中国广电
+    en: China Broadnet
+    zh_sort: zhongguoguangdian
+    en_sort: china_broadnet
+presets:
+- key: china_broadnet_5g
+  name: 中国广电 5G 套餐
+  company: china_broadnet
+  category: telecom
+  icon: phone
+  color: '#E60012'
+  url: https://www.10999.com.cn
+  currency: CNY
+  unit: month
+  count: 1
+  price: 118.0
+  supports_stacked_tiers: false
+  aliases:
+  - 广电5G套餐
+  plans:
+  - label: 118元套餐
+    price: 118.0
+    unit: month
+    display_name: 中国广电 5G 118元套餐

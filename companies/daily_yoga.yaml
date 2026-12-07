@@ -1,0 +1,31 @@
+companies:
+  daily_yoga:
+    zh: 每日瑜伽
+    en: Daily Yoga
+    zh_sort: meiriyujia
+    en_sort: daily yoga
+presets:
+- key: daily_yoga
+  name: 每日瑜伽会员
+  company: daily_yoga
+  category: fitness
+  icon: fitness
+  color: '#20B2AA'
+  url: https://www.dailyyoga.com.cn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 198.0
+  supports_stacked_tiers: false
+  aliases:
+  - 每日瑜伽
+  - Daily Yoga VIP
+  plans:
+  - label: 连续包月
+    price: 25.0
+    unit: month
+    display_name: 每日瑜伽会员 连续包月
+  - label: 年卡
+    price: 198.0
+    unit: year
+    display_name: 每日瑜伽会员 年卡

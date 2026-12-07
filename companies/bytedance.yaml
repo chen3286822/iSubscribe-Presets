@@ -325,3 +325,27 @@ presets:
     price: 238.0
     unit: year
     display_name: 剪映 VIP 连续包年
+- key: volcengine_cloud_server
+  name: 火山引擎云服务器
+  company: bytedance
+  category: cloud
+  icon: server
+  color: '#165DFF'
+  url: https://www.volcengine.com/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 火山引擎云服务器
+  - Volcengine ECS
+  plans:
+  - label: 月付
+    price: 59.0
+    unit: month
+    display_name: 火山引擎云服务器 月付
+  - label: 年付
+    price: 590.0
+    unit: year
+    display_name: 火山引擎云服务器 年付

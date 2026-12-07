@@ -1,0 +1,31 @@
+companies:
+  eudic:
+    zh: 欧路词典专业版
+    en: 欧路词典专业版
+    zh_sort: eudic
+    en_sort: eudic
+presets:
+- key: eudic_pro
+  name: 欧路词典专业版
+  company: eudic
+  category: music-reading
+  icon: book
+  color: '#3498DB'
+  url: https://www.eudic.net/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 98.0
+  supports_stacked_tiers: false
+  aliases:
+  - 欧路词典
+  - Eudic
+  plans:
+  - label: 年卡
+    price: 98.0
+    unit: year
+    display_name: 欧路词典专业版 年卡
+  - label: 终身卡
+    price: 198.0
+    unit: once
+    display_name: 欧路词典专业版 终身卡

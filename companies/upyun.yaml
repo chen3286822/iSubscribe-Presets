@@ -1,0 +1,35 @@
+companies:
+  upyun:
+    zh: 又拍云
+    en: Upyun
+    zh_sort: youpaiyun
+    en_sort: upyun
+presets:
+- key: upyun_cdn
+  name: 又拍云 CDN 资源包
+  company: upyun
+  category: cloud
+  icon: globe
+  color: '#1B3B6F'
+  url: https://www.upyun.com/products/cdn
+  currency: CNY
+  unit: year
+  count: 1
+  price: 100.0
+  supports_stacked_tiers: false
+  aliases:
+  - 又拍云CDN
+  - 又拍云流量包
+  plans:
+  - label: CDN 流量包 100GB
+    price: 100.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 100GB
+  - label: CDN 流量包 1TB
+    price: 950.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 1TB
+  - label: CDN 流量包 10TB
+    price: 9000.0
+    unit: year
+    display_name: 又拍云 CDN 流量包 10TB

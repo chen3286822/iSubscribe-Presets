@@ -26,3 +26,27 @@ presets:
     price: 198.0
     unit: year
     display_name: 豆瓣时间会员 年卡
+- key: douban_member
+  name: 豆瓣时间/豆瓣会员
+  company: douban
+  category: music-reading
+  icon: book
+  color: '#007722'
+  url: https://www.douban.com
+  currency: CNY
+  unit: year
+  count: 1
+  price: 128.0
+  supports_stacked_tiers: false
+  aliases:
+  - 豆瓣会员
+  - 豆瓣时间年卡
+  plans:
+  - label: 连续包月
+    price: 18.0
+    unit: month
+    display_name: 豆瓣会员 连续包月
+  - label: 年卡
+    price: 128.0
+    unit: year
+    display_name: 豆瓣会员 年卡
