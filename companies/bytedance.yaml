@@ -52,3 +52,74 @@ presets:
   - 汽水
   - qs
   - 抖音音乐
+- key: hailuo_ai
+  name: 海螺 AI
+  company: bytedance
+  category: ai
+  icon: sparkles
+  color: '#10B981'
+  url: https://hailuoai.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 59.0
+  supports_stacked_tiers: false
+  aliases:
+  - 海螺AI
+  - MiniMax
+  - 海螺视频
+  plans:
+  - label: 基础会员
+    price: 59.0
+    display_name: 海螺AI基础会员月付
+- key: jimeng
+  name: 即梦 AI
+  company: bytedance
+  category: ai
+  icon: sparkles
+  color: '#8B5CF6'
+  url: https://jimeng.jianying.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 63.0
+  supports_stacked_tiers: false
+  aliases:
+  - 即梦
+  - 即梦AI
+  - 剪映即梦
+  plans:
+  - label: 基础会员
+    price: 63.0
+    display_name: 基础会员 (折算月付)
+  - label: 标准会员
+    price: 190.0
+    display_name: 标准会员 (折算月付)
+  - label: 高级会员
+    price: 409.0
+    display_name: 高级会员 (折算月付)
+  - label: 超级会员
+    price: 1667.0
+    display_name: 超级会员 (折算月付)
+- key: douyin_lite_drama
+  name: 抖音极速/短剧会员
+  company: bytedance
+  category: entertainment
+  icon: play
+  color: '#FE2C55'
+  url: https://www.douyin.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.9
+  supports_stacked_tiers: false
+  aliases:
+  - 抖音短剧会员
+  - 抖音极速版会员
+  plans:
+  - label: 连续包月
+    price: 19.9
+    display_name: 短剧VIP连续包月
+  - label: 连续包年
+    price: 168.0
+    display_name: 短剧VIP连续包年

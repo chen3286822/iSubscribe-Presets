@@ -33,3 +33,25 @@ presets:
     price: 1299.0
     unit: year
     display_name: 中国电信 家庭套餐 (包年)
+- key: tianyi_cloud_vip
+  name: 天翼云盘会员
+  company: china_telecom
+  category: cloud
+  icon: cloud
+  color: '#002D62'
+  url: https://cloud.189.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 19.0
+  supports_stacked_tiers: true
+  aliases:
+  - 天翼云盘
+  - 中国电信云盘
+  plans:
+  - label: 黄金会员月卡
+    price: 19.0
+    display_name: 黄金会员（月）
+  - label: 黄金会员年卡
+    price: 199.0
+    display_name: 黄金会员（年）

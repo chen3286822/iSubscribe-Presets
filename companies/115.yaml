@@ -1,0 +1,29 @@
+companies:
+  '115':
+    zh: 115网盘
+    en: '115'
+    zh_sort: yiyao
+    en_sort: '115'
+presets:
+- key: 115_vip
+  name: 115 网盘 VIP
+  company: '115'
+  category: cloud
+  icon: cloud
+  color: '#1296DB'
+  url: https://115.com/
+  currency: CNY
+  unit: year
+  count: 1
+  price: 500.0
+  supports_stacked_tiers: true
+  aliases:
+  - 115网盘
+  - 115VIP
+  plans:
+  - label: 连续包月
+    price: 40.0
+    display_name: VIP 连续包月
+  - label: 包年VIP
+    price: 500.0
+    display_name: VIP 年卡

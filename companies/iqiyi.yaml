@@ -36,3 +36,25 @@ presets:
   - label: 星钻 VIP
     price: 45.0
     display_name: 爱奇艺星钻VIP
+- key: iqiyi_sports
+  name: 爱奇艺体育会员
+  company: iqiyi
+  category: entertainment
+  icon: play
+  color: '#00C800'
+  url: https://sports.iqiyi.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 35.0
+  supports_stacked_tiers: false
+  aliases:
+  - 爱奇艺体育
+  - 爱奇艺体育黄金VIP
+  plans:
+  - label: 连续包月
+    price: 35.0
+    display_name: 体育会员连续包月
+  - label: 连续包年
+    price: 318.0
+    display_name: 体育会员连续包年

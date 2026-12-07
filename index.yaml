@@ -4,6 +4,7 @@ version: 2026.12.07
 updated_at: '2026-12-07'
 description: 开源可持续更新的消费级订阅与软件会员模板库（按公司拆分 YAML）
 includes:
+- companies/115.yaml
 - companies/1password.yaml
 - companies/adobe.yaml
 - companies/alibaba.yaml
@@ -15,6 +16,7 @@ includes:
 - companies/bitwarden.yaml
 - companies/burger_king.yaml
 - companies/bytedance.yaml
+- companies/china_media_group.yaml
 - companies/china_mobile.yaml
 - companies/china_telecom.yaml
 - companies/china_unicom.yaml
@@ -60,6 +62,7 @@ includes:
 - companies/tailscale.yaml
 - companies/tencent.yaml
 - companies/weibo.yaml
+- companies/xiaoyuzhou.yaml
 - companies/ximalaya.yaml
 - companies/xunji.yaml
 - companies/zhihu.yaml

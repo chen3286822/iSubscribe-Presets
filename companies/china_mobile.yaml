@@ -33,3 +33,72 @@ presets:
     price: 999.0
     unit: year
     display_name: 中国移动 家庭套餐 (包年)
+- key: migu_video
+  name: 咪咕视频钻石会员
+  company: china_mobile
+  category: entertainment
+  icon: play
+  color: '#0085D0'
+  url: https://www.miguvideo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 40.0
+  supports_stacked_tiers: false
+  aliases:
+  - 咪咕视频会员
+  - 咪咕钻石会员
+  plans:
+  - label: 连续包月
+    price: 40.0
+    display_name: 钻石会员连续包月
+  - label: 连续包年
+    price: 388.0
+    display_name: 钻石会员连续包年
+- key: migu_sports
+  name: 咪咕体育通
+  company: china_mobile
+  category: entertainment
+  icon: play
+  color: '#0085D0'
+  url: https://www.miguvideo.com
+  currency: CNY
+  unit: month
+  count: 1
+  price: 30.0
+  supports_stacked_tiers: false
+  aliases:
+  - PP体育
+  - 咪咕体育会员
+  plans:
+  - label: 连续包月
+    price: 30.0
+    display_name: 体育通连续包月
+  - label: 连续包年
+    price: 318.0
+    display_name: 体育通连续包年
+- key: migu_music
+  name: 咪咕音乐白金会员
+  company: china_mobile
+  category: music-reading
+  icon: music
+  color: '#FF5722'
+  url: https://music.migu.cn/
+  currency: CNY
+  unit: month
+  count: 1
+  price: 12.0
+  supports_stacked_tiers: true
+  aliases:
+  - 咪咕音乐
+  - Migu Music
+  plans:
+  - label: 连续包月
+    price: 8.0
+    display_name: 连续包月
+  - label: 白金会员月卡
+    price: 12.0
+    display_name: 白金会员月卡
+  - label: 白金会员年卡
+    price: 118.0
+    display_name: 白金会员年卡
